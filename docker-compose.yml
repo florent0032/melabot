@@ -1,0 +1,37 @@
+name: mela
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.backend
+    container_name: melabot-backend
+    env_file:
+      - .env
+    environment:
+      - FLAGENT_CONFIG_DIR=/app/.config
+      - FLAGENT_DATA_DIR=/app/.data
+      - FLAGENT_CORS_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
+      # 生产请务必修改 JWT 密钥：
+      - FLAGENT_JWT_SECRET=${FLAGENT_JWT_SECRET:-mela-dev-secret-change-me}
+      - FLAGENT_ALLOW_ANONYMOUS=${FLAGENT_ALLOW_ANONYMOUS:-true}
+    volumes:
+      - ./.config:/app/.config
+      - ./.data:/app/.data
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./dashboard/flagent
+      dockerfile: Dockerfile
+    container_name: melabot-frontend
+    environment:
+      # 浏览器侧访问 backend；部署到服务器请改成对外可达地址
+      - NEXT_PUBLIC_API_BASE=${NEXT_PUBLIC_API_BASE:-http://localhost:8000}
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    restart: unless-stopped

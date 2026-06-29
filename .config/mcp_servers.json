@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest"
+      ],
+      "env": {
+        "PLAYWRIGHT_BROWSERS_PATH": "0",
+        "DEBUG": "mcp:*"
+      },
+      "disabled": false,
+      "autoApprove": []
+    },
+    "mcd-mcp": {
+      "type": "streamablehttp",
+      "url": "https://mcp.mcd.cn",
+      "headers": {
+        "Authorization": "Bearer 1MQYZoaCrDbRV8nhZjRbFkWmxPXfkaJy"
+      },
+      "disabled": false
+    }
+  }
+}

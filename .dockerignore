@@ -1,0 +1,10 @@
+venv
+.venv
+__pycache__
+*.pyc
+.data
+dashboard/flagent/node_modules
+dashboard/flagent/.next
+.git
+*.log
+flagent/output/logs

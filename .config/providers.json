@@ -1,0 +1,932 @@
+{
+  "providers": [
+    {
+      "id": "zhipu",
+      "name": "智谱 AI",
+      "type": "openai_compatible",
+      "enabled": true,
+      "baseUrl": "https://open.bigmodel.cn/api/paas/v4/",
+      "apiKey": null,
+      "apiKeyEnv": "ZHIPU_API_KEY",
+      "baseUrlEnv": "ZHIPU_BASE_URL",
+      "icon": "🦋",
+      "description": "",
+      "models": [
+        {
+          "id": "glm-4.5-air",
+          "name": "glm-4.5-air",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        }
+      ],
+      "extra": {}
+    },
+    {
+      "id": "tencent",
+      "name": "腾讯混元",
+      "type": "openai_compatible",
+      "enabled": true,
+      "baseUrl": "https://tokenhub.tencentmaas.com/v1",
+      "apiKey": null,
+      "apiKeyEnv": "TENCENT_CLOUD_LLM_API_KEY",
+      "baseUrlEnv": "TENCENT_CLOUD_LLM_BASE_URL",
+      "icon": "🐧",
+      "description": "",
+      "models": [
+        {
+          "id": "kimi-k2.6",
+          "name": "kimi-k2.6",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "hy3-preview",
+          "name": "hy3-preview",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        }
+      ],
+      "extra": {}
+    },
+    {
+      "id": "youdao",
+      "name": "有道智云",
+      "type": "openai_compatible",
+      "enabled": true,
+      "baseUrl": "https://openapi.youdao.com/llmgateway/api/v1",
+      "apiKey": null,
+      "apiKeyEnv": "YOUDAO_LLM_API_KEY",
+      "baseUrlEnv": "YOUDAO_LLM_BASE_URL",
+      "icon": "📖",
+      "description": "",
+      "models": [
+        {
+          "id": "deepseek-v4-flash",
+          "name": "deepseek-v4-flash",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "deepseek-v4-pro",
+          "name": "deepseek-v4-pro",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "qwen3.5-plus",
+          "name": "qwen3.5-plus",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "qwen3.6-plus",
+          "name": "qwen3.6-plus",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "glm-5",
+          "name": "glm-5",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "glm-5.1",
+          "name": "glm-5.1",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "minimax-m2.5",
+          "name": "minimax-m2.5",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "minimax-m2.7",
+          "name": "minimax-m2.7",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "kimi-k2.5",
+          "name": "kimi-k2.5",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "kimi-k2.6",
+          "name": "kimi-k2.6",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "qwen3.7-plus",
+          "name": "qwen3.7-plus",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "deepseek-v3.1",
+          "name": "deepseek-v3.1",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "deepseek-v3.2",
+          "name": "deepseek-v3.2",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        }
+      ],
+      "extra": {}
+    },
+    {
+      "id": "bailian",
+      "name": "阿里百炼",
+      "type": "openai_compatible",
+      "enabled": true,
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "apiKey": null,
+      "apiKeyEnv": "BAILIAN_LLM_API_KEY",
+      "baseUrlEnv": "BAILIAN_LLM_BASE_URL",
+      "icon": "☁️",
+      "description": "",
+      "models": [
+        {
+          "id": "qwen-plus-2025-07-28",
+          "name": "qwen-plus-2025-07-28",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "qwen3-vl-32b-thinking",
+          "name": "qwen3-vl-32b-thinking",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "qwen-max",
+          "name": "qwen-max",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "glm-5",
+          "name": "glm-5",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "qwen3-vl-30b-a3b-thinking",
+          "name": "qwen3-vl-30b-a3b-thinking",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        }
+      ],
+      "extra": {}
+    },
+    {
+      "id": "fangzhou",
+      "name": "火山方舟",
+      "type": "openai_compatible",
+      "enabled": true,
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+      "apiKey": null,
+      "apiKeyEnv": "FANGZHOU_LLM_API_KEY",
+      "baseUrlEnv": "FANGZHOU_LLM_BASE_URL",
+      "icon": "🌋",
+      "description": "",
+      "models": [
+        {
+          "id": "ep-20260604210329-bmhbf",
+          "name": "ep-20260604210329-bmhbf",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "ep-20260528150325-6pxr6",
+          "name": "ep-20260528150325-6pxr6",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "ep-20260606171725-z2qfb",
+          "name": "ep-20260606171725-z2qfb",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "ep-20260607172714-lxcdw",
+          "name": "ep-20260607172714-lxcdw",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "ep-20260528134712-kkr9c",
+          "name": "ep-20260528134712-kkr9c",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        }
+      ],
+      "extra": {}
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA NIM",
+      "type": "openai_compatible",
+      "enabled": true,
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "apiKey": null,
+      "apiKeyEnv": "NVIDIA_LLM_API_KEY",
+      "baseUrlEnv": "NVIDIA_LLM_BASE_URL",
+      "icon": "🟩",
+      "description": "",
+      "models": [
+        {
+          "id": "glm-5.1",
+          "name": "glm-5.1",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        }
+      ],
+      "extra": {}
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "type": "openai_compatible",
+      "enabled": true,
+      "baseUrl": "https://api.cloudflare.com/client/v4/accounts/5283f5bf0048a064f01435f5f7d8f9de/ai/v1",
+      "apiKey": null,
+      "apiKeyEnv": "CLOUDFLARE_API_KEY",
+      "baseUrlEnv": "CLOUDFLARE_BASE_URL",
+      "icon": "🟧",
+      "description": "",
+      "models": [
+        {
+          "id": "@cf/moonshotai/kimi-k2.6",
+          "name": "@cf/moonshotai/kimi-k2.6",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        }
+      ],
+      "extra": {}
+    },
+    {
+      "id": "freellmapi",
+      "name": "FreeLLMAPI",
+      "type": "openai_compatible",
+      "enabled": true,
+      "baseUrl": "http://localhost:3001/v1",
+      "apiKey": null,
+      "apiKeyEnv": "FREE_LLM_API_KEY",
+      "baseUrlEnv": "FREE_LLM_BASE_URL",
+      "icon": "🆓",
+      "description": "",
+      "models": [
+        {
+          "id": "auto",
+          "name": "auto",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "gemini-2.5-flash",
+          "name": "gemini-2.5-flash",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "qwen3.5-plus",
+          "name": "qwen3.5-plus",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "glm-5",
+          "name": "glm-5",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "qwen3-vl-30b-a3b-thinking",
+          "name": "qwen3-vl-30b-a3b-thinking",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "glm-4.5",
+          "name": "glm-4.5",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        }
+      ],
+      "extra": {}
+    },
+    {
+      "id": "icompify",
+      "name": "iCompify",
+      "type": "openai_compatible",
+      "enabled": true,
+      "baseUrl": "http://maas.icompify.com:32788/v1",
+      "apiKey": null,
+      "apiKeyEnv": "ICOMPFY_API_KEY",
+      "baseUrlEnv": "ICOMPFY_BASE_URL",
+      "icon": "✨",
+      "description": "",
+      "models": [
+        {
+          "id": "deepseek-v4-pro",
+          "name": "deepseek-v4-pro",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "deepseek-v4-flash",
+          "name": "deepseek-v4-flash",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "kimi-k2.6",
+          "name": "kimi-k2.6",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "glm-5.1",
+          "name": "glm-5.1",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "deepseek-v3.2",
+          "name": "deepseek-v3.2",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "minimax-m2.5",
+          "name": "minimax-m2.5",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        },
+        {
+          "id": "qwen3.5",
+          "name": "qwen3.5",
+          "enabled": true,
+          "contextWindow": null,
+          "maxOutputTokens": null,
+          "capabilities": [
+            "text",
+            "tools"
+          ],
+          "pricing": {
+            "input": 0.0,
+            "output": 0.0,
+            "currency": "CNY",
+            "unit": "1M_tokens"
+          },
+          "tags": [],
+          "extra": {}
+        }
+      ],
+      "extra": {}
+    },
+    {
+      "id": "freeapi",
+      "name": "Freeapi",
+      "type": "openai_compatible",
+      "enabled": true,
+      "baseUrl": "https://api.freetheai.xyz/v1",
+      "apiKey": "sta_a2354470466a30d55a158cdfa3980e1fa49dfc7eba9820be",
+      "apiKeyEnv": null,
+      "baseUrlEnv": null,
+      "icon": "🧩",
+      "description": "",
+      "models": [],
+      "extra": {}
+    }
+  ]
+}

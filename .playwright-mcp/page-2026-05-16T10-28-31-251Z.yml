@@ -1,0 +1,1184 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link [ref=e5] [cursor=pointer]:
+      - /url: https://globalexpress.rakuten.co.jp/campaign/anniversary/?scid=rmp_cn_ich_top_unpaid&lang=zh-cn
+      - paragraph [ref=e6]
+    - generic [ref=e9]:
+      - list [ref=e10]:
+        - listitem [ref=e11]:
+          - link "モバイル" [ref=e12] [cursor=pointer]:
+            - /url: https://network.mobile.rakuten.co.jp/
+        - listitem [ref=e13]:
+          - link "ランキング" [ref=e14] [cursor=pointer]:
+            - /url: https://ranking.rakuten.co.jp/?l-id=top_normal_grayheader02
+        - listitem [ref=e15]:
+          - link "スーパーDEAL" [ref=e16] [cursor=pointer]:
+            - /url: https://event.rakuten.co.jp/superdeal/?l-id=top_normal_grayheader01
+        - listitem [ref=e17]:
+          - link "Fashion" [ref=e18] [cursor=pointer]:
+            - /url: https://brandavenue.rakuten.co.jp/
+        - listitem [ref=e19]:
+          - link "トラベル" [ref=e20] [cursor=pointer]:
+            - /url: https://travel.rakuten.co.jp/
+        - listitem [ref=e21]:
+          - link "カード" [ref=e22] [cursor=pointer]:
+            - /url: https://www.rakuten-card.co.jp/
+        - listitem [ref=e23]:
+          - link "証券" [ref=e24] [cursor=pointer]:
+            - /url: https://r10.to/hrSGTl
+        - listitem [ref=e25]:
+          - link "銀行" [ref=e26] [cursor=pointer]:
+            - /url: https://www.rakuten-bank.co.jp/
+        - listitem [ref=e27]:
+          - link "ブックス" [ref=e28] [cursor=pointer]:
+            - /url: https://books.rakuten.co.jp/
+        - listitem [ref=e29]:
+          - link "電子書籍" [ref=e30] [cursor=pointer]:
+            - /url: https://books.rakuten.co.jp/e-book/
+      - list [ref=e31]:
+        - listitem [ref=e32]:
+          - generic [ref=e33]: サービス一覧
+        - listitem [ref=e34]:
+          - generic [ref=e35]: Global
+        - listitem [ref=e36]:
+          - link "楽天に出店" [ref=e37] [cursor=pointer]:
+            - /url: https://www.rakuten.co.jp/ec/?camp=701100000004kPu&scid=wi_ich_top_01
+        - listitem [ref=e38]:
+          - link "ヘルプ" [ref=e39] [cursor=pointer]:
+            - /url: https://ichiba.faq.rakuten.net?l-id=top_normal_grayheader_help
+    - generic [ref=e43]:
+      - link [ref=e44] [cursor=pointer]:
+        - /url: https://www.rakuten.co.jp/?l-id=pc_header_logo
+      - generic [ref=e49]:
+        - searchbox "キーワード検索" [ref=e51]
+        - link "検索" [ref=e52] [cursor=pointer]:
+          - /url: https://search.rakuten.co.jp/search/mall
+          - generic [ref=e55]: 
+      - generic [ref=e56]:
+        - link "Display notifications button to hover" [ref=e60] [cursor=pointer]:
+          - /url: https://t3.basket.step.rakuten.co.jp/rms/mall/bs/cartall/?l-id=pc_header_func_cart
+          - generic [ref=e62]: 
+          - generic [ref=e63]: 買い物かご
+        - button "お知らせ" [ref=e67] [cursor=pointer]:
+          - button "お知らせ" [ref=e69]:
+            - generic [ref=e71]: 
+            - generic [ref=e72]: お知らせ
+        - link "閲覧履歴" [ref=e74] [cursor=pointer]:
+          - /url: https://ashiato.rakuten.co.jp/rms/ashiato/page?l-id=pc_header_func_bh
+          - generic [ref=e76]: 
+          - generic [ref=e77]: 閲覧履歴
+        - link "お気に入り" [ref=e79] [cursor=pointer]:
+          - /url: https://my.bookmark.rakuten.co.jp/?l-id=pc_header_func_bookmark
+          - generic [ref=e81]: 
+          - generic [ref=e82]: お気に入り
+        - link "購入履歴" [ref=e84] [cursor=pointer]:
+          - /url: https://order.my.rakuten.co.jp/?l-id=pc_header_func_ph
+          - generic [ref=e86]: 
+          - generic [ref=e87]: 購入履歴
+        - text: 
+    - link [ref=e92] [cursor=pointer]:
+      - /url: https://cdn.rex.contents.rakuten.co.jp/webcx-redirect-module/1.3.0/index.html?clientId=d40535ac09aac0ef32f8a23b8bb8e04bc2e8f9d6b0981fa98a16d0382f558d83&version=2.73.0&sessionId=635586ef-8405-495e-836f-0c8ac7689a9d&screen=WB&issueId=F01184-001738&campaignId=17dd5130-da20-4f55-b6f6-509ccb71cdfb&contentId=fb1b4e47-bb1a-42dd-81be-10ef7c65ef5a&replacementId=2cef6577-3ec0-11f1-ae25-00505699bfcf&impressionId=a02e68c4-0d1f-4e65-975c-d7577b2eb546&selector=mkdiv_header_pitari&redirect=aHR0cHM6Ly9yZC5yYWt1dGVuLmNvLmpwL3JhdD9SMj1odHRwcyUzQSUyRiUyRmFjLmViaXMubmUuanAlMkZ0cl9zZXQucGhwJTNGYXJndW1lbnQlM0RaTWhQRTRHUCUyNmFpJTNEcmdwX21ub18wMTEzNDMmYWNjPTEmYWlkPTEmZXR5cGU9cmVkaXJlY3Qmc3NjPXRvcCZwZ249aWNoaWJhX3RvcCZjb21waWQ9JTVCJTIybW9iaWxlX3JkJTIyJTVEJnBncz1wY190b3BfaGVhZGVyX2hlYWRlcmJvdHRvbWJhbm5lcg==&origin=aHR0cHM6Ly93d3cucmFrdXRlbi5jby5qcA==
+      - paragraph [ref=e93]
+    - generic [ref=e95]:
+      - list [ref=e96]:
+        - listitem [ref=e97]: ようこそ楽天市場へ
+        - listitem [ref=e98]: 会員登録で楽天ポイントが貯まる、使える。
+      - list [ref=e99]:
+        - listitem [ref=e100]:
+          - link "楽天会員登録(無料)" [ref=e101] [cursor=pointer]:
+            - /url: https://login.account.rakuten.com/sso/register?client_id=rakuten_ichiba_top_web&service_id=s245&response_type=code&scope=openid&redirect_uri=https%3A%2F%2Fwww.rakuten.co.jp%2F
+            - generic [ref=e103]: 
+            - generic [ref=e104]: 楽天会員登録(無料)
+        - listitem [ref=e105]:
+          - link "ログイン" [ref=e106] [cursor=pointer]:
+            - /url: https://login.account.rakuten.com/sso/authorize?client_id=rakuten_ichiba_top_web&service_id=s245&response_type=code&scope=openid&redirect_uri=https%3A%2F%2Fwww.rakuten.co.jp%2F
+            - generic [ref=e108]: 
+            - generic [ref=e109]: ログイン
+    - button "Rakuten AIで探す" [ref=e110] [cursor=pointer]:
+      - generic [ref=e111]:
+        - img [ref=e114]
+        - generic [ref=e119]: Rakuten AIで探す
+    - generic [ref=e121]:
+      - list [ref=e122]:
+        - listitem [ref=e123]:
+          - link [ref=e124] [cursor=pointer]:
+            - /url: https://rd.rakuten.co.jp/rat/?R2=https%3A%2F%2Fevent.rakuten.co.jp%2Ffather%2F%3Fl-id%3Dtop_normal_bigbnr_pc_ZFJEJJGB_162924_0&acc=1&aid=1&cp.sid=2&cp.tid=5&cp.oid=162924_PC_BIG&cp.cid=129041&dmy=02Hz1BTrSVifACpOMQuCvrt7PnXrTz02Hz1BTrSVifACpOMQuCvrt7PnXrTz
+      - generic:
+        - generic "Previous Items" [ref=e126] [cursor=pointer]
+        - generic "Next Items" [ref=e127] [cursor=pointer]
+    - generic [ref=e128]:
+      - generic [ref=e130]:
+        - generic [ref=e132]:
+          - list [ref=e133]:
+            - listitem [ref=e134]:
+              - link [ref=e135] [cursor=pointer]:
+                - /url: https://rd.rakuten.co.jp/rat/?R2=https%3A%2F%2Fevent.rakuten.co.jp%2Fbeginner%2Fen%3Fl-id%3Dtop_normal_flashbnr_10_BIDHFEEJ_136392_1&acc=1&aid=1&cp.sid=2&cp.tid=2&cp.oid=136392_PC_JS&cp.cid=36190&dmy=02Hz1BTrSVifACpOMQuCvrt7PnXrTz02Hz1BTrSVifACpOMQuCvrt7PnXrTz
+            - listitem [ref=e137]:
+              - link [ref=e138] [cursor=pointer]:
+                - /url: https://rd.rakuten.co.jp/rat/?R2=https%3A%2F%2Fevent.rakuten.co.jp%2Fcampaign%2Fnewpurchaser%2F%3Fl-id%3Dtop_normal_flashbnr_10_EBDFHDFF_162791_3&acc=1&aid=1&cp.sid=2&cp.tid=2&cp.oid=162791_PC_JS&cp.cid=69609&dmy=02Hz1BTrSVifACpOMQuCvrt7PnXrTz02Hz1BTrSVifACpOMQuCvrt7PnXrTz
+            - listitem [ref=e140]:
+              - link [ref=e141] [cursor=pointer]:
+                - /url: https://rd.rakuten.co.jp/rat/?R2=https%3A%2F%2Fevent.rakuten.co.jp%2Fcampaign%2Fsports%2F%3Fl-id%3Dtop_normal_flashbnr_10_EECDCECB_161279_0_irrcp&acc=1&aid=1&cp.sid=2&cp.tid=2&cp.oid=161279_PC_JS&cp.cid=125462&dmy=02Hz1BTrSVifACpOMQuCvrt7PnXrTz02Hz1BTrSVifACpOMQuCvrt7PnXrTz
+            - listitem [ref=e143]:
+              - link [ref=e144] [cursor=pointer]:
+                - /url: https://rd.rakuten.co.jp/rat/?R2=https%3A%2F%2Fevent.rakuten.co.jp%2Ffather%2Fcoupon%2F05%2F%3Fl-id%3Dtop_normal_flashbnr_10_DFABFBEA_162904_2&acc=1&aid=1&cp.sid=2&cp.tid=2&cp.oid=162904_PC_JS&cp.cid=70651&dmy=02Hz1BTrSVifACpOMQuCvrt7PnXrTz02Hz1BTrSVifACpOMQuCvrt7PnXrTz
+          - generic "Previous Items" [ref=e146] [cursor=pointer]
+          - generic "Next Items" [ref=e148] [cursor=pointer]
+          - list [ref=e151]:
+            - listitem [ref=e152]: "0"
+            - listitem [ref=e153] [cursor=pointer]: "1"
+            - listitem [ref=e154] [cursor=pointer]: "2"
+            - listitem [ref=e155] [cursor=pointer]: "3"
+            - listitem [ref=e156] [cursor=pointer]: "4"
+            - listitem [ref=e157] [cursor=pointer]: "5"
+            - listitem [ref=e158] [cursor=pointer]: "6"
+            - listitem [ref=e159] [cursor=pointer]: "7"
+            - listitem [ref=e160] [cursor=pointer]: "8"
+            - listitem [ref=e161] [cursor=pointer]: "9"
+        - generic [ref=e163]:
+          - generic [ref=e164]:
+            - heading "楽天スーパーDEAL" [level=2] [ref=e165]
+            - link "スーパーDEALをもっと見る" [ref=e167] [cursor=pointer]:
+              - /url: https://event.rakuten.co.jp/superdeal/?l-id=top_normal_superdeal_top01
+          - generic [ref=e168]:
+            - generic [ref=e170]:
+              - list [ref=e172]:
+                - listitem [ref=e173]:
+                  - generic [ref=e174]:
+                    - link "20％ ポイント バック 一度使ったら手放せない極上ヘッドケア" [ref=e175] [cursor=pointer]:
+                      - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=1&e=137&a=2c5e7ae0ab33e1b7232eed324ac93ae5&c=65609d4bb3c0e9e0232eed324ac93ae5&ap=s-id%3Dtop_normal_superdeal_pc
+                      - generic [ref=e178]:
+                        - generic [ref=e179]: 20％
+                        - generic [ref=e180]:
+                          - text: ポイント
+                          - text: バック
+                      - generic [ref=e182]: 一度使ったら手放せない極上ヘッドケア
+                    - generic [ref=e183]: 17,600円
+              - list [ref=e185]:
+                - listitem [ref=e186]:
+                  - generic [ref=e187]:
+                    - link "20％ ポイント バック ワイドシルエットTシャツ" [ref=e188] [cursor=pointer]:
+                      - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=2&e=137&a=ef6c4594583017bf232eed324ac93ae5&c=e53e93528eb1f1dc232eed324ac93ae5&ap=s-id%3Dtop_normal_superdeal_pc
+                      - generic [ref=e191]:
+                        - generic [ref=e192]: 20％
+                        - generic [ref=e193]:
+                          - text: ポイント
+                          - text: バック
+                      - generic [ref=e195]: ワイドシルエットTシャツ
+                    - generic [ref=e196]: 4,427円
+              - list [ref=e198]:
+                - listitem [ref=e199]:
+                  - generic [ref=e200]:
+                    - link "30％ ポイント バック カフェばこPRO│全自動コーヒーメーカー" [ref=e201] [cursor=pointer]:
+                      - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=3&e=137&a=cd07e2068df437f9232eed324ac93ae5&c=c80f0e900241c99e232eed324ac93ae5&ap=s-id%3Dtop_normal_superdeal_pc
+                      - generic [ref=e204]:
+                        - generic [ref=e205]: 30％
+                        - generic [ref=e206]:
+                          - text: ポイント
+                          - text: バック
+                      - generic [ref=e208]: カフェばこPRO│全自動コーヒーメーカー
+                    - generic [ref=e209]: 32,780円
+              - list [ref=e211]:
+                - listitem [ref=e212]:
+                  - generic [ref=e213]:
+                    - link "20％ ポイント バック 【WEB限定】ポケット沢山ビジネスリュック" [ref=e214] [cursor=pointer]:
+                      - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=4&e=137&a=00e3dcf9fcd0b49e232eed324ac93ae5&c=31d2cad1b975d3f3232eed324ac93ae5&ap=s-id%3Dtop_normal_superdeal_pc
+                      - generic [ref=e217]:
+                        - generic [ref=e218]: 20％
+                        - generic [ref=e219]:
+                          - text: ポイント
+                          - text: バック
+                      - generic [ref=e221]: 【WEB限定】ポケット沢山ビジネスリュック
+                    - generic [ref=e222]: 10,395円
+            - link [ref=e223] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e224] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e227]:
+          - heading "Pickup! 注目商品" [level=2] [ref=e228]
+          - link [ref=e230] [cursor=pointer]:
+            - /url: "#"
+          - generic [ref=e232]:
+            - list [ref=e234]:
+              - listitem [ref=e235]:
+                - link "楽天1位！香りが選べる大人気クレンジング" [ref=e236] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=1&e=135&a=51026ec9a39cd893232eed324ac93ae5&c=d49523c475cfd325232eed324ac93ae5
+                  - list [ref=e237]:
+                    - listitem [ref=e238]
+                    - listitem [ref=e239]: 楽天1位！香りが選べる大人気クレンジング
+            - list [ref=e241]:
+              - listitem [ref=e242]:
+                - link "可愛いストラップ♪魅せるシームレスブラ" [ref=e243] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=2&e=135&a=1020205ec401ec9e232eed324ac93ae5&c=da9f730ec7a4ca09232eed324ac93ae5
+                  - list [ref=e244]:
+                    - listitem [ref=e245]
+                    - listitem [ref=e246]: 可愛いストラップ♪魅せるシームレスブラ
+            - list [ref=e248]:
+              - listitem [ref=e249]:
+                - link "生やすなら 発毛剤 ロート製薬 第1類医薬品" [ref=e250] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=3&e=135&a=d8b30dfa9282b02a232eed324ac93ae5&c=6da98df4330dcd7a232eed324ac93ae5
+                  - list [ref=e251]:
+                    - listitem [ref=e252]
+                    - listitem [ref=e253]: 生やすなら 発毛剤 ロート製薬 第1類医薬品
+            - list [ref=e255]:
+              - listitem [ref=e256]:
+                - link "20周年SALE！楽天1位ホテルタオル等100円～" [ref=e257] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=4&e=135&a=153f0d10871064a4232eed324ac93ae5&c=800abbe931fda9eb232eed324ac93ae5
+                  - list [ref=e258]:
+                    - listitem [ref=e259]
+                    - listitem [ref=e260]: 20周年SALE！楽天1位ホテルタオル等100円～
+          - link [ref=e262] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e264]:
+          - generic [ref=e265]:
+            - heading "有名ブランド・ショップ" [level=2] [ref=e266]
+            - link "有名ブランド・ショップをもっと見る" [ref=e268] [cursor=pointer]:
+              - /url: https://event.rakuten.co.jp/brand/?l-id=top_normal_contents_brandshop_all#official-shop
+          - generic [ref=e269]:
+            - generic [ref=e270]:
+              - list [ref=e272]:
+                - listitem [ref=e273]:
+                  - link [ref=e275] [cursor=pointer]:
+                    - /url: https://www.rakuten.co.jp/pearlygates1989/?s-id=top_normal_brandshop_pearlygates1989
+                    - img [ref=e276]
+              - list [ref=e279]:
+                - listitem [ref=e280]:
+                  - link [ref=e282] [cursor=pointer]:
+                    - /url: https://www.rakuten.co.jp/inaba-foods/?s-id=top_normal_brandshop_inaba-foods
+                    - img [ref=e283]
+              - list [ref=e286]:
+                - listitem [ref=e287]:
+                  - link [ref=e289] [cursor=pointer]:
+                    - /url: https://www.rakuten.co.jp/timberland/?s-id=top_normal_brandshop_timberland
+                    - img [ref=e290]
+              - list [ref=e292]:
+                - listitem [ref=e293]:
+                  - link [ref=e295] [cursor=pointer]:
+                    - /url: https://www.rakuten.co.jp/zwilling-shop/?s-id=top_normal_brandshop_zwilling-shop
+                    - img [ref=e296]
+            - link [ref=e297] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e298] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e299]:
+          - heading "あなたにおすすめの商品をチェック" [level=2] [ref=e300]
+          - generic [ref=e301]:
+            - link [ref=e303] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=e305]:
+              - list [ref=e307]:
+                - listitem [ref=e308]:
+                  - generic [ref=e309]:
+                    - link [ref=e311] [cursor=pointer]:
+                      - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=1z-w4MrbfRE&cp=w1AackVRueI&ci=NecooSkkYNA&ii=pFEhMBWelH66F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=IE0wiWDnCZE&ap=s-id%3Dtop_normal_target_ads
+                      - img [ref=e312]
+                    - paragraph [ref=e313]:
+                      - link "プチ あたり前田のクラッカー 大…" [ref=e314] [cursor=pointer]:
+                        - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=1z-w4MrbfRE&cp=w1AackVRueI&ci=NecooSkkYNA&ii=pFEhMBWelH66F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=80mzhtMg7vA&ap=s-id%3Dtop_normal_target_ads
+                    - paragraph [ref=e315]: 1,298円
+              - list [ref=e317]:
+                - listitem [ref=e318]:
+                  - generic [ref=e319]:
+                    - link [ref=e321] [cursor=pointer]:
+                      - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=Q4S4MXdTC7k&cp=w1AackVRueI&ci=PagxCTSyR3c&ii=sPnjOAghl3a6F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=IE0wiWDnCZE&ap=s-id%3Dtop_normal_target_ads
+                      - img [ref=e322]
+                    - paragraph [ref=e323]:
+                      - link "【15%OFFクーポン 5/15限定】【公…" [ref=e324] [cursor=pointer]:
+                        - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=Q4S4MXdTC7k&cp=w1AackVRueI&ci=PagxCTSyR3c&ii=sPnjOAghl3a6F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=80mzhtMg7vA&ap=s-id%3Dtop_normal_target_ads
+                    - paragraph [ref=e325]: 1,500円
+              - list [ref=e327]:
+                - listitem [ref=e328]:
+                  - generic [ref=e329]:
+                    - link [ref=e331] [cursor=pointer]:
+                      - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=4joaM_ExyfU&cp=w1AackVRueI&ci=qL0QBObDOSU&ii=RsK3cxGl64O6F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=IE0wiWDnCZE&ap=s-id%3Dtop_normal_target_ads
+                      - img [ref=e332]
+                    - paragraph [ref=e333]:
+                      - link "【母の日 ギフト スイーツ】 俵シ…" [ref=e334] [cursor=pointer]:
+                        - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=4joaM_ExyfU&cp=w1AackVRueI&ci=qL0QBObDOSU&ii=RsK3cxGl64O6F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=80mzhtMg7vA&ap=s-id%3Dtop_normal_target_ads
+                    - paragraph [ref=e335]: 2,100円〜
+              - list [ref=e337]:
+                - listitem [ref=e338]:
+                  - generic [ref=e339]:
+                    - link [ref=e341] [cursor=pointer]:
+                      - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=ycIfHmzXWZU&cp=w1AackVRueI&ci=FUfWk1FOEzM&ii=Osi9ixrayle6F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=IE0wiWDnCZE&ap=s-id%3Dtop_normal_target_ads
+                      - img [ref=e342]
+                    - paragraph [ref=e343]:
+                      - link "【ふるさと納税】博多通りもん※…" [ref=e344] [cursor=pointer]:
+                        - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=ycIfHmzXWZU&cp=w1AackVRueI&ci=FUfWk1FOEzM&ii=Osi9ixrayle6F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=80mzhtMg7vA&ap=s-id%3Dtop_normal_target_ads
+                    - paragraph [ref=e345]: 18,000円
+              - list [ref=e347]:
+                - listitem [ref=e348]:
+                  - generic [ref=e349]:
+                    - link [ref=e351] [cursor=pointer]:
+                      - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=2nA_aRZQJAg&cp=w1AackVRueI&ci=G2Nznzykdek&ii=C34w9D8Ym_m6F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=IE0wiWDnCZE&ap=s-id%3Dtop_normal_target_ads
+                      - img [ref=e352]
+                    - paragraph [ref=e353]:
+                      - link "カップケーキ 4個セット 送料無料…" [ref=e354] [cursor=pointer]:
+                        - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=2nA_aRZQJAg&cp=w1AackVRueI&ci=G2Nznzykdek&ii=C34w9D8Ym_m6F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=80mzhtMg7vA&ap=s-id%3Dtop_normal_target_ads
+                    - paragraph [ref=e355]: 3,600円
+              - list [ref=e357]:
+                - listitem [ref=e358]:
+                  - generic [ref=e359]:
+                    - link [ref=e361] [cursor=pointer]:
+                      - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=ewGqIj-Qliw&cp=w1AackVRueI&ci=pzG5fskvW7g&ii=eMopGqD_jn26F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=IE0wiWDnCZE&ap=s-id%3Dtop_normal_target_ads
+                      - img [ref=e362]
+                    - paragraph [ref=e363]:
+                      - link "なごみの米屋 なごみるく 4個入…" [ref=e364] [cursor=pointer]:
+                        - /url: https://grp07.ias.rakuten.co.jp/redirect_rpp/?s=80mzhtMg7vA&d=2026-05-16&si=ewGqIj-Qliw&cp=w1AackVRueI&ci=pzG5fskvW7g&ii=eMopGqD_jn26F_XmIb9E5Q&o=AqKS-i4hwvs&r=_C1peT6XYAhhD2wi18Q_koIkizajKzVlsYZhCnbWpbGTiqmMQyq32A&l=OCMKXEumMvg&as=&lg=9L1svX1YB5vtdrpk81cEPPUyLvEJhSsquhf15iG_ROU&v=6iAP9wzkMks0oxtlYaj57OSOCrIOQ4k9qtJ5BtmM2do&j=A1gm5N5yy1s&e=80mzhtMg7vA&ap=s-id%3Dtop_normal_target_ads
+                    - paragraph [ref=e365]: 690円
+            - link [ref=e367] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e370]:
+          - generic [ref=e371]:
+            - heading "24時間タイムセール毎日10時更新" [level=2] [ref=e372]
+            - link "タイムセールをもっと見る" [ref=e374] [cursor=pointer]:
+              - /url: https://event.rakuten.co.jp/bargain/timesale/?l-id=top_normal_timesale01
+          - link [ref=e376] [cursor=pointer]:
+            - /url: "#"
+          - generic [ref=e377]:
+            - list [ref=e379]:
+              - listitem [ref=e380]:
+                - link "＼24h限定1,000円／完全遮光級UVカットパーカー 1,000円" [ref=e381] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=1&e=135&a=20b3f7dc642674a0232eed324ac93ae5&c=6f0b8a88e0e9939f232eed324ac93ae5
+                  - list [ref=e382]:
+                    - listitem [ref=e383]
+                    - listitem [ref=e384]: ＼24h限定1,000円／完全遮光級UVカットパーカー
+                    - listitem [ref=e385]: 1,000円
+            - list [ref=e387]:
+              - listitem [ref=e388]:
+                - link "1枚980円！3枚購入クーポンで！ルームウェアパンツ 1,480円" [ref=e389] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=2&e=139&a=5210aa0ee360c332232eed324ac93ae5&c=300f79ffe1cafec7232eed324ac93ae5
+                  - list [ref=e390]:
+                    - listitem [ref=e391]
+                    - listitem [ref=e392]: 1枚980円！3枚購入クーポンで！ルームウェアパンツ
+                    - listitem [ref=e393]: 1,480円
+            - list [ref=e395]:
+              - listitem [ref=e396]:
+                - link "衝撃80％OFF！ギャバ/GABA［30日分］1,123円⇒送料無料224円！ 224円" [ref=e397] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=3&e=135&a=6fba1d327f811e3e232eed324ac93ae5&c=82ad2963ce6cdf36232eed324ac93ae5
+                  - list [ref=e398]:
+                    - listitem [ref=e399]
+                    - listitem [ref=e400]: 衝撃80％OFF！ギャバ/GABA［30日分］1,123円⇒送料無料224円！
+                    - listitem [ref=e401]: 224円
+            - list [ref=e403]:
+              - listitem [ref=e404]:
+                - link "【冷却プレートでひんやり続く】199段階の爆風ハンディファン 2,475円" [ref=e405] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=4&e=135&a=960edc0e9c149e98232eed324ac93ae5&c=a0fbaa5c3d8c33f1232eed324ac93ae5
+                  - list [ref=e406]:
+                    - listitem [ref=e407]
+                    - listitem [ref=e408]: 【冷却プレートでひんやり続く】199段階の爆風ハンディファン
+                    - listitem [ref=e409]: 2,475円
+          - link [ref=e411] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e414]:
+          - generic [ref=e415]:
+            - heading "有名ブランド特集" [level=2] [ref=e416]
+            - link "有名ブランド特集をもっと見る" [ref=e418] [cursor=pointer]:
+              - /url: https://event.rakuten.co.jp/brand/?l-id=top_normal_contents_nationalbrand#campaign
+          - link [ref=e419] [cursor=pointer]:
+            - /url: "#"
+          - generic [ref=e421]:
+            - list [ref=e423]:
+              - listitem [ref=e424]:
+                - link [ref=e425] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=1&e=137&a=bc99640ab285a8ee232eed324ac93ae5&c=10e21aeeefded776232eed324ac93ae5
+                  - list [ref=e426]:
+                    - listitem [ref=e427]
+                    - listitem
+            - list [ref=e429]:
+              - listitem [ref=e430]:
+                - link [ref=e431] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=2&e=135&a=f4e46ce4753c5ed0232eed324ac93ae5&c=c1b9c55ae93e9afe232eed324ac93ae5
+                  - list [ref=e432]:
+                    - listitem [ref=e433]
+                    - listitem
+            - list [ref=e435]:
+              - listitem [ref=e436]:
+                - link [ref=e437] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=3&e=137&a=12b73c5b122f0a24232eed324ac93ae5&c=55149d7b88f7091a232eed324ac93ae5
+                  - list [ref=e438]:
+                    - listitem [ref=e439]
+                    - listitem
+            - list [ref=e441]:
+              - listitem [ref=e442]:
+                - link [ref=e443] [cursor=pointer]:
+                  - /url: https://grp10.ias.rakuten.co.jp/redirect/?seq=4&e=135&a=3a6292f87506b41e232eed324ac93ae5&c=1b1a28c778210e54232eed324ac93ae5
+                  - list [ref=e444]:
+                    - listitem [ref=e445]
+                    - listitem
+          - link [ref=e446] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e448]:
+          - generic [ref=e449]:
+            - heading "Rmagazine" [level=2] [ref=e450]:
+              - link "Rmagazine" [ref=e451] [cursor=pointer]:
+                - /url: https://event.rakuten.co.jp/rmagazine/?l-id=top_normal_rmagazine_ttl
+                - img "Rmagazine" [ref=e452]
+            - link "Rmagazineを見る" [ref=e454] [cursor=pointer]:
+              - /url: https://event.rakuten.co.jp/rmagazine/?l-id=top_normal_rmagazine_all
+          - generic [ref=e455]:
+            - generic [ref=e456]:
+              - list [ref=e458]:
+                - listitem [ref=e459]:
+                  - link "可愛さも安全性もバッチリ！マイナンバーカードケース" [ref=e461] [cursor=pointer]:
+                    - /url: https://event.rakuten.co.jp/disney/pickup/?l-id=top_normal_rmagazine_0515_disney_pickup
+                    - img [ref=e462]
+                    - paragraph [ref=e463]: 可愛さも安全性もバッチリ！マイナンバーカードケース
+              - list [ref=e466]:
+                - listitem [ref=e467]:
+                  - link "機能性に富んだ最新アイテムをご紹介。" [ref=e469] [cursor=pointer]:
+                    - /url: https://brandavenue.rakuten.co.jp/contents/rfmag/202605/?l-id=top_normal_rmagazine_0515_rfmag
+                    - img [ref=e470]
+                    - paragraph [ref=e471]: 機能性に富んだ最新アイテムをご紹介。
+              - list [ref=e474]:
+                - listitem [ref=e475]:
+                  - link "アイアンマンの人気アーマーが集結！アクションフィギュア" [ref=e477] [cursor=pointer]:
+                    - /url: https://event.rakuten.co.jp/marvel/osha_kore/?l-id=top_normal_rmagazine_0515_marvel_pickup
+                    - img [ref=e478]
+                    - paragraph [ref=e479]: アイアンマンの人気アーマーが集結！アクションフィギュア
+              - list [ref=e482]:
+                - listitem [ref=e483]:
+                  - link "甘いときめきをお届け！スウィートケーキコレクション" [ref=e485] [cursor=pointer]:
+                    - /url: https://event.rakuten.co.jp/sanrio/pickup/?l-id=top_normal_rmagazine_0511_sanrio_pickup
+                    - img [ref=e486]
+                    - paragraph [ref=e487]: 甘いときめきをお届け！スウィートケーキコレクション
+            - link [ref=e488] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e489] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=e490]:
+        - generic [ref=e491]:
+          - paragraph [ref=e492]:
+            - link "SPU" [ref=e493] [cursor=pointer]:
+              - /url: https://event.rakuten.co.jp/campaign/point-up/everyday/point/?l-id=top_normal_leftcolumn_20260201_SPU
+              - img "SPU" [ref=e494]
+          - paragraph [ref=e495]:
+            - link [ref=e496] [cursor=pointer]:
+              - /url: https://rd.rakuten.co.jp/rat?R2=https%3A%2F%2Ffast-delivery-mart.rakuten.co.jp%2F&acc=1&aid=1&etype=redirect&ssc=top&pgn=ichiba_top&compid=%5B%22sokuhai_rd%22%5D&pgs=pc_top_sidenavi
+        - generic [ref=e498]:
+          - generic [ref=e499]:
+            - heading "ジャンル" [level=2] [ref=e500]
+            - link "一覧" [ref=e501] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/category/?l-id=top_normal_gmenu_d_list
+          - list [ref=e502]:
+            - listitem [ref=e503]:
+              - generic [ref=e504]:
+                - generic [ref=e505]: 
+                - heading "ファッション・インナー" [level=3] [ref=e506]
+              - text:    
+            - listitem [ref=e507]:
+              - generic [ref=e508]:
+                - generic [ref=e509]: 
+                - heading "ファッション小物" [level=3] [ref=e510]
+              - text:    
+            - listitem [ref=e511]:
+              - generic [ref=e512]:
+                - generic [ref=e513]: 
+                - heading "食品・スイーツ" [level=3] [ref=e514]
+              - text:  
+            - listitem [ref=e515]:
+              - generic [ref=e516]:
+                - generic [ref=e517]: 
+                - heading "ドリンク・お酒" [level=3] [ref=e518]
+              - text:    
+            - listitem [ref=e519]:
+              - generic [ref=e520]:
+                - generic [ref=e521]: 
+                - heading "日用雑貨・キッチン用品" [level=3] [ref=e522]
+              - text:  
+            - listitem [ref=e523]:
+              - generic [ref=e524]:
+                - generic [ref=e525]: 
+                - heading "コスメ・健康・医薬品" [level=3] [ref=e526]
+              - text:   
+            - listitem [ref=e527]:
+              - generic [ref=e528]:
+                - generic [ref=e529]: 
+                - heading "キッズ・ベビー・玩具" [level=3] [ref=e530]
+              - text:  
+            - listitem [ref=e531]:
+              - generic [ref=e532]:
+                - generic [ref=e533]: 
+                - heading "家電・TV・カメラ" [level=3] [ref=e534]
+              - text:  
+            - listitem [ref=e535]:
+              - generic [ref=e536]:
+                - generic [ref=e537]: 
+                - heading "PC・スマホ・通信" [level=3] [ref=e538]
+              - text:  
+            - listitem [ref=e539]:
+              - generic [ref=e540]:
+                - generic [ref=e541]: 
+                - heading "スポーツ・ゴルフ" [level=3] [ref=e542]
+              - text:  
+            - listitem [ref=e543]:
+              - generic [ref=e544]:
+                - generic [ref=e545]: 
+                - heading "車・バイク" [level=3] [ref=e546]
+              - text:  
+            - listitem [ref=e547]:
+              - generic [ref=e548]:
+                - generic [ref=e549]: 
+                - heading "インテリア・寝具・収納" [level=3] [ref=e550]
+              - text: 
+            - listitem [ref=e551]:
+              - generic [ref=e552]:
+                - generic [ref=e553]: 
+                - heading "ペット・花・DIY工具" [level=3] [ref=e554]
+              - text:  
+            - listitem [ref=e555]:
+              - generic [ref=e556]:
+                - generic [ref=e557]: 
+                - heading "サービス・リフォーム" [level=3] [ref=e558]
+              - text: 
+            - listitem [ref=e559]:
+              - generic [ref=e560]:
+                - generic [ref=e561]: 
+                - heading "ゲーム・ホビー・楽器" [level=3] [ref=e562]
+              - text:   
+            - listitem [ref=e563]:
+              - generic [ref=e564]:
+                - generic [ref=e565]: 
+                - heading "本・電子書籍・音楽" [level=3] [ref=e566]
+              - text:  
+            - heading "楽天のサービス" [level=2] [ref=e568]
+            - list [ref=e569]:
+              - listitem [ref=e570]:
+                - heading "旅行・暮らし" [level=3] [ref=e572]
+              - listitem [ref=e573]:
+                - heading "本・エンタメ" [level=3] [ref=e575]
+              - listitem [ref=e576]:
+                - heading "金融・マネー" [level=3] [ref=e578]
+        - generic [ref=e579]:
+          - generic [ref=e580]:
+            - heading "季節の特集" [level=2] [ref=e581]
+            - list [ref=e582]:
+              - listitem [ref=e583]:
+                - link "父の日特集" [ref=e584] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/father/?l-id=top_normal_menu_scene2026father
+          - generic [ref=e585]:
+            - heading "ショップ・ブランド" [level=2] [ref=e586]
+            - list [ref=e587]:
+              - listitem [ref=e588]:
+                - link "有名ブランド・ショップ" [ref=e589] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/brand/?l-id=top_normal_menu_scene71
+              - listitem [ref=e590]:
+                - link "ブランド公式ショップ" [ref=e591] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/brand/officialshop/?l-id=top_normal_menu_scene90
+              - listitem [ref=e592]:
+                - link "Rakuten LUXURY BEAUTY" [ref=e593] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/beauty/brand/luxe/luxurybeauty/?l-id=top_normal_menu_scene02
+              - listitem [ref=e594]:
+                - link "Rakuten Fashion" [ref=e595] [cursor=pointer]:
+                  - /url: https://brandavenue.rakuten.co.jp/?l-id=top_normal_menu_scene26
+              - listitem [ref=e596]:
+                - link "ディズニー" [ref=e597] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/disney/?l-id=top_normal_menu_scene09
+              - listitem [ref=e598]:
+                - link "マーベル" [ref=e599] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/marvel/?l-id=top_normal_menu_scene23
+              - listitem [ref=e600]:
+                - link "スター・ウォーズ" [ref=e601] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/starwars/?l-id=top_normal_menu_scene30
+              - listitem [ref=e602]:
+                - link "サンリオ" [ref=e603] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/sanrio/?l-id=top_normal_menu_scene28
+              - listitem [ref=e604]:
+                - link "ポケモン" [ref=e605] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/pokemon/?l-id=top_normal_menu_scene95
+              - listitem [ref=e606]:
+                - link "ムーミン" [ref=e607] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/moomin/?l-id=top_normal_menu_scene94
+              - listitem [ref=e608]:
+                - link "Ｊリーグ公式ストア" [ref=e609] [cursor=pointer]:
+                  - /url: https://store.jleague.jp/
+          - generic [ref=e610]:
+            - heading "かしこく、お得に" [level=2] [ref=e611]
+            - list [ref=e612]:
+              - listitem [ref=e613]:
+                - link "楽天スーパーDEAL" [ref=e614] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/superdeal/?l-id=top_normal_menu_scene63
+              - listitem [ref=e615]:
+                - link "24時間タイムセール" [ref=e616] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/bargain/timesale/?l-id=top_normal_menu_scene68
+              - listitem [ref=e617]:
+                - link "楽天リーベイツ（ポイントサイト）" [ref=e618] [cursor=pointer]:
+                  - /url: https://www.rebates.jp/
+              - listitem [ref=e619]:
+                - link "クーポン" [ref=e620] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/coupon/?l-id=top_normal_menu_scene58
+              - listitem [ref=e621]:
+                - link "日用品（楽天24）" [ref=e622] [cursor=pointer]:
+                  - /url: https://24.rakuten.co.jp/?s-id=r24_itop_toku&l-id=top_normal_menu_scene54
+              - listitem [ref=e623]:
+                - link "楽天24エクスプレス" [ref=e624] [cursor=pointer]:
+                  - /url: https://fast-delivery-mart.rakuten.co.jp/
+              - listitem [ref=e625]:
+                - link "楽天ふるさと納税" [ref=e626] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/furusato/?l-id=top_normal_menu_scene66
+              - listitem [ref=e627]:
+                - link "ショッピングチャンネル" [ref=e628] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/campaign/live-shopping/shop/?l-id=top_normal_menu_scene93
+              - listitem [ref=e629]:
+                - link "海外通販（海外からお買い物）" [ref=e630] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/overseas/?l-id=top_normal_menu_scene77
+              - listitem [ref=e631]:
+                - link "定期購入" [ref=e632] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/regular/?l-id=top_normal_menu_scene67
+              - listitem [ref=e633]:
+                - link "楽天学割" [ref=e634] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/young/?l-id=top_normal_menu_scene82
+              - listitem [ref=e635]:
+                - link "楽券（デジタルチケット）" [ref=e636] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/rakken/?l-id=top_normal_menu_scene69
+          - generic [ref=e637]:
+            - heading "エコ・リユース" [level=2] [ref=e638]
+            - listitem [ref=e639]:
+              - link "EARTH MALL" [ref=e640] [cursor=pointer]:
+                - /url: https://event.rakuten.co.jp/earthmall/?l-id=top_normal_menu_scene89
+            - listitem [ref=e641]:
+              - link "ラクマ（フリマアプリ）" [ref=e642] [cursor=pointer]:
+                - /url: https://fril.jp/
+          - generic [ref=e643]:
+            - heading "コラボ企画" [level=2] [ref=e644]
+            - list [ref=e645]:
+              - listitem [ref=e646]:
+                - link "Rmagazine" [ref=e647] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/rmagazine/?l-id=top_normal_menu_scene65
+              - listitem [ref=e648]:
+                - link "全国の名産品（まち楽）" [ref=e649] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/area/?l-id=top_normal_menu_scene_area00
+          - generic [ref=e650]:
+            - heading "トレンド" [level=2] [ref=e651]
+            - list [ref=e652]:
+              - listitem [ref=e653]:
+                - link "ランキング市場" [ref=e654] [cursor=pointer]:
+                  - /url: https://ranking.rakuten.co.jp/?l-id=top_normal_menu_scene55
+              - listitem [ref=e655]:
+                - link "ROOM" [ref=e656] [cursor=pointer]:
+                  - /url: https://room.rakuten.co.jp/
+              - listitem [ref=e657]:
+                - link "Diggly" [ref=e658] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/diggly/?l-id=top_normal_menu_scene96
+          - generic [ref=e659]:
+            - heading "シーン別" [level=2] [ref=e660]
+            - list [ref=e661]:
+              - listitem [ref=e662]:
+                - link "ギフト・贈り物" [ref=e663] [cursor=pointer]:
+                  - /url: https://gift.rakuten.co.jp/?l-id=top_normal_menu_scene57
+              - listitem [ref=e664]:
+                - link "出産・育児（ママ割）" [ref=e665] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/family/?l-id=top_normal_menu_scene62
+              - listitem [ref=e666]:
+                - link "ソーシャルギフト" [ref=e667] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/gift/socialgift/?l-id=top_normal_menu_scene97
+          - generic [ref=e668]:
+            - heading "便利な配送サービス" [level=2] [ref=e669]
+            - list [ref=e670]:
+              - listitem [ref=e671]:
+                - link "コンビニ受取サービス" [ref=e672] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/guide/shipping/cvs/?l-id=top_normal_menu_scene74
+              - listitem [ref=e673]:
+                - link "郵便局受取サービス" [ref=e674] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/guide/shipping/jp/?l-id=top_normal_menu_scene80
+              - listitem [ref=e675]:
+                - link "はこぽす受取サービス" [ref=e676] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/guide/shipping/haco-pos/?l-id=top_normal_menu_scene84
+              - listitem [ref=e677]:
+                - link "郵便局ポイントプログラム" [ref=e678] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/guide/shipping/jp/point-pg/?l-id=top_normal_menu_scene85
+              - listitem [ref=e679]:
+                - link "店頭受取サービス" [ref=e680] [cursor=pointer]:
+                  - /url: https://event.rakuten.co.jp/instore_pickup/?l-id=top_normal_menu_scene79
+              - listitem [ref=e681]:
+                - link "海外配送サービス" [ref=e682] [cursor=pointer]:
+                  - /url: https://globalexpress.rakuten.co.jp/beginner/ichiba/?scid=rmp_ja_ich_top_pcleftnav_unpaid&l-id=top_normal_menu_scene92
+        - paragraph [ref=e683]:
+          - link [ref=e684] [cursor=pointer]:
+            - /url: https://rd.rakuten.co.jp/rat?R2=https%3A%2F%2Fkuji.rakuten.co.jp%2Ff3a3832d0c&acc=1&aid=1&etype=redirect&ssc=top&pgn=ichiba_top&compid=%5B%22kuji_rd%22%5D&pgs=pc_top_sidenavi_kuji
+    - generic [ref=e686]:
+      - heading [level=2] [ref=e687]
+      - link [ref=e689] [cursor=pointer]:
+        - /url: https://event.rakuten.co.jp/guide/shipping/sustainable/?l-id=top_normal_government_redelivery
+    - generic [ref=e691]:
+      - heading "楽天グループのおすすめ特集" [level=2] [ref=e692]
+      - generic [ref=e695]:
+        - generic [ref=e696]:
+          - list [ref=e698]:
+            - listitem [ref=e699]:
+              - link "初めて利用キャンペーン" [ref=e701] [cursor=pointer]:
+                - /url: https://rd.rakuten.co.jp/rat?R2=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fuserm%2Fxu%2FLBbnt%2F&acc=1&aid=1&etype=redirect&ssc=top&pgn=ichiba_top&compid=%5B%22travel_6000pt_20251104_rd%22%5D&pgs=pc_top_group-content
+                - generic [ref=e702]:
+                  - term [ref=e703]:
+                    - img [ref=e704]
+                  - definition [ref=e705]:
+                    - img [ref=e706]
+                  - definition [ref=e707]: 初めて利用キャンペーン
+          - list [ref=e709]:
+            - listitem [ref=e710]:
+              - link "年会費永年無料" [ref=e712] [cursor=pointer]:
+                - /url: https://rd.rakuten.co.jp/rat?R2=https%3A%2F%2Fwww.rakuten-card.co.jp%2Fcampaign%2Frakuten_card%2Frakuten%2F%3Fscid%3Dwi_grp_gmx_rtc_ich_top_grpcpn&acc=1&aid=1&etype=redirect&ssc=top&pgn=ichiba_top&compid=%5B%22card_5000pt_20260115_rd%22%5D&pgs=pc_top_group-content
+                - generic [ref=e713]:
+                  - term [ref=e714]:
+                    - img [ref=e715]
+                  - definition [ref=e716]:
+                    - img [ref=e717]
+                  - definition [ref=e718]: 年会費永年無料
+          - list [ref=e720]:
+            - listitem [ref=e721]:
+              - link "PCブラウザも楽天ウェブ検索" [ref=e723] [cursor=pointer]:
+                - /url: https://rd.rakuten.co.jp/rat?R2=https%3A%2F%2Ftoolbar.rakuten.co.jp%2Fintro%2Fcampaign%2Fdesktop%2Finfo%2F%3Fscid%3Dwi_grp_gmx_too_ich_top_grpcpn_new1000&acc=1&aid=1&etype=redirect&ssc=top&pgn=ichiba_top&compid=%5B%22toolbar_1000pt_20251201_rd%22%5D&pgs=pc_top_group-content
+                - generic [ref=e724]:
+                  - term [ref=e725]:
+                    - img [ref=e726]
+                  - definition [ref=e727]:
+                    - img [ref=e728]
+                  - definition [ref=e729]: PCブラウザも楽天ウェブ検索
+          - list [ref=e731]:
+            - listitem [ref=e732]:
+              - link "楽天ポイントでおトクに投資！" [ref=e734] [cursor=pointer]:
+                - /url: https://rd.rakuten.co.jp/rat?R2=https%3A%2F%2Fr10.to%2FhNe1Sb&acc=1&aid=1&etype=redirect&ssc=top&pgn=ichiba_top&compid=%5B%22securities_2000pt_20251104_rd%22%5D&pgs=pc_top_group-content
+                - generic [ref=e735]:
+                  - term [ref=e736]:
+                    - img [ref=e737]
+                  - definition [ref=e738]:
+                    - img [ref=e739]
+                  - definition [ref=e740]: 楽天ポイントでおトクに投資！
+          - list [ref=e742]:
+            - listitem [ref=e743]:
+              - link "楽天でんきでポイント貯まる！" [ref=e745] [cursor=pointer]:
+                - /url: https://rd.rakuten.co.jp/rat?R2=https%3A%2F%2Fenergy.rakuten.co.jp%2Fcampaign%2Flp%2Fpoint%2Fenergy%2F%3Fscid%3Dwi_grp_gmx_ene_ich_top_grpcpn%26argument%3DOqP7rSBI%26dmai%3Dg_0024&acc=1&aid=1&etype=redirect&ssc=top&pgn=ichiba_top&compid=%5B%22denki_5000pt_20260202_rd%22%5D&pgs=pc_top_group-content
+                - generic [ref=e746]:
+                  - term [ref=e747]:
+                    - img [ref=e748]
+                  - definition [ref=e749]:
+                    - img [ref=e750]
+                  - definition [ref=e751]: 楽天でんきでポイント貯まる！
+        - link [ref=e752] [cursor=pointer]:
+          - /url: "#"
+        - link [ref=e754] [cursor=pointer]:
+          - /url: "#"
+    - generic [ref=e756]:
+      - generic [ref=e757]:
+        - generic [ref=e758]:
+          - heading "楽天市場ガイド" [level=2] [ref=e759]
+          - list [ref=e760]:
+            - listitem [ref=e761]:
+              - link "初めての方へ" [ref=e762] [cursor=pointer]:
+                - /url: https://event.rakuten.co.jp/beginner/?l-id=top_normal_guide02
+            - listitem [ref=e763]:
+              - link "Rakuten Ichiba English Guide" [ref=e764] [cursor=pointer]:
+                - /url: https://event.rakuten.co.jp/beginner/en/?l-id=top_normal_guide10
+            - listitem [ref=e765]:
+              - link "安心・安全への取り組み" [ref=e766] [cursor=pointer]:
+                - /url: https://event.rakuten.co.jp/anshin/?l-id=top_normal_guide08
+            - listitem [ref=e767]:
+              - link "無料メルマガ申し込み" [ref=e768] [cursor=pointer]:
+                - /url: https://emagazine.rakuten.co.jp/ns?act=apply&l-id=top_normal_guide03
+            - listitem [ref=e769]:
+              - link "楽天市場配送ガイド（受取方法）" [ref=e770] [cursor=pointer]:
+                - /url: https://event.rakuten.co.jp/guide/shipping/?l-id=top_normal_guide09
+            - listitem [ref=e771]:
+              - link "楽天ショッピングサービスご利用規約" [ref=e772] [cursor=pointer]:
+                - /url: https://www.rakuten.co.jp/doc/info/rule/ichiba_shopping.html?l-id=top_normal_guide07
+            - listitem [ref=e773]:
+              - link "ヘルプ" [ref=e774] [cursor=pointer]:
+                - /url: https://ichiba.faq.rakuten.net?l-id=top_normal_guide04
+            - listitem [ref=e775]:
+              - list [ref=e776]:
+                - listitem [ref=e777]:
+                  - link "注文内容確認" [ref=e778] [cursor=pointer]:
+                    - /url: https://order.my.rakuten.co.jp/?page=search&l-id=top_normal_guide05
+                  - text: /
+                  - link "楽天のメルマガを停止" [ref=e779] [cursor=pointer]:
+                    - /url: https://emagazine.rakuten.co.jp/ns?act=chg_news&f=member&l-id=top_normal_guide06
+        - generic [ref=e780]:
+          - heading "楽天でビジネス" [level=2] [ref=e781]
+          - generic [ref=e782]:
+            - term [ref=e783]:
+              - link "楽天市場出店のご案内" [ref=e784] [cursor=pointer]:
+                - /url: https://www.rakuten.co.jp/ec/?camp=70110000000UyVP&scid=wi_ich_footer_guide_top
+            - definition [ref=e785]:
+              - link "市場出店のお申込" [ref=e786] [cursor=pointer]:
+                - /url: https://ecappfrm.rakuten.co.jp/ichiba/entry/tg/gr/?camp=70110000000tpcw&scid=wi_ich__footer_guide_top_direct
+              - text: /
+              - link "資料のご請求" [ref=e787] [cursor=pointer]:
+                - /url: https://ecappfrm.rakuten.co.jp/lead/?camp=70110000000UyVP&scid=wi_ich_footer_guide_top_rfi&fcont=f
+            - definition [ref=e788]:
+              - link "市場出店プラン・出店費用" [ref=e789] [cursor=pointer]:
+                - /url: https://www.rakuten.co.jp/ec/plan/?camp=70110000000UyVP&scid=wi_ich_footer_guide_plan
+            - definition [ref=e790]:
+              - link "市場出店までの流れ" [ref=e791] [cursor=pointer]:
+                - /url: https://www.rakuten.co.jp/ec/open/?camp=70110000000UyVP&scid=wi_ich_footer_guide_open
+            - definition [ref=e792]:
+              - link "ネットショップ開業ノウハウ" [ref=e793] [cursor=pointer]:
+                - /url: https://www.rakuten.co.jp/ec/start/knowhow/?camp=70110000000UyVP&scid=wi_ich_footer_guide_start_knowhow
+            - definition [ref=e794]:
+              - link "メーカーソリューションナビ（販促サポート）" [ref=e795] [cursor=pointer]:
+                - /url: https://maker-showroom.rakuten.co.jp/solution/
+            - definition [ref=e796]:
+              - link "楽天ポイント（オンライン）" [ref=e797] [cursor=pointer]:
+                - /url: https://pointonline.rakuten.co.jp/service/
+            - definition [ref=e798]:
+              - link "楽天ペイ（実店舗決済）" [ref=e799] [cursor=pointer]:
+                - /url: https://smartpay.rakuten.co.jp/
+      - generic [ref=e800]:
+        - generic [ref=e801]:
+          - heading "楽天市場アプリ" [level=2] [ref=e802]
+          - paragraph [ref=e803]:
+            - link "アプリなら便利でお得な通知が受け取れる！" [ref=e804] [cursor=pointer]:
+              - /url: https://event.rakuten.co.jp/app/?l-id=top_normal_footer_app01
+          - generic [ref=e805]:
+            - list [ref=e806]:
+              - listitem [ref=e807]: iPhone版アプリ
+              - listitem [ref=e808]:
+                - link "iOS版" [ref=e809] [cursor=pointer]:
+                  - /url: https://itunes.apple.com/jp/app/id419267350/
+                  - img "iOS版" [ref=e810]
+            - list [ref=e812]:
+              - listitem [ref=e813]: Android版アプリ
+              - listitem [ref=e814]:
+                - link "Android版" [ref=e815] [cursor=pointer]:
+                  - /url: https://app.adjust.com/scqmzg?campaign=EXP_ichiba&adgroup=PC_top&creative=footerButton_20150326
+                  - img "Android版" [ref=e816]
+        - generic [ref=e818]:
+          - definition [ref=e820]:
+            - link "楽天クラッチ募金" [ref=e821] [cursor=pointer]:
+              - /url: https://corp.rakuten.co.jp/donation/
+          - definition [ref=e822]:
+            - link "サステナビリティ" [ref=e823] [cursor=pointer]:
+              - /url: https://corp.rakuten.co.jp/csr/it-school/
+    - generic [ref=e824]:
+      - generic [ref=e826]:
+        - term [ref=e827]: 楽天のサービスご利用上のご注意
+        - definition [ref=e828]: ※商品情報の更新は定期的に行われているため、実際の商品ページの内容（価格、在庫表示等）とは異なる場合がございます。
+        - definition [ref=e829]: ※商品についてのお問合わせは、各ショップまでお願いします。
+        - definition [ref=e830]:
+          - text: ※当社の個人情報の取り扱いに関しては
+          - link "「個人情報保護方針」" [ref=e831] [cursor=pointer]:
+            - /url: https://privacy.rakuten.co.jp/
+          - text: をご覧下さい。
+      - generic [ref=e833]:
+        - term [ref=e834]:
+          - link "楽天における情報セキュリティの取り組みについて" [ref=e835] [cursor=pointer]:
+            - /url: https://corp.rakuten.co.jp/security/
+        - definition [ref=e836]: ※楽天市場はSSLに対応しているので、クレジットカード番号は暗号化して送信されます。
+      - generic [ref=e837]:
+        - generic [ref=e838]:
+          - term [ref=e839]:
+            - link "安心してお買い物いただくための取り組みについて" [ref=e840] [cursor=pointer]:
+              - /url: https://event.rakuten.co.jp/anshin/
+          - definition [ref=e841]: ※楽天独自のガイドラインを設け、違反がないかを日々パトロールしています。
+        - link "あんしん 楽天だから、安心！安全！" [ref=e843] [cursor=pointer]:
+          - /url: https://event.rakuten.co.jp/anshin/anshinshopping/
+    - generic [ref=e845]:
+      - heading "楽天のサービス" [level=2] [ref=e846]
+      - generic [ref=e847]:
+        - generic [ref=e848]:
+          - heading "お買い物" [level=3] [ref=e849]
+          - list [ref=e850]:
+            - listitem [ref=e851]:
+              - link "楽天ブックス" [ref=e852] [cursor=pointer]:
+                - /url: https://books.rakuten.co.jp/
+            - listitem [ref=e853]:
+              - link "楽天Kobo電子書籍ストア" [ref=e854] [cursor=pointer]:
+                - /url: https://books.rakuten.co.jp/e-book/
+            - listitem [ref=e855]:
+              - link "楽天24" [ref=e856] [cursor=pointer]:
+                - /url: https://24.rakuten.co.jp/
+            - listitem [ref=e857]:
+              - link "楽天24エクスプレス" [ref=e858] [cursor=pointer]:
+                - /url: https://fast-delivery-mart.rakuten.co.jp/
+            - listitem [ref=e859]:
+              - link "楽天ビック" [ref=e860] [cursor=pointer]:
+                - /url: https://biccamera.rakuten.co.jp/
+            - listitem [ref=e861]:
+              - link "Rakuten Fashion" [ref=e862] [cursor=pointer]:
+                - /url: https://brandavenue.rakuten.co.jp/
+            - listitem [ref=e863]:
+              - link "楽券" [ref=e864] [cursor=pointer]:
+                - /url: https://event.rakuten.co.jp/rakken/
+            - listitem [ref=e865]:
+              - link "ラクマ" [ref=e866] [cursor=pointer]:
+                - /url: https://fril.jp/
+            - listitem [ref=e867]:
+              - link "楽天マート" [ref=e868] [cursor=pointer]:
+                - /url: https://sm.rakuten.co.jp/
+            - listitem [ref=e869]:
+              - link "楽天全国スーパー" [ref=e870] [cursor=pointer]:
+                - /url: https://netsuper.rakuten.co.jp/?scid=wi_ich_footer_zsu_top
+            - listitem [ref=e871]:
+              - link "楽天リーベイツ" [ref=e872] [cursor=pointer]:
+                - /url: https://www.rebates.jp/
+            - listitem [ref=e873]:
+              - link "ROOM" [ref=e874] [cursor=pointer]:
+                - /url: https://room.rakuten.co.jp/
+            - listitem [ref=e875]:
+              - link "楽天RaCoupon" [ref=e876] [cursor=pointer]:
+                - /url: https://coupon.rakuten.co.jp/
+            - listitem [ref=e877]:
+              - link "Ｊリーグオンラインストア" [ref=e878] [cursor=pointer]:
+                - /url: https://store.jleague.jp/
+            - listitem [ref=e879]:
+              - link "楽天グローバルエクスプレス" [ref=e880] [cursor=pointer]:
+                - /url: https://globalexpress.rakuten.co.jp/beginner/ichiba/
+          - heading "カード・決済" [level=3] [ref=e881]
+          - list [ref=e882]:
+            - listitem [ref=e883]:
+              - link "楽天カード" [ref=e884] [cursor=pointer]:
+                - /url: https://www.rakuten-card.co.jp/campaign/rakuten_card/
+            - listitem [ref=e885]:
+              - link "楽天ペイ（オンライン決済）" [ref=e886] [cursor=pointer]:
+                - /url: https://checkout.rakuten.co.jp/shopping/
+            - listitem [ref=e887]:
+              - link "楽天ペイ（スマホ決済）" [ref=e888] [cursor=pointer]:
+                - /url: https://pay.rakuten.co.jp/detail/
+            - listitem [ref=e889]:
+              - link "楽天Edy" [ref=e890] [cursor=pointer]:
+                - /url: https://edy.rakuten.co.jp/
+          - heading "銀行・証券・保険" [level=3] [ref=e891]
+          - list [ref=e892]:
+            - listitem [ref=e893]:
+              - link "楽天銀行" [ref=e894] [cursor=pointer]:
+                - /url: https://www.rakuten-bank.co.jp/
+            - listitem [ref=e895]:
+              - link "楽天証券" [ref=e896] [cursor=pointer]:
+                - /url: https://r10.to/hztIzr
+            - listitem [ref=e897]:
+              - link "楽天ウォレット" [ref=e898] [cursor=pointer]:
+                - /url: https://www.rakuten-wallet.co.jp/
+            - listitem [ref=e899]:
+              - link "楽天投信投資顧問" [ref=e900] [cursor=pointer]:
+                - /url: https://www.rakuten-toushin.co.jp/
+            - listitem [ref=e901]:
+              - link "楽天損保" [ref=e902] [cursor=pointer]:
+                - /url: https://www.rakuten-sonpo.co.jp/
+            - listitem [ref=e903]:
+              - link "楽天生命" [ref=e904] [cursor=pointer]:
+                - /url: https://www.rakuten-life.co.jp/
+            - listitem [ref=e905]:
+              - link "楽天 自動車保険一括見積り" [ref=e906] [cursor=pointer]:
+                - /url: https://insurance.rakuten.co.jp/car/
+            - listitem [ref=e907]:
+              - link "楽天 超かんたん保険" [ref=e908] [cursor=pointer]:
+                - /url: https://www.rakuten.co.jp/r-hoken/
+            - listitem [ref=e909]:
+              - link "保険の比較" [ref=e910] [cursor=pointer]:
+                - /url: https://hoken.rakuten.co.jp/?scid=wi_ich_top_footer
+            - listitem [ref=e911]:
+              - link "楽天ペット保険" [ref=e912] [cursor=pointer]:
+                - /url: https://www.rakuten-ssi.co.jp/product/
+        - generic [ref=e913]:
+          - heading "旅行・レジャー" [level=3] [ref=e914]
+          - list [ref=e915]:
+            - listitem [ref=e916]:
+              - link "楽天トラベル" [ref=e917] [cursor=pointer]:
+                - /url: https://travel.rakuten.co.jp/
+            - listitem [ref=e918]:
+              - link "楽天トラベル 観光体験" [ref=e919] [cursor=pointer]:
+                - /url: https://experiences.travel.rakuten.co.jp/?scid=wi_ich_txp_pc-top-footer
+            - listitem [ref=e920]:
+              - link "楽天トラベルキャンプ" [ref=e921] [cursor=pointer]:
+                - /url: https://camp.travel.rakuten.co.jp/?scid=wi_ich_tcp_top_footer
+            - listitem [ref=e922]:
+              - link "Rakuten STAY" [ref=e923] [cursor=pointer]:
+                - /url: https://stay.rakuten.co.jp/?scid=wi_ich_top_footer_rs_01
+            - listitem [ref=e924]:
+              - link "Rakuten Oyado" [ref=e925] [cursor=pointer]:
+                - /url: https://vacation-stay.jp/?scid=wi_ich_top_footer_vs_01
+            - listitem [ref=e926]:
+              - link "楽天カーシェア" [ref=e927] [cursor=pointer]:
+                - /url: https://carshare.rakuten.co.jp/?scid=wi_grp_gmx_carshare_ich_top_footer
+            - listitem [ref=e928]:
+              - link "楽天GORA" [ref=e929] [cursor=pointer]:
+                - /url: https://gora.golf.rakuten.co.jp/?scid=wi_ich_gra_top_footer
+            - listitem [ref=e930]:
+              - link "楽天toto" [ref=e931] [cursor=pointer]:
+                - /url: https://toto.rakuten.co.jp/
+            - listitem [ref=e932]:
+              - link "楽天×宝くじ" [ref=e933] [cursor=pointer]:
+                - /url: https://takarakuji.rakuten.co.jp/?scid=wi_tkk_ichibatop_01
+            - listitem [ref=e934]:
+              - link "楽天競馬" [ref=e935] [cursor=pointer]:
+                - /url: https://keiba.rakuten.co.jp/
+            - listitem [ref=e936]:
+              - link "Kドリームス" [ref=e937] [cursor=pointer]:
+                - /url: https://keirin.kdreams.jp/
+          - heading "モバイル・通信・情報" [level=3] [ref=e938]
+          - list [ref=e939]:
+            - listitem [ref=e940]:
+              - link "楽天モバイル" [ref=e941] [cursor=pointer]:
+                - /url: https://mobile.rakuten.co.jp/
+            - listitem [ref=e942]:
+              - link "楽天ひかり" [ref=e943] [cursor=pointer]:
+                - /url: https://network.mobile.rakuten.co.jp/hikari/?scid=wi_rmb_ich_top_footer
+            - listitem [ref=e944]:
+              - link "楽天でんわ" [ref=e945] [cursor=pointer]:
+                - /url: https://denwa.rakuten.co.jp/
+            - listitem [ref=e946]:
+              - link "楽天Infoseek" [ref=e947] [cursor=pointer]:
+                - /url: https://www.infoseek.co.jp/
+            - listitem [ref=e948]:
+              - link "楽天ウェブ検索" [ref=e949] [cursor=pointer]:
+                - /url: https://websearch.rakuten.co.jp/
+            - listitem [ref=e950]:
+              - link "楽天アフィリエイト" [ref=e951] [cursor=pointer]:
+                - /url: https://affiliate.rakuten.co.jp/
+            - listitem [ref=e952]:
+              - link "リンクシェア アフィリエイト" [ref=e953] [cursor=pointer]:
+                - /url: https://www.linkshare.ne.jp/
+            - listitem [ref=e954]:
+              - link "楽天ブログ" [ref=e955] [cursor=pointer]:
+                - /url: https://plaza.rakuten.co.jp/
+            - listitem [ref=e956]:
+              - link "Rakuten Viber" [ref=e957] [cursor=pointer]:
+                - /url: https://viber.co.jp/
+          - heading "動画・エンタメ" [level=3] [ref=e958]
+          - list [ref=e959]:
+            - listitem [ref=e960]:
+              - link "Rチャンネル" [ref=e961] [cursor=pointer]:
+                - /url: https://channel.rakuten.co.jp/
+            - listitem [ref=e962]:
+              - link "Viki" [ref=e963] [cursor=pointer]:
+                - /url: https://www.viki.com/
+            - listitem [ref=e964]:
+              - link "楽天マガジン" [ref=e965] [cursor=pointer]:
+                - /url: https://magazine.rakuten.co.jp/
+            - listitem [ref=e966]:
+              - link "楽天チケット" [ref=e967] [cursor=pointer]:
+                - /url: https://ticket.rakuten.co.jp/
+            - listitem [ref=e968]:
+              - link "Rakuten Music" [ref=e969] [cursor=pointer]:
+                - /url: https://music.rakuten.co.jp/
+            - listitem [ref=e970]:
+              - link "みんなのチケット" [ref=e971] [cursor=pointer]:
+                - /url: https://nft.rakuten.co.jp/
+            - listitem [ref=e972]:
+              - link "楽天イーグルス" [ref=e973] [cursor=pointer]:
+                - /url: https://www.rakuteneagles.jp/
+            - listitem [ref=e974]:
+              - link "ヴィッセル神戸" [ref=e975] [cursor=pointer]:
+                - /url: https://www.vissel-kobe.co.jp/
+        - generic [ref=e976]:
+          - heading "暮らし" [level=3] [ref=e977]
+          - list [ref=e978]:
+            - listitem [ref=e979]:
+              - link "楽天でんき" [ref=e980] [cursor=pointer]:
+                - /url: https://energy.rakuten.co.jp/electricity/?scid=wi_ich_ene_bmd_bmd_fter
+            - listitem [ref=e981]:
+              - link "楽天ガス" [ref=e982] [cursor=pointer]:
+                - /url: https://energy.rakuten.co.jp/gas/
+            - listitem [ref=e983]:
+              - link "ヨヤクスリ" [ref=e984] [cursor=pointer]:
+                - /url: https://www.yoyakusuri.com/
+            - listitem [ref=e985]:
+              - link "楽天ヘルスケア" [ref=e986] [cursor=pointer]:
+                - /url: https://healthcare.rakuten.co.jp/
+            - listitem [ref=e987]:
+              - link "楽天シニア" [ref=e988] [cursor=pointer]:
+                - /url: https://senior.rakuten.co.jp/
+            - listitem [ref=e989]:
+              - link "楽天ビューティ" [ref=e990] [cursor=pointer]:
+                - /url: https://beauty.rakuten.co.jp/
+            - listitem [ref=e991]:
+              - link "楽天レシピ" [ref=e992] [cursor=pointer]:
+                - /url: https://recipe.rakuten.co.jp/
+            - listitem [ref=e993]:
+              - link "楽天ぐるなび" [ref=e994] [cursor=pointer]:
+                - /url: https://www.gnavi.co.jp/
+            - listitem [ref=e995]:
+              - link "楽天Car" [ref=e996] [cursor=pointer]:
+                - /url: https://car.rakuten.co.jp/
+            - listitem [ref=e997]:
+              - link "楽天Car車検" [ref=e998] [cursor=pointer]:
+                - /url: https://shaken.rakuten.co.jp/
+            - listitem [ref=e999]:
+              - link "楽天写真館" [ref=e1000] [cursor=pointer]:
+                - /url: https://shashinkan.rakuten.co.jp/
+            - listitem [ref=e1001]:
+              - link "楽天不動産" [ref=e1002] [cursor=pointer]:
+                - /url: https://realestate.rakuten.co.jp/
+            - listitem [ref=e1003]:
+              - link "楽天家計簿" [ref=e1004] [cursor=pointer]:
+                - /url: https://personal-finance.rakuten.co.jp/?scid=wi_ich_kakeibotop_footer
+          - heading "ポイント" [level=3] [ref=e1005]
+          - list [ref=e1006]:
+            - listitem [ref=e1007]:
+              - link "楽天ポイントカード" [ref=e1008] [cursor=pointer]:
+                - /url: https://pointcard.rakuten.co.jp/
+            - listitem [ref=e1009]:
+              - link "楽天ポイントモール" [ref=e1010] [cursor=pointer]:
+                - /url: https://pointmall.rakuten.co.jp/
+            - listitem [ref=e1011]:
+              - link "楽天スーパーポイントスクリーン" [ref=e1012] [cursor=pointer]:
+                - /url: https://screen.rakuten.co.jp/
+            - listitem [ref=e1013]:
+              - link "Rakuten Pasha" [ref=e1014] [cursor=pointer]:
+                - /url: https://pasha.rakuten.co.jp/
+            - listitem [ref=e1015]:
+              - link "楽天チェック" [ref=e1016] [cursor=pointer]:
+                - /url: https://check.rakuten.co.jp/
+            - listitem [ref=e1017]:
+              - link "楽天インサイト" [ref=e1018] [cursor=pointer]:
+                - /url: https://member.insight.rakuten.co.jp/?scid=wi_grp_ichi_footer
+            - listitem [ref=e1019]:
+              - link "楽天超ミニバイト" [ref=e1020] [cursor=pointer]:
+                - /url: https://minijob.rakuten.co.jp/
+          - heading "Global" [level=3] [ref=e1021]
+          - list [ref=e1022]:
+            - listitem [ref=e1023]:
+              - link "台湾 (台灣)" [ref=e1024] [cursor=pointer]:
+                - /url: https://www.rakuten.com.tw/
+            - listitem [ref=e1025]:
+              - link "アメリカ (United States)" [ref=e1026] [cursor=pointer]:
+                - /url: https://www.rakuten.com/
+            - listitem [ref=e1027]:
+              - link "フランス (France)" [ref=e1028] [cursor=pointer]:
+                - /url: https://fr.shopping.rakuten.com/
+            - listitem [ref=e1029]:
+              - link "ドイツ (Deutschland)" [ref=e1030] [cursor=pointer]:
+                - /url: https://www.rakuten.de/
+    - generic [ref=e1031]:
+      - link "5/17(日)メンテナンス実施のお知らせ" [ref=e1034] [cursor=pointer]:
+        - /url: https://www.rakuten.co.jp/aboutus/am/notice.html
+      - link "プラットフォームの透明性及び公正性の向上に関する取り組みについて" [ref=e1036] [cursor=pointer]:
+        - /url: https://ichiba.faq.rakuten.net/detail/000017555
+        - paragraph [ref=e1037]: プラットフォームの透明性及び公正性の向上に関する取り組みについて
+      - link "楽天を装った不審なメール・WEBサイトにご注意ください" [ref=e1039] [cursor=pointer]:
+        - /url: https://ichiba.faq.rakuten.net/detail/000013315
+        - paragraph [ref=e1040]: 楽天を装った不審なメール・WEBサイトにご注意ください
+      - link "楽天グループの新たなセキュリティ対策と会員規約一部改定のお知らせ" [ref=e1042] [cursor=pointer]:
+        - /url: https://corp.faq.rakuten.net/rakutenid/s/detail/000008662
+        - paragraph [ref=e1043]: 楽天グループの新たなセキュリティ対策と会員規約一部改定のお知らせ
+    - generic [ref=e1044]:
+      - paragraph [ref=e1045]:
+        - img "楽天グループ株式会社" [ref=e1046]
+      - paragraph [ref=e1047]:
+        - link "Go Green Together" [ref=e1048] [cursor=pointer]:
+          - /url: https://corp.rakuten.co.jp/event/climateaction/?scid=wi_ich_gogreen_footer
+          - img "Go Green Together" [ref=e1049]
+      - list [ref=e1050]:
+        - listitem [ref=e1051]:
+          - link "会社概要" [ref=e1052] [cursor=pointer]:
+            - /url: https://corp.rakuten.co.jp/
+        - listitem [ref=e1053]:
+          - link "投資家向け情報" [ref=e1054] [cursor=pointer]:
+            - /url: https://corp.rakuten.co.jp/investors/
+          - text: "["
+          - link "Investor Relations" [ref=e1055] [cursor=pointer]:
+            - /url: https://global.rakuten.com/corp/investors/
+          - text: "]"
+        - listitem [ref=e1056]:
+          - link "社会的責任[CSR]" [ref=e1057] [cursor=pointer]:
+            - /url: https://corp.rakuten.co.jp/csr/
+        - listitem [ref=e1058]:
+          - link "プレスルーム" [ref=e1059] [cursor=pointer]:
+            - /url: https://corp.rakuten.co.jp/news/press/
+        - listitem [ref=e1060]:
+          - link "採用情報" [ref=e1061] [cursor=pointer]:
+            - /url: https://corp.rakuten.co.jp/careers/
+        - listitem [ref=e1062]:
+          - link "個人情報保護方針" [ref=e1063] [cursor=pointer]:
+            - /url: https://privacy.rakuten.co.jp/
+    - paragraph [ref=e1065]: © Rakuten Group, Inc.
+  - img [ref=e1066]

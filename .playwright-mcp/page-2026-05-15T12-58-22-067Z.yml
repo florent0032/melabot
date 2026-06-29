@@ -1,0 +1,464 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - list [ref=e6]:
+        - listitem [ref=e7]:
+          - link "首页" [ref=e8] [cursor=pointer]:
+            - /url: //www.bilibili.com
+            - img [ref=e9]
+            - generic [ref=e11]: 首页
+        - listitem [ref=e12]:
+          - link "番剧" [ref=e13] [cursor=pointer]:
+            - /url: //www.bilibili.com/anime/
+        - listitem [ref=e14]:
+          - link "直播" [ref=e15] [cursor=pointer]:
+            - /url: //live.bilibili.com
+        - listitem [ref=e16]:
+          - link "游戏中心" [ref=e17] [cursor=pointer]:
+            - /url: //game.bilibili.com/platform
+        - listitem [ref=e18]:
+          - link "会员购" [ref=e19] [cursor=pointer]:
+            - /url: //show.bilibili.com/platform/home.html?msource=pc_web
+        - listitem [ref=e20]:
+          - link "漫画" [ref=e21] [cursor=pointer]:
+            - /url: //manga.bilibili.com?from=bill_top_mnav
+        - listitem [ref=e22]:
+          - link "赛事" [ref=e23] [cursor=pointer]:
+            - /url: //www.bilibili.com/match/home/
+        - listitem [ref=e24]:
+          - link "下载客户端" [ref=e25] [cursor=pointer]:
+            - /url: //app.bilibili.com
+            - img [ref=e26]
+            - generic [ref=e29]: 下载客户端
+      - generic [ref=e33]:
+        - textbox "网友暮雨" [ref=e35]
+        - img [ref=e37] [cursor=pointer]
+      - list [ref=e39]:
+        - listitem [ref=e40] [cursor=pointer]:
+          - listitem [ref=e41]:
+            - generic [ref=e43]: 登录
+            - generic [ref=e46]:
+              - paragraph [ref=e47]: 登录后你可以：
+              - generic [ref=e48]:
+                - generic [ref=e49]:
+                  - img [ref=e50]
+                  - generic [ref=e54]: 免费看高清视频
+                - generic [ref=e55]:
+                  - img [ref=e56]
+                  - generic [ref=e59]: 多端同步播放记录
+                - generic [ref=e60]:
+                  - img [ref=e61]
+                  - generic [ref=e67]: 发表弹幕/评论
+                - generic [ref=e68]:
+                  - img [ref=e69]
+                  - generic [ref=e72]: 热门番剧影视看不停
+              - generic [ref=e73]: 立即登录
+              - generic [ref=e74]: 首次使用？ 点我注册
+        - listitem [ref=e75] [cursor=pointer]:
+          - listitem [ref=e77]:
+            - link [ref=e78]:
+              - /url: //account.bilibili.com/big
+              - img [ref=e79]
+        - listitem [ref=e83] [cursor=pointer]:
+          - img [ref=e85]
+        - listitem [ref=e88] [cursor=pointer]:
+          - img [ref=e90]
+        - listitem [ref=e96] [cursor=pointer]:
+          - img [ref=e98]
+        - listitem [ref=e101] [cursor=pointer]:
+          - img [ref=e103]
+        - listitem [ref=e105] [cursor=pointer]:
+          - img [ref=e107]
+        - listitem [ref=e111] [cursor=pointer]:
+          - listitem [ref=e112]:
+            - img [ref=e115]
+    - link "B站 b站" [ref=e122] [cursor=pointer]:
+      - /url: //www.bilibili.com
+      - img "B站 b站" [ref=e123]
+    - generic [ref=e124]:
+      - generic [ref=e125]:
+        - link "动态" [ref=e126] [cursor=pointer]:
+          - /url: //t.bilibili.com
+          - img [ref=e128]
+          - generic [ref=e133]: 动态
+        - link "热门" [ref=e134] [cursor=pointer]:
+          - /url: //www.bilibili.com/v/popular/all
+          - img [ref=e136]
+          - generic [ref=e138]: 热门
+      - generic [ref=e139]:
+        - generic [ref=e140]:
+          - link "番剧" [ref=e141] [cursor=pointer]:
+            - /url: //www.bilibili.com/anime/
+          - link "电影" [ref=e142] [cursor=pointer]:
+            - /url: //www.bilibili.com/movie/
+          - link "国创" [ref=e143] [cursor=pointer]:
+            - /url: //www.bilibili.com/guochuang/
+          - link "电视剧" [ref=e144] [cursor=pointer]:
+            - /url: //www.bilibili.com/tv/
+          - link "综艺" [ref=e145] [cursor=pointer]:
+            - /url: //www.bilibili.com/variety/
+          - link "纪录片" [ref=e146] [cursor=pointer]:
+            - /url: //www.bilibili.com/documentary/
+          - link "动画" [ref=e147] [cursor=pointer]:
+            - /url: //www.bilibili.com/c/douga/
+          - link "游戏" [ref=e148] [cursor=pointer]:
+            - /url: //www.bilibili.com/c/game/
+          - link "鬼畜" [ref=e149] [cursor=pointer]:
+            - /url: //www.bilibili.com/c/kichiku/
+          - link "音乐" [ref=e150] [cursor=pointer]:
+            - /url: //www.bilibili.com/c/music/
+          - link "舞蹈" [ref=e151] [cursor=pointer]:
+            - /url: //www.bilibili.com/c/dance/
+          - link "影视" [ref=e152] [cursor=pointer]:
+            - /url: //www.bilibili.com/c/cinephile/
+          - link "娱乐" [ref=e153] [cursor=pointer]:
+            - /url: //www.bilibili.com/c/ent/
+          - link "知识" [ref=e154] [cursor=pointer]:
+            - /url: //www.bilibili.com/c/knowledge/
+          - link "科技数码" [ref=e155] [cursor=pointer]:
+            - /url: //www.bilibili.com/c/tech/
+          - link "资讯" [ref=e156] [cursor=pointer]:
+            - /url: //www.bilibili.com/c/information/
+          - link "美食" [ref=e157] [cursor=pointer]:
+            - /url: //www.bilibili.com/c/food/
+          - generic [ref=e158]:
+            - text: 更多
+            - img [ref=e159]
+        - generic [ref=e162]:
+          - link "专栏" [ref=e163] [cursor=pointer]:
+            - /url: //www.bilibili.com/read/home/
+            - generic [ref=e164]: 专栏
+          - link "直播" [ref=e165] [cursor=pointer]:
+            - /url: //live.bilibili.com
+            - generic [ref=e166]: 直播
+          - link "活动" [ref=e167] [cursor=pointer]:
+            - /url: //www.bilibili.com/blackboard/era/reward-activity-list-page.html#/list
+            - generic [ref=e168]: 活动
+          - link "课堂" [ref=e169] [cursor=pointer]:
+            - /url: //www.bilibili.com/cheese/?csource=common_hp_channelclass_icon
+            - generic [ref=e170]: 课堂
+          - link "社区中心" [ref=e171] [cursor=pointer]:
+            - /url: //www.bilibili.com/blackboard/activity-5zJxM3spoS.html
+            - generic [ref=e172]: 社区中心
+          - link "新歌热榜" [ref=e173] [cursor=pointer]:
+            - /url: //music.bilibili.com/pc/music-center/
+            - generic [ref=e174]: 新歌热榜
+  - main [ref=e175]:
+    - generic [ref=e177]:
+      - generic [ref=e178]:
+        - generic [ref=e185]:
+          - generic [ref=e186]:
+            - link "没有枪没有炮，女巫给我们造！" [ref=e190] [cursor=pointer]:
+              - /url: https://www.bilibili.com/bangumi/play/ep3706691
+              - img "没有枪没有炮，女巫给我们造！" [ref=e192]
+            - link "正在直播挑杯：重庆狼队 vs 杭州LGD.NBW！" [ref=e196] [cursor=pointer]:
+              - /url: https://live.bilibili.com/21144080?live_from=81001
+              - img "正在直播挑杯：重庆狼队 vs 杭州LGD.NBW！" [ref=e198]
+            - link "定档！夜幕之下6月5日等你开砰！" [ref=e202] [cursor=pointer]:
+              - /url: //cm.bilibili.com/cm/api/fees/pc/sync/v2?msg=a%7C4696%2Cb%7Cbilibili%2Cc%7C0%2Cd%7C1%2Ce%7CCAAQABiA4J%2FhgMPGiBAgACgAMKm4TDjYJEIfMTc3ODg0OTg5OTk4NHExMGE4OGEzNWExOTBxNzc0N0jQy93d4jNSBumVv%2BaYpVoG5ZCJ5p6XYgbkuK3lm71oZHABeICAgIDAIYABAIgB6IwFkgEMMjAyLjk4LjE3LjQwmgEAoAEAsgEgTHDgjCTQaV8F9VWTRqesvq%2FZxUqffL8VRKLkav3YO5e6AWVodHRwczovL3d3dy5iaWxpYmlsaS5jb20vYmxhY2tib2FyZC9lcmEvejNOY01rODB6N3RuMlk1cS5odG1sLz9zb3VyY2VGcm9tPTIwMDAzMzAwMTMmc291cmNlVHlwZT1hZFB1dMIBANIBANgBjALgAQDoAQDwAQCAAgKIAgC4AgDAAgDQAgDYAgDqAgDwAsCfK%2FgC51yIAwCSAwCoAwCwAwC4AwDCAwDIA5%2BNBtIDvgF7IjEiOiIxMTU3NzM1MjY5Nzk2NDA5MzQ0IiwiMiI6IjEyNTIzOTMiLCIzIjoiMTI1MjM5MyIsIjYiOiIxMjUyMzkzXzExODc5IiwiMTIiOiI0Njk2IiwiMTMiOiIxMjE1NDYwIiwiMTQiOiIwIiwiMTUiOiIwIiwiMTYiOiIxMjE1NDYwXzExODc5IiwiMTciOiI0Njk0IiwiMTkiOiI4MzU2MCIsIjI1IjoiMTI5MCIsIjI2IjoiMTI5MSJ94AMA6AMA8AMA%2BgMFb3RoZXKCBAludWxsOm51bGyYBACgBACqBAQIABAEsAQA4gSHAjU2LnsicHNJZCI6MTI2MDc4LCJ2MiI6IkFXQ0hiejdjdFA3bkY4eFlYSExYVlRGc0J1cVZINFpnYkoyQzBqaVJtYk41c2xwTVA5WGs0QTBsU2lQZV91X3pBcmR4a1U1NGd0ZktfTDN2akxkRkNCSVRSN1ZVZzA4RXVkZ2JqTDEzLW95QVpUZGYzZENWLVJVWVhhdnJGU24yV0dyM3lMNUtPV1ZwU09OdVZfMFI4SE41cU5nbnRNNTlBLTBnNkdCa0ZIN0U2cmwtYUEifTs2My57InBzSWQiOjEyNjA3NiwidjIiOiJDTWcifTs3MC57InBzSWQiOjExNDc4MCwidjIiOiJBQSJ9%2BgQCe32QBYAEkAWABpAFgQaQBYEIkAWCBpAFBJAFjwaQBZgCkAWaApAFnQKQBZ4CkAWfApAFJZAFpgaQBasEkAWvBJAFsASQBbEEkAWyBJAFM5AFswKQBbQEkAW3ApAFtwiQBbgEkAW6BpAFO5AFQ5AFwwKQBUiQBcgIkAXMApAFzgKQBVOQBdMCkAXWApAF2AKQBdoCkAXcApAFXpAF3wKQBWKQBeUEkAXtBJAF8AKQBf8CkAWEAZAFhgGQBYYDkAWIAZAFiQGQBY0DkAWSA5AFkweQBZQDkAWYA5AFmBGQBZkDkAWaA5AFmwOQBZwDkAWhA5AFoQeQBaIDkAWkA5AFpwOQBawBkAWwA5AFsQGQBbEDkAWzAZAFtAGQBcADkAXBA5AFxgWQBcgBkAXNA5AF0AGQBdADkAXTA5AF1AGQBdcDkAXYAZAF3wWQBeADkAXlA5AF6AGQBegDkAXqA5AF6wOQBfEBkAXyA5AF9QOQBfcDkAX4A5AF%2BgOQBfsDkAX%2FA6AFAMgFAdIFAOAFAw%3D%3D%2Cf%7Cclick_sync_3%2Cg%7C1%2Ch%7C2%2Ci%7C%2Cj%7C%2Ck%7C1778849900756%2Cl%7C4694%2Cm%7C1778849900489%2Cn%7C1%2Co%7C0%2Cp%7Cad_card&ts=1778849900756
+              - img "定档！夜幕之下6月5日等你开砰！" [ref=e204]
+            - link "买前必看！《极限竞速：地平线6》完全食用手册 >>" [ref=e208] [cursor=pointer]:
+              - /url: //www.bilibili.com/video/BV1BS5X6SE4o?track_id=
+              - img "买前必看！《极限竞速：地平线6》完全食用手册 >>" [ref=e210]
+            - link "只为热爱！参与解锁现金激励～" [ref=e214] [cursor=pointer]:
+              - /url: https://www.bilibili.com/blackboard/era/pu9HNWJpfNyW103j.html
+              - img "只为热爱！参与解锁现金激励～" [ref=e216]
+            - link "GNZ48十周年纪念片上线！" [ref=e220] [cursor=pointer]:
+              - /url: https://www.bilibili.com/bangumi/play/ep3799792
+              - img "GNZ48十周年纪念片上线！" [ref=e222]
+            - link "前排围观AI练习生的花式进修之路" [ref=e226] [cursor=pointer]:
+              - /url: https://www.bilibili.com/blackboard/era/sM3APgUV05I8hosM.html
+              - img "前排围观AI练习生的花式进修之路" [ref=e228]
+            - link "中大型鹦鹉为什么不能养？" [ref=e232] [cursor=pointer]:
+              - /url: https://www.bilibili.com/video/BV17o5e6AEAu/
+              - img "中大型鹦鹉为什么不能养？" [ref=e234]
+            - link "大国外交最前线" [ref=e238] [cursor=pointer]:
+              - /url: //www.bilibili.com/video/BV1p75Q6XEzL?track_id=
+              - img "大国外交最前线" [ref=e240]
+            - link "没有枪没有炮，女巫给我们造！" [ref=e244] [cursor=pointer]:
+              - /url: https://www.bilibili.com/bangumi/play/ep3706691
+              - img "没有枪没有炮，女巫给我们造！" [ref=e246]
+            - link "正在直播挑杯：重庆狼队 vs 杭州LGD.NBW！" [ref=e250] [cursor=pointer]:
+              - /url: https://live.bilibili.com/21144080?live_from=81001
+              - img "正在直播挑杯：重庆狼队 vs 杭州LGD.NBW！" [ref=e252]
+          - generic:
+            - link "正在直播挑杯：重庆狼队 vs 杭州LGD.NBW！" [ref=e255] [cursor=pointer]:
+              - /url: https://live.bilibili.com/21144080?live_from=81001
+              - generic [ref=e256]: 正在直播挑杯：重庆狼队 vs 杭州LGD.NBW！
+            - list [ref=e258]:
+              - listitem [ref=e259] [cursor=pointer]
+              - listitem [ref=e262] [cursor=pointer]
+              - listitem [ref=e265] [cursor=pointer]
+              - listitem [ref=e268] [cursor=pointer]
+              - listitem [ref=e271] [cursor=pointer]
+              - listitem [ref=e274] [cursor=pointer]
+              - listitem [ref=e277] [cursor=pointer]
+              - listitem [ref=e280] [cursor=pointer]
+              - listitem [ref=e283] [cursor=pointer]
+          - generic [ref=e286]:
+            - button [ref=e287]:
+              - img [ref=e288]
+            - button [ref=e290]:
+              - img [ref=e291]
+        - generic [ref=e296]:
+          - link "⚡待上浓妆好戏开场 ，台上悲欢皆我独唱.....《难却DJ》⚡ 5.4万 224 03:25" [ref=e297] [cursor=pointer]:
+            - /url: https://www.bilibili.com/video/BV1pP536gEBL
+            - generic [ref=e298]:
+              - img "⚡待上浓妆好戏开场 ，台上悲欢皆我独唱.....《难却DJ》⚡" [ref=e301]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                      - generic: 5.4万
+                    - generic:
+                      - img
+                      - generic: "224"
+                  - generic: 03:25
+          - generic [ref=e303]:
+            - heading "⚡待上浓妆好戏开场 ，台上悲欢皆我独唱.....《难却DJ》⚡" [level=3] [ref=e304]:
+              - link "⚡待上浓妆好戏开场 ，台上悲欢皆我独唱.....《难却DJ》⚡" [ref=e305] [cursor=pointer]:
+                - /url: https://www.bilibili.com/video/BV1pP536gEBL
+            - link "小芙ProMax · 05-13" [ref=e307] [cursor=pointer]:
+              - /url: //space.bilibili.com/3706926166706979
+              - img [ref=e308]
+              - generic "小芙ProMax" [ref=e312]
+              - generic [ref=e313]: · 05-13
+        - generic [ref=e317]:
+          - link "王小贱今天生日，祝所有朋友天天开心，永远幸福！ 58.7万 926 01:18" [ref=e318] [cursor=pointer]:
+            - /url: https://www.bilibili.com/video/BV15P5A6MEHf
+            - generic [ref=e319]:
+              - img "王小贱今天生日，祝所有朋友天天开心，永远幸福！" [ref=e322]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                      - generic: 58.7万
+                    - generic:
+                      - img
+                      - generic: "926"
+                  - generic: 01:18
+          - generic [ref=e324]:
+            - heading "王小贱今天生日，祝所有朋友天天开心，永远幸福！" [level=3] [ref=e325]:
+              - link "王小贱今天生日，祝所有朋友天天开心，永远幸福！" [ref=e326] [cursor=pointer]:
+                - /url: https://www.bilibili.com/video/BV15P5A6MEHf
+            - link "王小贱-王者荣耀 · 05-12" [ref=e328] [cursor=pointer]:
+              - /url: //space.bilibili.com/606425314
+              - img [ref=e329]
+              - generic "王小贱-王者荣耀" [ref=e333]
+              - generic [ref=e334]: · 05-12
+        - generic [ref=e338]:
+          - link "【新闻调查】浏阳烟花厂爆炸事故 65.4万 2405 38:39" [ref=e339] [cursor=pointer]:
+            - /url: https://www.bilibili.com/video/BV1p8RfBuEgD
+            - generic [ref=e340]:
+              - img "【新闻调查】浏阳烟花厂爆炸事故" [ref=e343]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                      - generic: 65.4万
+                    - generic:
+                      - img
+                      - generic: "2405"
+                  - generic: 38:39
+          - generic [ref=e345]:
+            - heading "【新闻调查】浏阳烟花厂爆炸事故" [level=3] [ref=e346]:
+              - link "【新闻调查】浏阳烟花厂爆炸事故" [ref=e347] [cursor=pointer]:
+                - /url: https://www.bilibili.com/video/BV1p8RfBuEgD
+            - link "央视新闻 · 05-10" [ref=e349] [cursor=pointer]:
+              - /url: //space.bilibili.com/456664753
+              - img [ref=e350]
+              - generic "央视新闻" [ref=e354]
+              - generic [ref=e355]: · 05-10
+        - generic [ref=e359]:
+          - link "暗区突围《理想国：异变》第二集-暗区丧尸题材同人ai短剧 7.6万 409 07:30" [ref=e360] [cursor=pointer]:
+            - /url: https://www.bilibili.com/video/BV1KB5p62EMV
+            - generic [ref=e361]:
+              - img "暗区突围《理想国：异变》第二集-暗区丧尸题材同人ai短剧" [ref=e364]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                      - generic: 7.6万
+                    - generic:
+                      - img
+                      - generic: "409"
+                  - generic: 07:30
+          - generic [ref=e366]:
+            - heading "暗区突围《理想国：异变》第二集-暗区丧尸题材同人ai短剧" [level=3] [ref=e367]:
+              - link "暗区突围《理想国：异变》第二集-暗区丧尸题材同人ai短剧" [ref=e368] [cursor=pointer]:
+                - /url: https://www.bilibili.com/video/BV1KB5p62EMV
+            - link "凌终饿鸟 · 05-11" [ref=e370] [cursor=pointer]:
+              - /url: //space.bilibili.com/35947105
+              - img [ref=e371]
+              - generic "凌终饿鸟" [ref=e375]
+              - generic [ref=e376]: · 05-11
+        - generic [ref=e380]:
+          - link "17岁高中生高度还原sp《飞机场的10:30》十佳歌手夺冠？！！（没有系统学过） 6.5万 299 05:11" [ref=e381] [cursor=pointer]:
+            - /url: https://www.bilibili.com/video/BV1Js5J6ZELc
+            - generic [ref=e382]:
+              - img "17岁高中生高度还原sp《飞机场的10:30》十佳歌手夺冠？！！（没有系统学过）" [ref=e385]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                      - generic: 6.5万
+                    - generic:
+                      - img
+                      - generic: "299"
+                  - generic: 05:11
+          - generic [ref=e387]:
+            - heading "17岁高中生高度还原sp《飞机场的10:30》十佳歌手夺冠？！！（没有系统学过）" [level=3] [ref=e388]:
+              - link "17岁高中生高度还原sp《飞机场的10:30》十佳歌手夺冠？！！（没有系统学过）" [ref=e389] [cursor=pointer]:
+                - /url: https://www.bilibili.com/video/BV1Js5J6ZELc
+            - link "杭州等晴天 · 05-11" [ref=e391] [cursor=pointer]:
+              - /url: //space.bilibili.com/603366323
+              - img [ref=e392]
+              - generic "杭州等晴天" [ref=e396]
+              - generic [ref=e397]: · 05-11
+        - generic [ref=e401]:
+          - link "1万倍差距体验美国旅行！在美国体验流浪汉和富人的一天,美国贫富差距到底有多夸张？ 41.1万 3576 30:42" [ref=e402] [cursor=pointer]:
+            - /url: https://www.bilibili.com/video/BV1nM5C6oEFR
+            - generic [ref=e403]:
+              - img "1万倍差距体验美国旅行！在美国体验流浪汉和富人的一天,美国贫富差距到底有多夸张？" [ref=e406]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                      - generic: 41.1万
+                    - generic:
+                      - img
+                      - generic: "3576"
+                  - generic: 30:42
+          - generic [ref=e408]:
+            - heading "1万倍差距体验美国旅行！在美国体验流浪汉和富人的一天,美国贫富差距到底有多夸张？" [level=3] [ref=e409]:
+              - link "1万倍差距体验美国旅行！在美国体验流浪汉和富人的一天,美国贫富差距到底有多夸张？" [ref=e410] [cursor=pointer]:
+                - /url: https://www.bilibili.com/video/BV1nM5C6oEFR
+            - link "猛男阿凯奇幻之旅_kay · 05-13" [ref=e412] [cursor=pointer]:
+              - /url: //space.bilibili.com/570142414
+              - img [ref=e413]
+              - generic "猛男阿凯奇幻之旅_kay" [ref=e417]
+              - generic [ref=e418]: · 05-13
+        - generic [ref=e422]:
+          - link "用铲子威胁哈基米植物，会发生什么？ 41.3万 94 03:09" [ref=e423] [cursor=pointer]:
+            - /url: https://www.bilibili.com/video/BV1rvRQBQEGf
+            - generic [ref=e424]:
+              - img "用铲子威胁哈基米植物，会发生什么？" [ref=e427]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                      - generic: 41.3万
+                    - generic:
+                      - img
+                      - generic: "94"
+                  - generic: 03:09
+          - generic [ref=e429]:
+            - heading "用铲子威胁哈基米植物，会发生什么？" [level=3] [ref=e430]:
+              - link "用铲子威胁哈基米植物，会发生什么？" [ref=e431] [cursor=pointer]:
+                - /url: https://www.bilibili.com/video/BV1rvRQBQEGf
+            - link "小宝趣玩 · 05-09" [ref=e433] [cursor=pointer]:
+              - /url: //space.bilibili.com/28709813
+              - img [ref=e434]
+              - generic "小宝趣玩" [ref=e438]
+              - generic [ref=e439]: · 05-09
+        - generic [ref=e442]:
+          - link "赛事 4253.5万 游戏赛事" [ref=e444] [cursor=pointer]:
+            - /url: https://live.bilibili.com/7734200?live_from=81003
+            - generic [ref=e447]:
+              - img [ref=e448]
+              - generic [ref=e451]: 赛事
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: 4253.5万
+                - generic:
+                  - generic: 游戏赛事
+          - generic [ref=e452]:
+            - paragraph [ref=e453]:
+              - link "直播中 【直播】TES vs BLG" [ref=e454] [cursor=pointer]:
+                - /url: https://live.bilibili.com/7734200?live_from=81003
+                - generic [ref=e457]: 直播中
+                - text: 【直播】TES vs BLG
+            - paragraph:
+              - link:
+                - /url: //space.bilibili.com/50329118
+        - generic [ref=e460]:
+          - generic:
+            - generic:
+              - generic:
+                - paragraph
+                - paragraph
+                - paragraph
+        - generic [ref=e461]:
+          - generic:
+            - generic:
+              - generic:
+                - paragraph
+                - paragraph
+                - paragraph
+        - generic [ref=e462]:
+          - generic:
+            - generic:
+              - generic:
+                - paragraph
+                - paragraph
+                - paragraph
+        - generic [ref=e473]:
+          - generic:
+            - generic:
+              - generic:
+                - paragraph
+                - paragraph
+                - paragraph
+        - generic [ref=e474]:
+          - generic:
+            - generic:
+              - generic:
+                - paragraph
+                - paragraph
+                - paragraph
+        - generic [ref=e475]:
+          - generic:
+            - generic:
+              - generic:
+                - paragraph
+                - paragraph
+                - paragraph
+        - generic [ref=e485]:
+          - generic:
+            - generic:
+              - generic:
+                - paragraph
+                - paragraph
+                - paragraph
+        - generic [ref=e486]:
+          - generic:
+            - generic:
+              - generic:
+                - paragraph
+                - paragraph
+                - paragraph
+        - generic [ref=e487]:
+          - generic:
+            - generic:
+              - generic:
+                - paragraph
+                - paragraph
+                - paragraph
+      - button "换一换" [ref=e498] [cursor=pointer]:
+        - img [ref=e499]
+        - generic [ref=e503]: 换一换
+  - generic [ref=e505] [cursor=pointer]:
+    - img [ref=e508]
+    - generic [ref=e512]:
+      - img [ref=e514]
+      - generic [ref=e516]: 点击视频卡片右上角添加！

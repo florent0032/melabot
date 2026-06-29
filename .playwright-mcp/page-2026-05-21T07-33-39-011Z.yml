@@ -1,0 +1,2270 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Rakuten Mobile" [ref=e5] [cursor=pointer]:
+      - /url: https://cdn.rex.contents.rakuten.co.jp/webcx-redirect-module/1.3.0/index.html?clientId=d40535ac09aac0ef32f8a23b8bb8e04bc2e8f9d6b0981fa98a16d0382f558d83&version=2.73.0&sessionId=f1d479c9-f4f2-4c69-bf73-9a645f341901&screen=WB&issueId=F01184-001798&campaignId=a79a4aed-9aea-4f8a-9ef2-f7b39a67394b&contentId=6e1fd5be-ddad-4a2d-ab0e-0df5af5866c6&replacementId=0ffff036-4ea8-11f1-ae25-00505699bfcf&impressionId=ec2da34b-55b8-4420-b53a-0f2698f97888&selector=mkdiv_header_pitari&redirect=aHR0cHM6Ly9uZXR3b3JrLm1vYmlsZS5yYWt1dGVuLmNvLmpwL2NhbXBhaWduL3NwdS8=&origin=aHR0cHM6Ly9zZWFyY2gucmFrdXRlbi5jby5qcA==
+      - img "Rakuten Mobile" [ref=e6]
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e14]:
+          - generic [ref=e16]: ようこそ 楽天市場へ
+          - group "Button group" [ref=e18]:
+            - link "ログイン" [ref=e20] [cursor=pointer]:
+              - /url: https://login.account.rakuten.com/sso/authorize?client_id=rakuten_ichiba_search_web&response_type=code&scope=openid&ui_locales=ja-JP&redirect_uri=https%3A%2F%2Fsearch.rakuten.co.jp%2Flogin-redirect&state=%7B%22redirect%22%3A%22https%253A%252F%252Fsearch.rakuten.co.jp%252Fsearch%252Fmall%252F%2525E6%252598%2525A5%2525E5%2525A4%25258F%2525E7%2525A7%25258B%2525E5%252586%2525AC%2525E4%2525BB%2525A3%2525E8%2525A1%25258C%2525E8%252580%252585%252B%2525E7%2525A7%25258B%2525E3%252581%2525AE%2525E8%252588%25259E%252F%22%7D
+              - generic [ref=e21]: ログイン
+            - link "会員登録" [ref=e23] [cursor=pointer]:
+              - /url: https://login.account.rakuten.com/sso/register?client_id=rakuten_ichiba_search_web&service_id=r19&response_type=code&scope=openid&ui_locales=ja-JP&redirect_uri=https%3A%2F%2Fsearch.rakuten.co.jp%2Flogin-redirect&state=%7B%22redirect%22%3A%22https%253A%252F%252Fsearch.rakuten.co.jp%252Fsearch%252Fmall%252F%2525E6%252598%2525A5%2525E5%2525A4%25258F%2525E7%2525A7%25258B%2525E5%252586%2525AC%2525E4%2525BB%2525A3%2525E8%2525A1%25258C%2525E8%252580%252585%252B%2525E7%2525A7%25258B%2525E3%252581%2525AE%2525E8%252588%25259E%252F%22%7D
+              - generic [ref=e24]: 会員登録
+        - button "Language" [ref=e26] [cursor=pointer]:
+          - button "Language" [ref=e27]:
+            - generic [ref=e29]: 
+            - generic [ref=e30]: Language
+            - generic [ref=e32]: 
+      - generic [ref=e33]:
+        - link [ref=e34] [cursor=pointer]:
+          - /url: https://www.rakuten.co.jp/?l-id=pc_header_logo
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - searchbox "キーワードから探す" [ref=e41]: 春夏秋冬代行者 秋の舞
+            - button "すべての入力をクリア" [ref=e42]:
+              - generic [ref=e44]: 
+          - link "検索" [ref=e45] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall
+            - generic [ref=e48]: 
+        - generic [ref=e49]:
+          - link "Display notifications button to hover" [ref=e53] [cursor=pointer]:
+            - /url: https://t3.basket.step.rakuten.co.jp/rms/mall/bs/cartall/?l-id=pc_header_func_cart
+            - generic [ref=e55]: 
+            - generic [ref=e56]: 買い物かご
+          - button "お知らせ" [ref=e60] [cursor=pointer]:
+            - button "お知らせ" [ref=e62]:
+              - generic [ref=e64]: 
+              - generic [ref=e65]: お知らせ
+          - link "閲覧履歴" [ref=e67] [cursor=pointer]:
+            - /url: https://ashiato.rakuten.co.jp/rms/ashiato/page?l-id=pc_header_func_bh
+            - generic [ref=e69]: 
+            - generic [ref=e70]: 閲覧履歴
+          - link "お気に入り" [ref=e72] [cursor=pointer]:
+            - /url: https://my.bookmark.rakuten.co.jp/?l-id=pc_header_func_bookmark
+            - generic [ref=e74]: 
+            - generic [ref=e75]: お気に入り
+          - link "購入履歴" [ref=e77] [cursor=pointer]:
+            - /url: https://order.my.rakuten.co.jp/?l-id=pc_header_func_ph
+            - generic [ref=e79]: 
+            - generic [ref=e80]: 購入履歴
+          - text: 
+  - generic [ref=e81]:
+    - link "Smart Banner" [ref=e85] [cursor=pointer]:
+      - /url: https://rd.rakuten.co.jp/rat/?R2=https%3A%2F%2Fevent.rakuten.co.jp%2Fcampaign%2Fpoint-up%2Fmarathon%2F%3Fl-id%3Dpc-search_header-bannerJBEFGGIB_163775_0&acc=1&aid=1&cp=%7B%22re%22%3A%22163775_PC_header-bannersearch%22%2C%22ba%22%3A%22129649%22%2C%22bu%22%3A%22ichiba%22%2C%22dl%22%3A%22pc-search%22%2C%22dv%22%3A%22pc%22%2C%22bg%22%3A%22pc-search-header-banner%22%2C%22sc%22%3A%2218276%22%2C%22nib%22%3A0%2C%22nig%22%3A0%7D
+      - img "Smart Banner" [ref=e86]
+    - generic [ref=e88]:
+      - generic [ref=e90]:
+        - navigation [ref=e91]:
+          - list [ref=e92]:
+            - listitem [ref=e93]:
+              - link "すべてのジャンル":
+                - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/
+        - generic [ref=e95]: 
+        - generic [ref=e96]:
+          - generic [ref=e97]: 「
+          - generic [ref=e98]: 春夏秋冬代行者 秋の舞
+          - generic [ref=e99]: 」の検索結果
+        - generic [ref=e100]: 1〜45件 （118件）
+      - generic [ref=e102]:
+        - generic [ref=e103]: お届け先
+        - generic [ref=e107]:
+          - generic [ref=e109]:
+            - combobox [ref=e110] [cursor=pointer]:
+              - option "北海道"
+              - option "青森"
+              - option "岩手"
+              - option "宮城"
+              - option "秋田"
+              - option "山形"
+              - option "福島"
+              - option "新潟"
+              - option "長野"
+              - option "山梨"
+              - option "東京" [selected]
+              - option "神奈川"
+              - option "埼玉"
+              - option "千葉"
+              - option "茨城"
+              - option "栃木"
+              - option "群馬"
+              - option "富山"
+              - option "石川"
+              - option "福井"
+              - option "愛知"
+              - option "岐阜"
+              - option "静岡"
+              - option "三重"
+              - option "大阪"
+              - option "兵庫"
+              - option "京都"
+              - option "滋賀"
+              - option "奈良"
+              - option "和歌山"
+              - option "鳥取"
+              - option "島根"
+              - option "岡山"
+              - option "広島"
+              - option "山口"
+              - option "徳島"
+              - option "香川"
+              - option "愛媛"
+              - option "高知"
+              - option "福岡"
+              - option "佐賀"
+              - option "宮崎"
+              - option "長崎"
+              - option "大分"
+              - option "熊本"
+              - option "鹿児島"
+              - option "沖縄"
+            - generic:
+              - generic: 
+          - text: 
+  - generic [ref=e111]:
+    - generic [ref=e112]:
+      - generic [ref=e114]:
+        - generic [ref=e117]:
+          - generic [ref=e118]: 送料
+          - generic [ref=e121]:
+            - generic [ref=e123] [cursor=pointer]:
+              - radio "すべて" [checked] [ref=e124]
+              - generic [ref=e125]: すべて
+            - generic [ref=e127] [cursor=pointer]:
+              - radio "送料無料" [ref=e128]
+              - generic [ref=e129]: 送料無料
+            - generic [ref=e131] [cursor=pointer]:
+              - radio "送料無料 + 送料無料ライン" [ref=e132]
+              - generic [ref=e133]: 送料無料 + 送料無料ライン
+        - generic [ref=e136]:
+          - generic "ジャンル" [ref=e137]
+          - generic [ref=e141]:
+            - link "本・雑誌・コミック" [ref=e142] [cursor=pointer]:
+              - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/200162/
+              - generic [ref=e143]: 本・雑誌・コミック
+            - link "CD・DVD" [ref=e144] [cursor=pointer]:
+              - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/101240/
+              - generic [ref=e145]: CD・DVD
+            - link "日用品雑貨・文房具・手芸" [ref=e146] [cursor=pointer]:
+              - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/215783/
+              - generic [ref=e147]: 日用品雑貨・文房具・手芸
+        - generic [ref=e150]:
+          - generic "商品価格" [ref=e151]
+          - generic [ref=e152]:
+            - button [ref=e153]
+            - button [ref=e155]
+            - button [ref=e157]
+            - button [ref=e159]
+            - button [ref=e161]
+            - button [ref=e163]
+            - button [ref=e165]
+            - button [ref=e167]
+            - button [ref=e169]
+            - button [ref=e171]
+            - button [ref=e173]
+            - button [ref=e175]
+            - button [ref=e177]
+            - button [ref=e179]
+            - generic [ref=e182]:
+              - slider "Decrease price range" [ref=e184]
+              - slider "Increase price range" [ref=e185]
+            - generic [ref=e186]:
+              - generic [ref=e187]:
+                - spinbutton "min price filter" [ref=e189]
+                - generic [ref=e190]: ~
+                - spinbutton "max price filter" [ref=e192]
+              - button " 検索" [ref=e193] [cursor=pointer]:
+                - generic [ref=e194]: 
+                - text: 検索
+        - generic [ref=e199]:
+          - generic "コンディション" [ref=e200]
+          - generic [ref=e202]:
+            - link "新品" [ref=e203] [cursor=pointer]:
+              - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?used=0
+            - link "中古品" [ref=e204] [cursor=pointer]:
+              - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?used=1
+            - link "レンタル" [ref=e205] [cursor=pointer]:
+              - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/-/tg5002023/
+        - generic [ref=e207]:
+          - generic [ref=e210]:
+            - generic "配送" [ref=e211]:
+              - generic [ref=e212]:
+                - text: 配送
+                - link " 海外" [ref=e213] [cursor=pointer]:
+                  - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?country=99
+                  - generic [ref=e214]: 
+                  - text: 海外
+            - generic [ref=e216]:
+              - generic [ref=e217]:
+                - generic [ref=e218]: お届け先
+                - generic [ref=e220]:
+                  - combobox [ref=e221] [cursor=pointer]:
+                    - option "北海道"
+                    - option "青森"
+                    - option "岩手"
+                    - option "宮城"
+                    - option "秋田"
+                    - option "山形"
+                    - option "福島"
+                    - option "新潟"
+                    - option "長野"
+                    - option "山梨"
+                    - option "東京" [selected]
+                    - option "神奈川"
+                    - option "埼玉"
+                    - option "千葉"
+                    - option "茨城"
+                    - option "栃木"
+                    - option "群馬"
+                    - option "富山"
+                    - option "石川"
+                    - option "福井"
+                    - option "愛知"
+                    - option "岐阜"
+                    - option "静岡"
+                    - option "三重"
+                    - option "大阪"
+                    - option "兵庫"
+                    - option "京都"
+                    - option "滋賀"
+                    - option "奈良"
+                    - option "和歌山"
+                    - option "鳥取"
+                    - option "島根"
+                    - option "岡山"
+                    - option "広島"
+                    - option "山口"
+                    - option "徳島"
+                    - option "香川"
+                    - option "愛媛"
+                    - option "高知"
+                    - option "福岡"
+                    - option "佐賀"
+                    - option "宮崎"
+                    - option "長崎"
+                    - option "大分"
+                    - option "熊本"
+                    - option "鹿児島"
+                    - option "沖縄"
+                  - generic:
+                    - generic: 
+              - text: 
+          - generic [ref=e223]:
+            - generic [ref=e224]: お届け日
+            - generic [ref=e227]:
+              - generic [ref=e229] [cursor=pointer]:
+                - radio "すべて" [checked] [ref=e230]
+                - generic [ref=e231]: すべて
+              - generic [ref=e233] [cursor=pointer]:
+                - radio "翌日届く" [ref=e234]
+                - generic [ref=e235]: 翌日届く
+              - generic [ref=e237] [cursor=pointer]:
+                - radio "翌々日までに届く" [ref=e238]
+                - generic [ref=e239]: 翌々日までに届く
+          - generic [ref=e240]:
+            - generic [ref=e241]:
+              - button "最強翌日配送 対象商品" [ref=e242] [cursor=pointer]:
+                - heading "最強翌日配送 対象商品" [level=4] [ref=e243]
+              - button "" [ref=e245] [cursor=pointer]:
+                - generic [ref=e247]: 
+            - switch [ref=e249] [cursor=pointer]
+        - generic [ref=e252]:
+          - generic "レビュー" [ref=e253]
+          - generic [ref=e255]:
+            - link "      4.5 〜" [ref=e256] [cursor=pointer]:
+              - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?review=4.5
+              - generic [ref=e257]:
+                - generic [ref=e258]:
+                  - generic [ref=e260]: 
+                  - generic [ref=e262]: 
+                  - generic [ref=e264]: 
+                  - generic [ref=e266]: 
+                  - generic [ref=e267]:
+                    - generic [ref=e268]: 
+                    - generic [ref=e270]: 
+                - generic [ref=e271]: 4.5 〜
+            - link "     4.0 〜" [ref=e272] [cursor=pointer]:
+              - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?review=4
+              - generic [ref=e273]:
+                - generic [ref=e274]:
+                  - generic [ref=e276]: 
+                  - generic [ref=e278]: 
+                  - generic [ref=e280]: 
+                  - generic [ref=e282]: 
+                  - generic [ref=e284]: 
+                - generic [ref=e285]: 4.0 〜
+            - link "      3.5 〜" [ref=e286] [cursor=pointer]:
+              - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?review=3.5
+              - generic [ref=e287]:
+                - generic [ref=e288]:
+                  - generic [ref=e290]: 
+                  - generic [ref=e292]: 
+                  - generic [ref=e294]: 
+                  - generic [ref=e295]:
+                    - generic [ref=e296]: 
+                    - generic [ref=e298]: 
+                  - generic [ref=e300]: 
+                - generic [ref=e301]: 3.5 〜
+        - generic [ref=e304]:
+          - generic "その他の条件" [ref=e305]
+          - generic [ref=e307]:
+            - generic [ref=e308]:
+              - generic [ref=e310] [cursor=pointer]:
+                - checkbox "スーパーDEAL対象" [ref=e311]
+                - generic [ref=e312]: スーパーDEAL対象
+              - generic [ref=e314] [cursor=pointer]:
+                - checkbox "定期購入・頒布会" [ref=e315]
+                - generic [ref=e316]: 定期購入・頒布会
+              - generic [ref=e318] [cursor=pointer]:
+                - checkbox "売り切れを含む" [ref=e319]
+                - generic [ref=e320]: 売り切れを含む
+            - text: 
+        - generic [ref=e323]:
+          - generic [ref=e325] [cursor=pointer]: 
+          - text: ギフト  
+        - generic [ref=e328]:
+          - generic "詳細検索" [ref=e329] [cursor=pointer]
+          - generic [ref=e331]:
+            - textbox "キーワード" [ref=e333]: 春夏秋冬代行者 秋の舞
+            - generic [ref=e334]:
+              - generic [ref=e336] [cursor=pointer]:
+                - radio "すべて" [checked] [ref=e337]
+                - generic [ref=e338]: すべて
+              - generic [ref=e340] [cursor=pointer]:
+                - radio "いずれか" [ref=e341]
+                - generic [ref=e342]: いずれか
+            - generic [ref=e345] [cursor=pointer]:
+              - checkbox "商品名のみで検索する" [ref=e346]
+              - generic [ref=e347]: 商品名のみで検索する
+            - generic [ref=e348]:
+              - generic [ref=e349] [cursor=pointer]: 除外キーワード
+              - textbox "除外キーワード" [ref=e350]
+            - button " 検索" [ref=e351] [cursor=pointer]:
+              - generic [ref=e352]: 
+              - text: 検索
+      - generic [ref=e360]:
+        - generic [ref=e361]: ▼注目ピックアップ!
+        - link "人気ブランドが目白押し！" [ref=e363] [cursor=pointer]:
+          - /url: https://event.rakuten.co.jp/superdeal/?l-id=search_ad_deal
+        - link "ポイント最大10倍やお得なクーポンも！" [ref=e365] [cursor=pointer]:
+          - /url: https://event.rakuten.co.jp/father/?l-id=search_ad_father2026
+        - link "ブランドのキャンペーン情報などが満載" [ref=e367] [cursor=pointer]:
+          - /url: https://event.rakuten.co.jp/brand/?l-id=search_ad_brandplace
+    - generic [ref=e368]:
+      - generic [ref=e372]:
+        - generic [ref=e374]:
+          - generic [ref=e375]: 「商品価格＋送料−獲得予定ポイント」で価格表示
+          - switch [ref=e377] [cursor=pointer]
+        - generic [ref=e378]:
+          - generic [ref=e379]: 並べ替え
+          - generic [ref=e384]:
+            - combobox [ref=e385] [cursor=pointer]:
+              - option "標準" [selected]
+              - option "安い順(価格＋送料)"
+              - option "高い順(価格＋送料)"
+              - option "安い順(価格)"
+              - option "高い順(価格)"
+              - option "新着順"
+              - option "レビュー件数順"
+              - option "レビュー評価順"
+            - generic:
+              - generic: 
+          - generic [ref=e386]: 表示切替
+          - generic "画像" [ref=e388]: 
+          - link "" [ref=e389] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?set=view&v=2
+            - generic "詳細" [ref=e390]: 
+      - generic [ref=e393]:
+        - alert [ref=e397]:
+          - generic [ref=e398]:
+            - generic [ref=e399]: 
+            - paragraph [ref=e402]: お届け先(離島除く)への最安送料とお届け日を表示しています。 お届け日は目安のため、正確な情報は注文画面でご確認ください。
+          - button "閉じるボタン" [ref=e403] [cursor=pointer]:
+            - generic [ref=e404]: 
+        - alert [ref=e407]:
+          - generic [ref=e408]:
+            - generic [ref=e409]: 
+            - paragraph [ref=e412]: 価格や送料、納期等の詳細は、商品のサイズや色によって異なる場合があります
+          - button "閉じるボタン" [ref=e413] [cursor=pointer]:
+            - generic [ref=e414]: 
+        - alert [ref=e417]:
+          - generic [ref=e418]:
+            - generic [ref=e419]: 
+            - generic [ref=e421]:
+              - text: 商品のお届けに関するお客様ニーズを幅広く満たす商品に「最強翌日配送」ラベルを表示しています。
+              - link "詳細を見る" [ref=e422] [cursor=pointer]:
+                - /url: https://ichiba.faq.rakuten.net/detail/000037270
+          - button "閉じるボタン" [ref=e423] [cursor=pointer]:
+            - generic [ref=e424]: 
+      - generic [ref=e428]:
+        - generic [ref=e429]:
+          - generic [ref=e430]:
+            - link "春夏秋冬代行者 秋の舞 上下巻セット [ 暁 佳奈 ]" [ref=e431] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18470709/?variantId=18470709
+              - img "春夏秋冬代行者 秋の舞 上下巻セット [ 暁 佳奈 ]" [ref=e432]
+            - generic [ref=e433]:
+              - button "button" [ref=e436] [cursor=pointer]:
+                - button "button" [ref=e438]:
+                  - generic [ref=e440]: 
+              - button "button" [ref=e446] [cursor=pointer]:
+                - button "button" [ref=e448]:
+                  - generic [ref=e450]: 
+          - heading "春夏秋冬代行者 秋の舞 上下巻セット [ 暁 佳奈 ]" [level=2] [ref=e452]:
+            - link "春夏秋冬代行者 秋の舞 上下巻セット [ 暁 佳奈 ]" [ref=e453] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18470709/?variantId=18470709
+          - generic [ref=e454]:
+            - generic [ref=e455]:
+              - generic [ref=e456]:
+                - text: 1,716
+                - generic [ref=e457]: 円
+              - generic [ref=e459]: 送料無料
+            - generic [ref=e460]:
+              - generic [ref=e461]:
+                - text: 30ポイント
+                - text: (1倍+1倍UP)
+              - generic [ref=e463]: 
+          - generic [ref=e465]: 5/22 12:00までの注文で最短5/23お届け
+          - generic [ref=e466]:
+            - img "Saikyo yokujitsu" [ref=e468]
+            - button "San Kyu Shop" [ref=e470] [cursor=pointer]:
+              - generic "39(サンキュー)ショップ" [ref=e471]:
+                - img "San Kyu Shop" [ref=e473]
+          - generic [ref=e474]:
+            - generic [ref=e475]: 
+            - link "楽天ブックス" [ref=e476] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+        - generic [ref=e477]:
+          - generic [ref=e478]:
+            - link "春夏秋冬代行者 秋の舞 下（7） （電撃文庫） [ 暁 佳奈 ]" [ref=e479] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/17618044/?variantId=17618044
+              - img "春夏秋冬代行者 秋の舞 下（7） （電撃文庫） [ 暁 佳奈 ]" [ref=e480]
+            - generic [ref=e481]:
+              - button "button" [ref=e484] [cursor=pointer]:
+                - button "button" [ref=e486]:
+                  - generic [ref=e488]: 
+              - button "button" [ref=e494] [cursor=pointer]:
+                - button "button" [ref=e496]:
+                  - generic [ref=e498]: 
+          - heading "春夏秋冬代行者 秋の舞 下（7） （電撃文庫） [ 暁 佳奈 ]" [level=2] [ref=e500]:
+            - link "春夏秋冬代行者 秋の舞 下（7） （電撃文庫） [ 暁 佳奈 ]" [ref=e501] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/17618044/?variantId=17618044
+          - generic [ref=e502]:
+            - generic [ref=e503]:
+              - generic [ref=e504]:
+                - text: "880"
+                - generic [ref=e505]: 円
+              - generic [ref=e507]: 送料無料
+            - generic [ref=e508]:
+              - generic [ref=e509]:
+                - text: 8ポイント
+                - text: (1倍)
+              - generic [ref=e511]: 
+          - generic [ref=e513]: 5/22 12:00までの注文で最短5/23お届け
+          - generic [ref=e514]:
+            - img "Saikyo yokujitsu" [ref=e516]
+            - button "San Kyu Shop" [ref=e518] [cursor=pointer]:
+              - generic "39(サンキュー)ショップ" [ref=e519]:
+                - img "San Kyu Shop" [ref=e521]
+          - generic [ref=e522]:
+            - generic [ref=e523]: 
+            - link "楽天ブックス" [ref=e524] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e526] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150780&s=11
+        - generic [ref=e527]:
+          - generic [ref=e528]:
+            - link "春夏秋冬代行者 秋の舞 上（6） （電撃文庫） [ 暁 佳奈 ]" [ref=e529] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/17618045/?variantId=17618045
+              - img "春夏秋冬代行者 秋の舞 上（6） （電撃文庫） [ 暁 佳奈 ]" [ref=e530]
+            - generic [ref=e531]:
+              - button "button" [ref=e534] [cursor=pointer]:
+                - button "button" [ref=e536]:
+                  - generic [ref=e538]: 
+              - button "button" [ref=e544] [cursor=pointer]:
+                - button "button" [ref=e546]:
+                  - generic [ref=e548]: 
+          - heading "春夏秋冬代行者 秋の舞 上（6） （電撃文庫） [ 暁 佳奈 ]" [level=2] [ref=e550]:
+            - link "春夏秋冬代行者 秋の舞 上（6） （電撃文庫） [ 暁 佳奈 ]" [ref=e551] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/17618045/?variantId=17618045
+          - generic [ref=e552]:
+            - generic [ref=e553]:
+              - generic [ref=e554]:
+                - text: "880"
+                - generic [ref=e555]: 円
+              - generic [ref=e557]: 送料無料
+            - generic [ref=e558]:
+              - generic [ref=e559]:
+                - text: 8ポイント
+                - text: (1倍)
+              - generic [ref=e561]: 
+          - generic [ref=e563]: 5/22 12:00までの注文で最短5/23お届け
+          - generic [ref=e564]:
+            - img "Saikyo yokujitsu" [ref=e566]
+            - button "San Kyu Shop" [ref=e568] [cursor=pointer]:
+              - generic "39(サンキュー)ショップ" [ref=e569]:
+                - img "San Kyu Shop" [ref=e571]
+          - generic [ref=e572]:
+            - generic [ref=e573]: 
+            - link "楽天ブックス" [ref=e574] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e576] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150766&s=11
+        - generic [ref=e577]:
+          - generic [ref=e578]:
+            - link "【先着特典】春夏秋冬代行者 春の舞 Original Soundtrack 【通常盤】(ジャケットブロマイド 2 枚セット) [ (アニメーション) ]" [ref=e579] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580749/?variantId=18580749
+              - img "【先着特典】春夏秋冬代行者 春の舞 Original Soundtrack 【通常盤】(ジャケットブロマイド 2 枚セット) [ (アニメーション) ]" [ref=e580]
+            - generic [ref=e581]:
+              - button "button" [ref=e584] [cursor=pointer]:
+                - button "button" [ref=e586]:
+                  - generic [ref=e588]: 
+              - button "button" [ref=e594] [cursor=pointer]:
+                - button "button" [ref=e596]:
+                  - generic [ref=e598]: 
+          - heading "【先着特典】春夏秋冬代行者 春の舞 Original Soundtrack 【通常盤】(ジャケットブロマイド 2 枚セット) [ (アニメーション) ]" [level=2] [ref=e600]:
+            - link "【先着特典】春夏秋冬代行者 春の舞 Original Soundtrack 【通常盤】(ジャケットブロマイド 2 枚セット) [ (アニメーション) ]" [ref=e601] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580749/?variantId=18580749
+          - generic [ref=e602]:
+            - generic [ref=e603]:
+              - generic [ref=e604]:
+                - text: 3,850
+                - generic [ref=e605]: 円
+              - generic [ref=e607]: 送料無料
+            - generic [ref=e608]:
+              - generic [ref=e609]:
+                - text: 35ポイント
+                - text: (1倍)
+              - generic [ref=e611]: 
+          - generic [ref=e613]: 予約受付中
+          - button "San Kyu Shop" [ref=e616] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e617]:
+              - img "San Kyu Shop" [ref=e619]
+          - generic [ref=e620]:
+            - generic [ref=e621]: 
+            - link "楽天ブックス" [ref=e622] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e624] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=10010004534530163530&s=11
+        - generic [ref=e625]:
+          - generic [ref=e626]:
+            - link "【中古】春夏秋冬代行者 秋の舞 上（6）（文庫）" [ref=e627] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/vaboo/va076x915404u20/?variantId=va076x915404u20
+              - img "【中古】春夏秋冬代行者 秋の舞 上（6）（文庫）" [ref=e628]
+            - generic [ref=e629]:
+              - button "button" [ref=e632] [cursor=pointer]:
+                - button "button" [ref=e634]:
+                  - generic [ref=e636]: 
+              - button "button" [ref=e642] [cursor=pointer]:
+                - button "button" [ref=e644]:
+                  - generic [ref=e646]: 
+          - heading "中古 【中古】春夏秋冬代行者 秋の舞 上（6）（文庫）" [level=2] [ref=e648]:
+            - generic [ref=e651]: 中古
+            - link "【中古】春夏秋冬代行者 秋の舞 上（6）（文庫）" [ref=e652] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/vaboo/va076x915404u20/?variantId=va076x915404u20
+          - generic [ref=e653]:
+            - generic [ref=e654]: 中古品-非常に良い
+            - generic [ref=e655]:
+              - generic [ref=e656]:
+                - text: "810"
+                - generic [ref=e657]: 円
+              - generic [ref=e659]: 送料無料
+            - generic [ref=e660]:
+              - generic [ref=e661]:
+                - text: 7ポイント
+                - text: (1倍)
+              - generic [ref=e663]: 
+          - generic [ref=e665]: 1〜2日以内に発送予定(店舗休業日を除く)
+          - button "San Kyu Shop" [ref=e668] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e669]:
+              - img "San Kyu Shop" [ref=e671]
+          - generic [ref=e672]:
+            - generic [ref=e673]: 
+            - link "VALUE BOOKS" [ref=e674] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/vaboo/
+          - link "同じ商品を安い順で見る" [ref=e676] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150766&s=11
+        - generic [ref=e677]:
+          - generic [ref=e678]:
+            - link "春夏秋冬代行者 春の舞 1 （花とゆめコミックス） [ 小松田 なっぱ ]" [ref=e679] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/17346196/?variantId=17346196
+              - img "春夏秋冬代行者 春の舞 1 （花とゆめコミックス） [ 小松田 なっぱ ]" [ref=e680]
+            - generic [ref=e681]:
+              - button "button" [ref=e684] [cursor=pointer]:
+                - button "button" [ref=e686]:
+                  - generic [ref=e688]: 
+              - button "button" [ref=e694] [cursor=pointer]:
+                - button "button" [ref=e696]:
+                  - generic [ref=e698]: 
+          - heading "春夏秋冬代行者 春の舞 1 （花とゆめコミックス） [ 小松田 なっぱ ]" [level=2] [ref=e700]:
+            - link "春夏秋冬代行者 春の舞 1 （花とゆめコミックス） [ 小松田 なっぱ ]" [ref=e701] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/17346196/?variantId=17346196
+          - generic [ref=e702]:
+            - generic [ref=e703]:
+              - generic [ref=e704]:
+                - text: "638"
+                - generic [ref=e705]: 円
+              - generic [ref=e707]: 送料無料
+            - generic [ref=e708]:
+              - generic [ref=e709]:
+                - text: 5ポイント
+                - text: (1倍)
+              - generic [ref=e711]: 
+          - generic [ref=e713]: 5/22 12:00までの注文で最短5/23お届け
+          - generic [ref=e714]:
+            - img "Saikyo yokujitsu" [ref=e716]
+            - button "San Kyu Shop" [ref=e718] [cursor=pointer]:
+              - generic "39(サンキュー)ショップ" [ref=e719]:
+                - img "San Kyu Shop" [ref=e721]
+          - generic [ref=e722]:
+            - generic [ref=e723]: 
+            - link "楽天ブックス" [ref=e724] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e726] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784592212768&s=11
+        - generic [ref=e727]:
+          - generic [ref=e728]:
+            - link "春夏秋冬代行者 春の舞 下（2） （電撃文庫） [ 暁 佳奈 ]" [ref=e729] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/16659195/?variantId=16659195
+              - img "春夏秋冬代行者 春の舞 下（2） （電撃文庫） [ 暁 佳奈 ]" [ref=e730]
+            - generic [ref=e731]:
+              - button "button" [ref=e734] [cursor=pointer]:
+                - button "button" [ref=e736]:
+                  - generic [ref=e738]: 
+              - button "button" [ref=e744] [cursor=pointer]:
+                - button "button" [ref=e746]:
+                  - generic [ref=e748]: 
+          - heading "春夏秋冬代行者 春の舞 下（2） （電撃文庫） [ 暁 佳奈 ]" [level=2] [ref=e750]:
+            - link "春夏秋冬代行者 春の舞 下（2） （電撃文庫） [ 暁 佳奈 ]" [ref=e751] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/16659195/?variantId=16659195
+          - generic [ref=e752]:
+            - generic [ref=e753]:
+              - generic [ref=e754]:
+                - text: "880"
+                - generic [ref=e755]: 円
+              - generic [ref=e757]: 送料無料
+            - generic [ref=e758]:
+              - generic [ref=e759]:
+                - text: 8ポイント
+                - text: (1倍)
+              - generic [ref=e761]: 
+          - link "     5(2件)" [ref=e763] [cursor=pointer]:
+            - /url: https://review.rakuten.co.jp/item/1/213310_20296338/1.1/
+            - generic [ref=e764]:
+              - generic [ref=e765]: 
+              - text: 
+            - generic [ref=e766]:
+              - generic [ref=e767]: 
+              - text: 
+            - generic [ref=e768]:
+              - generic [ref=e769]: 
+              - text: 
+            - generic [ref=e770]:
+              - generic [ref=e771]: 
+              - text: 
+            - generic [ref=e772]:
+              - generic [ref=e773]: 
+              - text: 
+            - text: 5(2件)
+          - generic [ref=e775]: 5/22 12:00までの注文で最短5/23お届け
+          - generic [ref=e776]:
+            - img "Saikyo yokujitsu" [ref=e778]
+            - button "San Kyu Shop" [ref=e780] [cursor=pointer]:
+              - generic "39(サンキュー)ショップ" [ref=e781]:
+                - img "San Kyu Shop" [ref=e783]
+          - generic [ref=e784]:
+            - generic [ref=e785]: 
+            - link "楽天ブックス" [ref=e786] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e788] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049137538&s=11
+        - generic [ref=e789]:
+          - generic [ref=e790]:
+            - link "春夏秋冬代行者 夏の舞 下（4） （電撃文庫） [ 暁 佳奈 ]" [ref=e791] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/17178435/?variantId=17178435
+              - img "春夏秋冬代行者 夏の舞 下（4） （電撃文庫） [ 暁 佳奈 ]" [ref=e792]
+            - generic [ref=e793]:
+              - button "button" [ref=e796] [cursor=pointer]:
+                - button "button" [ref=e798]:
+                  - generic [ref=e800]: 
+              - button "button" [ref=e806] [cursor=pointer]:
+                - button "button" [ref=e808]:
+                  - generic [ref=e810]: 
+          - heading "春夏秋冬代行者 夏の舞 下（4） （電撃文庫） [ 暁 佳奈 ]" [level=2] [ref=e812]:
+            - link "春夏秋冬代行者 夏の舞 下（4） （電撃文庫） [ 暁 佳奈 ]" [ref=e813] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/17178435/?variantId=17178435
+          - generic [ref=e814]:
+            - generic [ref=e815]:
+              - generic [ref=e816]:
+                - text: "880"
+                - generic [ref=e817]: 円
+              - generic [ref=e819]: 送料無料
+            - generic [ref=e820]:
+              - generic [ref=e821]:
+                - text: 8ポイント
+                - text: (1倍)
+              - generic [ref=e823]: 
+          - link "     5(2件)" [ref=e825] [cursor=pointer]:
+            - /url: https://review.rakuten.co.jp/item/1/213310_20688000/1.1/
+            - generic [ref=e826]:
+              - generic [ref=e827]: 
+              - text: 
+            - generic [ref=e828]:
+              - generic [ref=e829]: 
+              - text: 
+            - generic [ref=e830]:
+              - generic [ref=e831]: 
+              - text: 
+            - generic [ref=e832]:
+              - generic [ref=e833]: 
+              - text: 
+            - generic [ref=e834]:
+              - generic [ref=e835]: 
+              - text: 
+            - text: 5(2件)
+          - generic [ref=e837]: 5/22 12:00までの注文で最短5/23お届け
+          - generic [ref=e838]:
+            - img "Saikyo yokujitsu" [ref=e840]
+            - button "San Kyu Shop" [ref=e842] [cursor=pointer]:
+              - generic "39(サンキュー)ショップ" [ref=e843]:
+                - img "San Kyu Shop" [ref=e845]
+          - generic [ref=e846]:
+            - generic [ref=e847]: 
+            - link "楽天ブックス" [ref=e848] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e850] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049139433&s=11
+        - generic [ref=e851]:
+          - generic [ref=e852]:
+            - link "【中古】ライトノベル文庫サイズ ■）春夏秋冬代行者 秋の舞 短編小説集 特典小冊子 / 暁佳奈【中古】afb" [ref=e853] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/surugaya-a-too/128883144-1/?variantId=128883144-1
+              - img "【中古】ライトノベル文庫サイズ ■）春夏秋冬代行者 秋の舞 短編小説集 特典小冊子 / 暁佳奈【中古】afb" [ref=e854]
+            - generic [ref=e855]:
+              - button "button" [ref=e858] [cursor=pointer]:
+                - button "button" [ref=e860]:
+                  - generic [ref=e862]: 
+              - button "button" [ref=e868] [cursor=pointer]:
+                - button "button" [ref=e870]:
+                  - generic [ref=e872]: 
+          - heading "中古 【中古】ライトノベル文庫サイズ ■）春夏秋冬代行者 秋の舞 短編小説集 特典小冊子 / 暁佳奈【中古】afb" [level=2] [ref=e874]:
+            - generic [ref=e877]: 中古
+            - link "【中古】ライトノベル文庫サイズ ■）春夏秋冬代行者 秋の舞 短編小説集 特典小冊子 / 暁佳奈【中古】afb" [ref=e878] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/surugaya-a-too/128883144-1/?variantId=128883144-1
+          - generic [ref=e879]:
+            - generic [ref=e880]: 中古品-良い
+            - generic [ref=e881]: 4,260円(価格+送料)
+            - generic [ref=e882]:
+              - generic [ref=e883]:
+                - text: 3,910
+                - generic [ref=e884]: 円
+              - generic [ref=e885]: +送料350円
+            - generic [ref=e886]:
+              - generic [ref=e887]:
+                - text: 35ポイント
+                - text: (1倍)
+              - generic [ref=e889]: 
+          - generic [ref=e891]: 5/22 8:00までの注文で最短5/29お届け
+          - button "San Kyu Shop" [ref=e894] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e895]:
+              - img "San Kyu Shop" [ref=e897]
+          - generic [ref=e898]:
+            - generic [ref=e899]: 
+            - link "ネットショップ駿河屋 楽天市場店" [ref=e900] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/surugaya-a-too/
+        - generic [ref=e901]:
+          - generic [ref=e902]:
+            - link "【中古】春夏秋冬代行者 春の舞 上（1）（文庫）" [ref=e903] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/vaboo/va5841913404u20/?variantId=va5841913404u20
+              - img "【中古】春夏秋冬代行者 春の舞 上（1）（文庫）" [ref=e904]
+            - generic [ref=e905]:
+              - button "button" [ref=e908] [cursor=pointer]:
+                - button "button" [ref=e910]:
+                  - generic [ref=e912]: 
+              - button "button" [ref=e918] [cursor=pointer]:
+                - button "button" [ref=e920]:
+                  - generic [ref=e922]: 
+          - heading "中古 【中古】春夏秋冬代行者 春の舞 上（1）（文庫）" [level=2] [ref=e924]:
+            - generic [ref=e927]: 中古
+            - link "【中古】春夏秋冬代行者 春の舞 上（1）（文庫）" [ref=e928] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/vaboo/va5841913404u20/?variantId=va5841913404u20
+          - generic [ref=e929]:
+            - generic [ref=e930]: 中古品-非常に良い
+            - generic [ref=e931]:
+              - generic [ref=e932]:
+                - text: "750"
+                - generic [ref=e933]: 円
+              - generic [ref=e935]: 送料無料
+            - generic [ref=e936]:
+              - generic [ref=e937]:
+                - text: 6ポイント
+                - text: (1倍)
+              - generic [ref=e939]: 
+          - generic [ref=e941]: 1〜2日以内に発送予定(店舗休業日を除く)
+          - button "San Kyu Shop" [ref=e944] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e945]:
+              - img "San Kyu Shop" [ref=e947]
+          - generic [ref=e948]:
+            - generic [ref=e949]: 
+            - link "VALUE BOOKS" [ref=e950] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/vaboo/
+          - link "同じ商品を安い順で見る" [ref=e952] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049135848&s=11
+        - generic [ref=e953]:
+          - generic [ref=e954]:
+            - link "春夏秋冬代行者 秋の舞 下【電子書籍】[ 暁 佳奈 ]" [ref=e955] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/ecb4224453783e99920b3e185746cff9/?variantId=ecb4224453783e99920b3e185746cff9
+              - img "春夏秋冬代行者 秋の舞 下【電子書籍】[ 暁 佳奈 ]" [ref=e956]
+            - generic [ref=e957]:
+              - button "button" [ref=e960] [cursor=pointer]:
+                - button "button" [ref=e962]:
+                  - generic [ref=e964]: 
+              - button "button" [ref=e970] [cursor=pointer]:
+                - button "button" [ref=e972]:
+                  - generic [ref=e974]: 
+          - heading "春夏秋冬代行者 秋の舞 下【電子書籍】[ 暁 佳奈 ]" [level=2] [ref=e976]:
+            - link "春夏秋冬代行者 秋の舞 下【電子書籍】[ 暁 佳奈 ]" [ref=e977] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/ecb4224453783e99920b3e185746cff9/?variantId=ecb4224453783e99920b3e185746cff9
+          - generic [ref=e978]:
+            - generic [ref=e979]:
+              - generic [ref=e980]:
+                - text: "880"
+                - generic [ref=e981]: 円
+              - generic [ref=e983]: 送料無料
+            - generic [ref=e984]:
+              - generic [ref=e985]:
+                - text: 8ポイント
+                - text: (1倍)
+              - generic [ref=e987]: 
+          - generic [ref=e989]: 今すぐダウンロードできます
+          - button "San Kyu Shop" [ref=e992] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e993]:
+              - img "San Kyu Shop" [ref=e995]
+          - generic [ref=e996]:
+            - generic [ref=e997]: 
+            - link "楽天Kobo電子書籍ストア" [ref=e998] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/rakutenkobo-ebooks/
+          - link "同じ商品を安い順で見る" [ref=e1000] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150780&s=11
+        - generic [ref=e1001]:
+          - generic [ref=e1002]:
+            - link "春夏秋冬代行者 秋の舞 上【電子書籍】[ 暁 佳奈 ]" [ref=e1003] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/b466cf0c37c63e7786df173d6dcbd80c/?variantId=b466cf0c37c63e7786df173d6dcbd80c
+              - img "春夏秋冬代行者 秋の舞 上【電子書籍】[ 暁 佳奈 ]" [ref=e1004]
+            - generic [ref=e1005]:
+              - button "button" [ref=e1008] [cursor=pointer]:
+                - button "button" [ref=e1010]:
+                  - generic [ref=e1012]: 
+              - button "button" [ref=e1018] [cursor=pointer]:
+                - button "button" [ref=e1020]:
+                  - generic [ref=e1022]: 
+          - heading "春夏秋冬代行者 秋の舞 上【電子書籍】[ 暁 佳奈 ]" [level=2] [ref=e1024]:
+            - link "春夏秋冬代行者 秋の舞 上【電子書籍】[ 暁 佳奈 ]" [ref=e1025] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/b466cf0c37c63e7786df173d6dcbd80c/?variantId=b466cf0c37c63e7786df173d6dcbd80c
+          - generic [ref=e1026]:
+            - generic [ref=e1027]:
+              - generic [ref=e1028]:
+                - text: "836"
+                - generic [ref=e1029]: 円
+              - generic [ref=e1031]: 送料無料
+            - generic [ref=e1032]:
+              - generic [ref=e1033]:
+                - text: 7ポイント
+                - text: (1倍)
+              - generic [ref=e1035]: 
+          - generic [ref=e1037]: 今すぐダウンロードできます
+          - button "San Kyu Shop" [ref=e1040] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1041]:
+              - img "San Kyu Shop" [ref=e1043]
+          - generic [ref=e1044]:
+            - generic [ref=e1045]: 
+            - link "楽天Kobo電子書籍ストア" [ref=e1046] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/rakutenkobo-ebooks/
+          - link "同じ商品を安い順で見る" [ref=e1048] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150766&s=11
+        - generic [ref=e1049]:
+          - generic [ref=e1050]:
+            - link "【中古】春夏秋冬代行者 春の舞 1 (花とゆめコミックス)／小松田 なっぱ" [ref=e1051] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/kaitoriouji/260516sk050001/?variantId=260516sk050001
+              - img "【中古】春夏秋冬代行者 春の舞 1 (花とゆめコミックス)／小松田 なっぱ" [ref=e1052]
+            - generic [ref=e1053]:
+              - button "button" [ref=e1056] [cursor=pointer]:
+                - button "button" [ref=e1058]:
+                  - generic [ref=e1060]: 
+              - button "button" [ref=e1066] [cursor=pointer]:
+                - button "button" [ref=e1068]:
+                  - generic [ref=e1070]: 
+          - heading "中古 【中古】春夏秋冬代行者 春の舞 1 (花とゆめコミックス)／小松田 なっぱ" [level=2] [ref=e1072]:
+            - generic [ref=e1075]: 中古
+            - link "【中古】春夏秋冬代行者 春の舞 1 (花とゆめコミックス)／小松田 なっぱ" [ref=e1076] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/kaitoriouji/260516sk050001/?variantId=260516sk050001
+          - generic [ref=e1077]:
+            - generic [ref=e1078]: 中古品-非常に良い
+            - generic [ref=e1079]:
+              - generic [ref=e1080]:
+                - text: "547"
+                - generic [ref=e1081]: 円
+              - generic [ref=e1083]: 送料無料
+            - generic [ref=e1084]:
+              - generic [ref=e1085]:
+                - text: 4ポイント
+                - text: (1倍)
+              - generic [ref=e1087]: 
+          - generic [ref=e1089]: 1〜2日以内に発送予定(日曜日を除く)
+          - button "San Kyu Shop" [ref=e1092] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1093]:
+              - img "San Kyu Shop" [ref=e1095]
+          - generic [ref=e1096]:
+            - generic [ref=e1097]: 
+            - link "買取王子" [ref=e1098] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/kaitoriouji/
+          - link "同じ商品を安い順で見る" [ref=e1100] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784592212768&s=11
+        - generic [ref=e1101]:
+          - generic [ref=e1102]:
+            - link "春夏秋冬代行者 秋の舞 下 電撃文庫 / 暁佳奈 【文庫】" [ref=e1103] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/hmvjapan/14249269/?variantId=14249269
+              - img "春夏秋冬代行者 秋の舞 下 電撃文庫 / 暁佳奈 【文庫】" [ref=e1104]
+            - generic [ref=e1105]:
+              - button "button" [ref=e1108] [cursor=pointer]:
+                - button "button" [ref=e1110]:
+                  - generic [ref=e1112]: 
+              - button "button" [ref=e1118] [cursor=pointer]:
+                - button "button" [ref=e1120]:
+                  - generic [ref=e1122]: 
+          - heading "春夏秋冬代行者 秋の舞 下 電撃文庫 / 暁佳奈 【文庫】" [level=2] [ref=e1124]:
+            - link "春夏秋冬代行者 秋の舞 下 電撃文庫 / 暁佳奈 【文庫】" [ref=e1125] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/hmvjapan/14249269/?variantId=14249269
+          - generic [ref=e1126]:
+            - generic [ref=e1127]: 1,375円(価格+送料)
+            - generic [ref=e1128]:
+              - generic [ref=e1129]:
+                - text: "880"
+                - generic [ref=e1130]: 円
+              - generic [ref=e1131]: +送料495円
+            - generic [ref=e1132]:
+              - generic [ref=e1133]:
+                - text: 8ポイント
+                - text: (1倍)
+              - generic [ref=e1135]: 
+          - generic [ref=e1137]: 在庫あり(1〜2日以内に発送予定)
+          - button "San Kyu Shop" [ref=e1140] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1141]:
+              - img "San Kyu Shop" [ref=e1143]
+          - generic [ref=e1144]:
+            - generic [ref=e1145]: 
+            - link "HMV&BOOKS online 1号店" [ref=e1146] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/hmvjapan/
+          - link "同じ商品を安い順で見る" [ref=e1148] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150780&s=11
+        - generic [ref=e1149]:
+          - generic [ref=e1150]:
+            - link "春夏秋冬代行者 秋の舞 上 電撃文庫 / 暁佳奈 【文庫】" [ref=e1151] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/hmvjapan/14249268/?variantId=14249268
+              - img "春夏秋冬代行者 秋の舞 上 電撃文庫 / 暁佳奈 【文庫】" [ref=e1152]
+            - generic [ref=e1153]:
+              - button "button" [ref=e1156] [cursor=pointer]:
+                - button "button" [ref=e1158]:
+                  - generic [ref=e1160]: 
+              - button "button" [ref=e1166] [cursor=pointer]:
+                - button "button" [ref=e1168]:
+                  - generic [ref=e1170]: 
+          - heading "春夏秋冬代行者 秋の舞 上 電撃文庫 / 暁佳奈 【文庫】" [level=2] [ref=e1172]:
+            - link "春夏秋冬代行者 秋の舞 上 電撃文庫 / 暁佳奈 【文庫】" [ref=e1173] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/hmvjapan/14249268/?variantId=14249268
+          - generic [ref=e1174]:
+            - generic [ref=e1175]: 1,375円(価格+送料)
+            - generic [ref=e1176]:
+              - generic [ref=e1177]:
+                - text: "880"
+                - generic [ref=e1178]: 円
+              - generic [ref=e1179]: +送料495円
+            - generic [ref=e1180]:
+              - generic [ref=e1181]:
+                - text: 8ポイント
+                - text: (1倍)
+              - generic [ref=e1183]: 
+          - generic [ref=e1185]: 在庫あり(1〜2日以内に発送予定)
+          - button "San Kyu Shop" [ref=e1188] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1189]:
+              - img "San Kyu Shop" [ref=e1191]
+          - generic [ref=e1192]:
+            - generic [ref=e1193]: 
+            - link "HMV&BOOKS online 1号店" [ref=e1194] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/hmvjapan/
+          - link "同じ商品を安い順で見る" [ref=e1196] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150766&s=11
+        - generic [ref=e1197]:
+          - generic [ref=e1198]:
+            - link "【楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 二（完全生産限定版）(イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [ref=e1199] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18584876/?variantId=18584876
+              - img "【楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 二（完全生産限定版）(イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [ref=e1200]
+            - generic [ref=e1201]:
+              - button "button" [ref=e1204] [cursor=pointer]:
+                - button "button" [ref=e1206]:
+                  - generic [ref=e1208]: 
+              - button "button" [ref=e1214] [cursor=pointer]:
+                - button "button" [ref=e1216]:
+                  - generic [ref=e1218]: 
+          - heading "【楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 二（完全生産限定版）(イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [level=2] [ref=e1220]:
+            - link "【楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 二（完全生産限定版）(イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [ref=e1221] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18584876/?variantId=18584876
+          - generic [ref=e1222]:
+            - generic [ref=e1223]:
+              - generic [ref=e1224]:
+                - text: 8,800
+                - generic [ref=e1225]: 円
+              - generic [ref=e1227]: 送料無料
+            - generic [ref=e1228]:
+              - generic [ref=e1229]:
+                - text: 80ポイント
+                - text: (1倍)
+              - generic [ref=e1231]: 
+          - generic [ref=e1233]: 予約受付中
+          - button "San Kyu Shop" [ref=e1236] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1237]:
+              - img "San Kyu Shop" [ref=e1239]
+          - generic [ref=e1240]:
+            - generic [ref=e1241]: 
+            - link "楽天ブックス" [ref=e1242] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e1244] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=10010004534530163912&s=11
+        - generic [ref=e1245]:
+          - generic [ref=e1246]:
+            - link "春夏秋冬代行者 春の舞 一（完全生産限定版） [ 暁佳奈 ]" [ref=e1247] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580736/?variantId=18580736
+              - img "春夏秋冬代行者 春の舞 一（完全生産限定版） [ 暁佳奈 ]" [ref=e1248]
+            - generic [ref=e1249]:
+              - button "button" [ref=e1252] [cursor=pointer]:
+                - button "button" [ref=e1254]:
+                  - generic [ref=e1256]: 
+              - button "button" [ref=e1262] [cursor=pointer]:
+                - button "button" [ref=e1264]:
+                  - generic [ref=e1266]: 
+          - heading "春夏秋冬代行者 春の舞 一（完全生産限定版） [ 暁佳奈 ]" [level=2] [ref=e1268]:
+            - link "春夏秋冬代行者 春の舞 一（完全生産限定版） [ 暁佳奈 ]" [ref=e1269] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580736/?variantId=18580736
+          - generic [ref=e1270]:
+            - generic [ref=e1271]:
+              - generic [ref=e1272]:
+                - text: 8,580
+                - generic [ref=e1273]: 円
+              - generic [ref=e1275]: 送料無料
+            - generic [ref=e1276]:
+              - generic [ref=e1277]:
+                - text: 78ポイント
+                - text: (1倍)
+              - generic [ref=e1279]: 
+          - generic [ref=e1281]: 予約受付中
+          - button "San Kyu Shop" [ref=e1284] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1285]:
+              - img "San Kyu Shop" [ref=e1287]
+          - generic [ref=e1288]:
+            - generic [ref=e1289]: 
+            - link "楽天ブックス" [ref=e1290] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e1292] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=10010004534530163905&s=11
+        - generic [ref=e1293]:
+          - generic [ref=e1294]:
+            - link "【中古】春夏秋冬代行者 春の舞 下（2）（文庫）" [ref=e1295] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/vaboo/va7534913404u20/?variantId=va7534913404u20
+              - img "【中古】春夏秋冬代行者 春の舞 下（2）（文庫）" [ref=e1296]
+            - generic [ref=e1297]:
+              - button "button" [ref=e1300] [cursor=pointer]:
+                - button "button" [ref=e1302]:
+                  - generic [ref=e1304]: 
+              - button "button" [ref=e1310] [cursor=pointer]:
+                - button "button" [ref=e1312]:
+                  - generic [ref=e1314]: 
+          - heading "中古 【中古】春夏秋冬代行者 春の舞 下（2）（文庫）" [level=2] [ref=e1316]:
+            - generic [ref=e1319]: 中古
+            - link "【中古】春夏秋冬代行者 春の舞 下（2）（文庫）" [ref=e1320] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/vaboo/va7534913404u20/?variantId=va7534913404u20
+          - generic [ref=e1321]:
+            - generic [ref=e1322]: 中古品-非常に良い
+            - generic [ref=e1323]:
+              - generic [ref=e1324]:
+                - text: "648"
+                - generic [ref=e1325]: 円
+              - generic [ref=e1327]: 送料無料
+            - generic [ref=e1328]:
+              - generic [ref=e1329]:
+                - text: 5ポイント
+                - text: (1倍)
+              - generic [ref=e1331]: 
+          - generic [ref=e1333]: 1〜2日以内に発送予定(店舗休業日を除く)
+          - button "San Kyu Shop" [ref=e1336] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1337]:
+              - img "San Kyu Shop" [ref=e1339]
+          - generic [ref=e1340]:
+            - generic [ref=e1341]: 
+            - link "VALUE BOOKS" [ref=e1342] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/vaboo/
+          - link "同じ商品を安い順で見る" [ref=e1344] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049137538&s=11
+        - generic [ref=e1345]:
+          - generic [ref=e1346]:
+            - link "春夏秋冬代行者 春の舞 二（完全生産限定版） [ 暁佳奈 ]" [ref=e1347] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580737/?variantId=18580737
+              - img "春夏秋冬代行者 春の舞 二（完全生産限定版） [ 暁佳奈 ]" [ref=e1348]
+            - generic [ref=e1349]:
+              - button "button" [ref=e1352] [cursor=pointer]:
+                - button "button" [ref=e1354]:
+                  - generic [ref=e1356]: 
+              - button "button" [ref=e1362] [cursor=pointer]:
+                - button "button" [ref=e1364]:
+                  - generic [ref=e1366]: 
+          - heading "春夏秋冬代行者 春の舞 二（完全生産限定版） [ 暁佳奈 ]" [level=2] [ref=e1368]:
+            - link "春夏秋冬代行者 春の舞 二（完全生産限定版） [ 暁佳奈 ]" [ref=e1369] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580737/?variantId=18580737
+          - generic [ref=e1370]:
+            - generic [ref=e1371]:
+              - generic [ref=e1372]:
+                - text: 6,864
+                - generic [ref=e1373]: 円
+              - generic [ref=e1375]: 送料無料
+            - generic [ref=e1376]:
+              - generic [ref=e1377]:
+                - text: 62ポイント
+                - text: (1倍)
+              - generic [ref=e1379]: 
+          - generic [ref=e1381]: 予約受付中
+          - button "San Kyu Shop" [ref=e1384] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1385]:
+              - img "San Kyu Shop" [ref=e1387]
+          - generic [ref=e1388]:
+            - generic [ref=e1389]: 
+            - link "楽天ブックス" [ref=e1390] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e1392] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=10010004534530163912&s=11
+        - generic [ref=e1393]:
+          - generic [ref=e1394]:
+            - link "春夏秋冬代行者 春の舞 五（完全生産限定版） [ 暁佳奈 ]" [ref=e1395] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580740/?variantId=18580740
+              - img "春夏秋冬代行者 春の舞 五（完全生産限定版） [ 暁佳奈 ]" [ref=e1396]
+            - generic [ref=e1397]:
+              - button "button" [ref=e1400] [cursor=pointer]:
+                - button "button" [ref=e1402]:
+                  - generic [ref=e1404]: 
+              - button "button" [ref=e1410] [cursor=pointer]:
+                - button "button" [ref=e1412]:
+                  - generic [ref=e1414]: 
+          - heading "春夏秋冬代行者 春の舞 五（完全生産限定版） [ 暁佳奈 ]" [level=2] [ref=e1416]:
+            - link "春夏秋冬代行者 春の舞 五（完全生産限定版） [ 暁佳奈 ]" [ref=e1417] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580740/?variantId=18580740
+          - generic [ref=e1418]:
+            - generic [ref=e1419]:
+              - generic [ref=e1420]:
+                - text: 5,148
+                - generic [ref=e1421]: 円
+              - generic [ref=e1423]: 送料無料
+            - generic [ref=e1424]:
+              - generic [ref=e1425]:
+                - text: 46ポイント
+                - text: (1倍)
+              - generic [ref=e1427]: 
+          - generic [ref=e1429]: 予約受付中
+          - button "San Kyu Shop" [ref=e1432] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1433]:
+              - img "San Kyu Shop" [ref=e1435]
+          - generic [ref=e1436]:
+            - generic [ref=e1437]: 
+            - link "楽天ブックス" [ref=e1438] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e1440] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=10010004534530163950&s=11
+        - generic [ref=e1441]:
+          - generic [ref=e1442]:
+            - link "春夏秋冬代行者 春の舞 四（完全生産限定版） [ 暁佳奈 ]" [ref=e1443] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580739/?variantId=18580739
+              - img "春夏秋冬代行者 春の舞 四（完全生産限定版） [ 暁佳奈 ]" [ref=e1444]
+            - generic [ref=e1445]:
+              - button "button" [ref=e1448] [cursor=pointer]:
+                - button "button" [ref=e1450]:
+                  - generic [ref=e1452]: 
+              - button "button" [ref=e1458] [cursor=pointer]:
+                - button "button" [ref=e1460]:
+                  - generic [ref=e1462]: 
+          - heading "春夏秋冬代行者 春の舞 四（完全生産限定版） [ 暁佳奈 ]" [level=2] [ref=e1464]:
+            - link "春夏秋冬代行者 春の舞 四（完全生産限定版） [ 暁佳奈 ]" [ref=e1465] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580739/?variantId=18580739
+          - generic [ref=e1466]:
+            - generic [ref=e1467]:
+              - generic [ref=e1468]:
+                - text: 8,580
+                - generic [ref=e1469]: 円
+              - generic [ref=e1471]: 送料無料
+            - generic [ref=e1472]:
+              - generic [ref=e1473]:
+                - text: 78ポイント
+                - text: (1倍)
+              - generic [ref=e1475]: 
+          - generic [ref=e1477]: 予約受付中
+          - button "San Kyu Shop" [ref=e1480] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1481]:
+              - img "San Kyu Shop" [ref=e1483]
+          - generic [ref=e1484]:
+            - generic [ref=e1485]: 
+            - link "楽天ブックス" [ref=e1486] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e1488] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=10010004534530163936&s=11
+        - generic [ref=e1489]:
+          - generic [ref=e1490]:
+            - link "春夏秋冬代行者 秋の舞 下" [ref=e1491] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/books-ogaki/9784049150780/?variantId=9784049150780
+              - img "春夏秋冬代行者 秋の舞 下" [ref=e1492]
+            - generic [ref=e1493]:
+              - button "button" [ref=e1496] [cursor=pointer]:
+                - button "button" [ref=e1498]:
+                  - generic [ref=e1500]: 
+              - button "button" [ref=e1506] [cursor=pointer]:
+                - button "button" [ref=e1508]:
+                  - generic [ref=e1510]: 
+          - heading "春夏秋冬代行者 秋の舞 下" [level=2] [ref=e1512]:
+            - link "春夏秋冬代行者 秋の舞 下" [ref=e1513] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/books-ogaki/9784049150780/?variantId=9784049150780
+          - generic [ref=e1514]:
+            - generic [ref=e1515]: 1,575円(価格+送料)
+            - generic [ref=e1516]:
+              - generic [ref=e1517]:
+                - text: "880"
+                - generic [ref=e1518]: 円
+              - generic [ref=e1519]: +送料695円
+            - generic [ref=e1520]:
+              - generic [ref=e1521]:
+                - text: 8ポイント
+                - text: (1倍)
+              - generic [ref=e1523]: 
+          - button "San Kyu Shop" [ref=e1526] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1527]:
+              - img "San Kyu Shop" [ref=e1529]
+          - generic [ref=e1530]:
+            - generic [ref=e1531]: 
+            - link "京都 大垣書店オンライン" [ref=e1532] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/books-ogaki/
+          - link "同じ商品を安い順で見る" [ref=e1534] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150780&s=11
+        - generic [ref=e1535]:
+          - generic [ref=e1536]:
+            - link "【中古】春夏秋冬代行者 春の舞 2/ 小松田なっぱ" [ref=e1537] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/renet20/r0013705188/?variantId=r0013705188
+              - img "【中古】春夏秋冬代行者 春の舞 2/ 小松田なっぱ" [ref=e1538]
+            - generic [ref=e1539]:
+              - button "button" [ref=e1542] [cursor=pointer]:
+                - button "button" [ref=e1544]:
+                  - generic [ref=e1546]: 
+              - button "button" [ref=e1552] [cursor=pointer]:
+                - button "button" [ref=e1554]:
+                  - generic [ref=e1556]: 
+          - heading "中古 【中古】春夏秋冬代行者 春の舞 2/ 小松田なっぱ" [level=2] [ref=e1558]:
+            - generic [ref=e1561]: 中古
+            - link "【中古】春夏秋冬代行者 春の舞 2/ 小松田なっぱ" [ref=e1562] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/renet20/r0013705188/?variantId=r0013705188
+          - generic [ref=e1563]:
+            - generic [ref=e1564]: 中古品-非常に良い
+            - generic [ref=e1565]:
+              - generic [ref=e1566]:
+                - text: "443"
+                - generic [ref=e1567]: 円
+              - generic [ref=e1569]: 送料無料
+            - generic [ref=e1570]:
+              - generic [ref=e1571]:
+                - text: 4ポイント
+                - text: (1倍)
+              - generic [ref=e1573]: 
+          - generic [ref=e1575]: 1日〜3日以内に発送
+          - button "San Kyu Shop" [ref=e1578] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1579]:
+              - img "San Kyu Shop" [ref=e1581]
+          - generic [ref=e1582]:
+            - generic [ref=e1583]: 
+            - link "ネットオフ 送料がお得店" [ref=e1584] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/renet20/
+          - link "同じ商品を安い順で見る" [ref=e1586] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784592212775&s=11
+        - generic [ref=e1587]:
+          - generic [ref=e1588]:
+            - link "【中古】春夏秋冬代行者 春の舞 2/白泉社/小松田なっぱ（コミック）" [ref=e1589] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/vaboo/va2770221459u20/?variantId=va2770221459u20
+              - img "【中古】春夏秋冬代行者 春の舞 2/白泉社/小松田なっぱ（コミック）" [ref=e1590]
+            - generic [ref=e1591]:
+              - button "button" [ref=e1594] [cursor=pointer]:
+                - button "button" [ref=e1596]:
+                  - generic [ref=e1598]: 
+              - button "button" [ref=e1604] [cursor=pointer]:
+                - button "button" [ref=e1606]:
+                  - generic [ref=e1608]: 
+          - heading "中古 【中古】春夏秋冬代行者 春の舞 2/白泉社/小松田なっぱ（コミック）" [level=2] [ref=e1610]:
+            - generic [ref=e1613]: 中古
+            - link "【中古】春夏秋冬代行者 春の舞 2/白泉社/小松田なっぱ（コミック）" [ref=e1614] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/vaboo/va2770221459u20/?variantId=va2770221459u20
+          - generic [ref=e1615]:
+            - generic [ref=e1616]: 中古品-非常に良い
+            - generic [ref=e1617]:
+              - generic [ref=e1618]:
+                - text: "596"
+                - generic [ref=e1619]: 円
+              - generic [ref=e1621]: 送料無料
+            - generic [ref=e1622]:
+              - generic [ref=e1623]:
+                - text: 5ポイント
+                - text: (1倍)
+              - generic [ref=e1625]: 
+          - generic [ref=e1627]: 1〜2日以内に発送予定(店舗休業日を除く)
+          - button "San Kyu Shop" [ref=e1630] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1631]:
+              - img "San Kyu Shop" [ref=e1633]
+          - generic [ref=e1634]:
+            - generic [ref=e1635]: 
+            - link "VALUE BOOKS" [ref=e1636] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/vaboo/
+          - link "同じ商品を安い順で見る" [ref=e1638] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784592212775&s=11
+        - generic [ref=e1639]:
+          - generic [ref=e1640]:
+            - link "春夏秋冬代行者 秋の舞 上" [ref=e1641] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/books-ogaki/9784049150766/?variantId=9784049150766
+              - img "春夏秋冬代行者 秋の舞 上" [ref=e1642]
+            - generic [ref=e1643]:
+              - button "button" [ref=e1646] [cursor=pointer]:
+                - button "button" [ref=e1648]:
+                  - generic [ref=e1650]: 
+              - button "button" [ref=e1656] [cursor=pointer]:
+                - button "button" [ref=e1658]:
+                  - generic [ref=e1660]: 
+          - heading "春夏秋冬代行者 秋の舞 上" [level=2] [ref=e1662]:
+            - link "春夏秋冬代行者 秋の舞 上" [ref=e1663] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/books-ogaki/9784049150766/?variantId=9784049150766
+          - generic [ref=e1664]:
+            - generic [ref=e1665]: 1,575円(価格+送料)
+            - generic [ref=e1666]:
+              - generic [ref=e1667]:
+                - text: "880"
+                - generic [ref=e1668]: 円
+              - generic [ref=e1669]: +送料695円
+            - generic [ref=e1670]:
+              - generic [ref=e1671]:
+                - text: 8ポイント
+                - text: (1倍)
+              - generic [ref=e1673]: 
+          - button "San Kyu Shop" [ref=e1676] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1677]:
+              - img "San Kyu Shop" [ref=e1679]
+          - generic [ref=e1680]:
+            - generic [ref=e1681]: 
+            - link "京都 大垣書店オンライン" [ref=e1682] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/books-ogaki/
+          - link "同じ商品を安い順で見る" [ref=e1684] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150766&s=11
+        - generic [ref=e1685]:
+          - generic [ref=e1686]:
+            - link "【中古】 春夏秋冬代行者 春の舞 上（1） / 暁 佳奈, スオウ / KADOKAWA [文庫]【メール便送料無料】【最短翌日配達対応】" [ref=e1687] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/comicset/4049135841/?variantId=55546428
+              - img "【中古】 春夏秋冬代行者 春の舞 上（1） / 暁 佳奈, スオウ / KADOKAWA [文庫]【メール便送料無料】【最短翌日配達対応】" [ref=e1688]
+            - generic [ref=e1689]:
+              - button "button" [ref=e1692] [cursor=pointer]:
+                - button "button" [ref=e1694]:
+                  - generic [ref=e1696]: 
+              - button "button" [ref=e1702] [cursor=pointer]:
+                - button "button" [ref=e1704]:
+                  - generic [ref=e1706]: 
+          - heading "中古 【中古】 春夏秋冬代行者 春の舞 上（1） / 暁 佳奈, スオウ / KADOKAWA [文庫]【メール便送料無料】【最短翌日配達対応】" [level=2] [ref=e1708]:
+            - generic [ref=e1711]: 中古
+            - link "【中古】 春夏秋冬代行者 春の舞 上（1） / 暁 佳奈, スオウ / KADOKAWA [文庫]【メール便送料無料】【最短翌日配達対応】" [ref=e1712] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/comicset/4049135841/?variantId=55546428
+          - generic [ref=e1713]:
+            - generic [ref=e1714]: 中古品-非常に良い
+            - generic [ref=e1715]:
+              - generic [ref=e1716]:
+                - text: "673"
+                - generic [ref=e1717]: 円
+              - generic [ref=e1719]: 送料無料
+            - generic [ref=e1720]:
+              - generic [ref=e1721]:
+                - text: 60ポイント
+                - text: (1倍+9倍UP)
+              - generic [ref=e1723]: 
+          - generic [ref=e1725]: 通常24時間以内出荷
+          - button "San Kyu Shop" [ref=e1728] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1729]:
+              - img "San Kyu Shop" [ref=e1731]
+          - generic [ref=e1732]:
+            - generic [ref=e1733]: 
+            - link "もったいない本舗 楽天市場店" [ref=e1734] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/comicset/
+          - link "同じ商品を安い順で見る" [ref=e1736] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049135848&s=11
+        - generic [ref=e1737]:
+          - generic [ref=e1738]:
+            - link "【中古】 春夏秋冬代行者 春の舞 下（2） / 暁 佳奈, スオウ / KADOKAWA [文庫]【メール便送料無料】【最短翌日配達対応】" [ref=e1739] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/comicset/4049137534/?variantId=55546431
+              - img "【中古】 春夏秋冬代行者 春の舞 下（2） / 暁 佳奈, スオウ / KADOKAWA [文庫]【メール便送料無料】【最短翌日配達対応】" [ref=e1740]
+            - generic [ref=e1741]:
+              - button "button" [ref=e1744] [cursor=pointer]:
+                - button "button" [ref=e1746]:
+                  - generic [ref=e1748]: 
+              - button "button" [ref=e1754] [cursor=pointer]:
+                - button "button" [ref=e1756]:
+                  - generic [ref=e1758]: 
+          - heading "中古 【中古】 春夏秋冬代行者 春の舞 下（2） / 暁 佳奈, スオウ / KADOKAWA [文庫]【メール便送料無料】【最短翌日配達対応】" [level=2] [ref=e1760]:
+            - generic [ref=e1763]: 中古
+            - link "【中古】 春夏秋冬代行者 春の舞 下（2） / 暁 佳奈, スオウ / KADOKAWA [文庫]【メール便送料無料】【最短翌日配達対応】" [ref=e1764] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/comicset/4049137534/?variantId=55546431
+          - generic [ref=e1765]:
+            - generic [ref=e1766]: 中古品-非常に良い
+            - generic [ref=e1767]:
+              - generic [ref=e1768]:
+                - text: "812"
+                - generic [ref=e1769]: 円
+              - generic [ref=e1771]: 送料無料
+            - generic [ref=e1772]:
+              - generic [ref=e1773]:
+                - text: 70ポイント
+                - text: (1倍+9倍UP)
+              - generic [ref=e1775]: 
+          - generic [ref=e1777]: 通常24時間以内出荷
+          - button "San Kyu Shop" [ref=e1780] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1781]:
+              - img "San Kyu Shop" [ref=e1783]
+          - generic [ref=e1784]:
+            - generic [ref=e1785]: 
+            - link "もったいない本舗 楽天市場店" [ref=e1786] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/comicset/
+          - link "同じ商品を安い順で見る" [ref=e1788] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049137538&s=11
+        - generic [ref=e1789]:
+          - generic [ref=e1790]:
+            - link "春夏秋冬代行者 春の舞 4 【電子書籍】[ 小松田なっぱ ]" [ref=e1791] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/50cb8b6d45e73f52becd9f09012a16c9/?variantId=50cb8b6d45e73f52becd9f09012a16c9
+              - img "春夏秋冬代行者 春の舞 4 【電子書籍】[ 小松田なっぱ ]" [ref=e1792]
+            - generic [ref=e1793]:
+              - button "button" [ref=e1796] [cursor=pointer]:
+                - button "button" [ref=e1798]:
+                  - generic [ref=e1800]: 
+              - button "button" [ref=e1806] [cursor=pointer]:
+                - button "button" [ref=e1808]:
+                  - generic [ref=e1810]: 
+          - heading "春夏秋冬代行者 春の舞 4 【電子書籍】[ 小松田なっぱ ]" [level=2] [ref=e1812]:
+            - link "春夏秋冬代行者 春の舞 4 【電子書籍】[ 小松田なっぱ ]" [ref=e1813] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/50cb8b6d45e73f52becd9f09012a16c9/?variantId=50cb8b6d45e73f52becd9f09012a16c9
+          - generic [ref=e1814]:
+            - generic [ref=e1815]:
+              - generic [ref=e1816]:
+                - text: "638"
+                - generic [ref=e1817]: 円
+              - generic [ref=e1819]: 送料無料
+            - generic [ref=e1820]:
+              - generic [ref=e1821]:
+                - text: 5ポイント
+                - text: (1倍)
+              - generic [ref=e1823]: 
+          - generic [ref=e1825]: 今すぐダウンロードできます
+          - button "San Kyu Shop" [ref=e1828] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1829]:
+              - img "San Kyu Shop" [ref=e1831]
+          - generic [ref=e1832]:
+            - generic [ref=e1833]: 
+            - link "楽天Kobo電子書籍ストア" [ref=e1834] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/rakutenkobo-ebooks/
+          - link "同じ商品を安い順で見る" [ref=e1836] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784592212799&s=11
+        - generic [ref=e1837]:
+          - generic [ref=e1838]:
+            - link "春夏秋冬代行者[本/雑誌] 4 秋の舞 (上) (電撃文庫) / 暁佳奈/著" [ref=e1839] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/neowing-r/neobk-2917933/?variantId=neobk-2917933
+              - img "春夏秋冬代行者[本/雑誌] 4 秋の舞 (上) (電撃文庫) / 暁佳奈/著" [ref=e1840]
+            - generic [ref=e1841]:
+              - button "button" [ref=e1844] [cursor=pointer]:
+                - button "button" [ref=e1846]:
+                  - generic [ref=e1848]: 
+              - button "button" [ref=e1854] [cursor=pointer]:
+                - button "button" [ref=e1856]:
+                  - generic [ref=e1858]: 
+          - heading "春夏秋冬代行者[本/雑誌] 4 秋の舞 (上) (電撃文庫) / 暁佳奈/著" [level=2] [ref=e1860]:
+            - link "春夏秋冬代行者[本/雑誌] 4 秋の舞 (上) (電撃文庫) / 暁佳奈/著" [ref=e1861] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/neowing-r/neobk-2917933/?variantId=neobk-2917933
+          - generic [ref=e1862]:
+            - generic [ref=e1863]: 1,260円(価格+送料)
+            - generic [ref=e1864]:
+              - generic [ref=e1865]:
+                - text: "880"
+                - generic [ref=e1866]: 円
+              - generic [ref=e1867]: +送料380円
+            - generic [ref=e1868]:
+              - generic [ref=e1869]:
+                - text: 8ポイント
+                - text: (1倍)
+              - generic [ref=e1871]: 
+          - generic [ref=e1873]: 【商品説明より納期状況をご確認ください】
+          - button "San Kyu Shop" [ref=e1876] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1877]:
+              - img "San Kyu Shop" [ref=e1879]
+          - generic [ref=e1880]:
+            - generic [ref=e1881]: 
+            - link "ネオウィング 楽天市場店" [ref=e1882] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/neowing-r/
+          - link "同じ商品を安い順で見る" [ref=e1884] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150766&s=11
+        - generic [ref=e1885]:
+          - generic [ref=e1886]:
+            - link "春夏秋冬代行者 春の舞 3 【電子書籍】[ 小松田なっぱ ]" [ref=e1887] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/dd9433ceadd537019898e69f1d1add68/?variantId=dd9433ceadd537019898e69f1d1add68
+              - img "春夏秋冬代行者 春の舞 3 【電子書籍】[ 小松田なっぱ ]" [ref=e1888]
+            - generic [ref=e1889]:
+              - button "button" [ref=e1892] [cursor=pointer]:
+                - button "button" [ref=e1894]:
+                  - generic [ref=e1896]: 
+              - button "button" [ref=e1902] [cursor=pointer]:
+                - button "button" [ref=e1904]:
+                  - generic [ref=e1906]: 
+          - heading "春夏秋冬代行者 春の舞 3 【電子書籍】[ 小松田なっぱ ]" [level=2] [ref=e1908]:
+            - link "春夏秋冬代行者 春の舞 3 【電子書籍】[ 小松田なっぱ ]" [ref=e1909] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/dd9433ceadd537019898e69f1d1add68/?variantId=dd9433ceadd537019898e69f1d1add68
+          - generic [ref=e1910]:
+            - generic [ref=e1911]:
+              - generic [ref=e1912]:
+                - text: "638"
+                - generic [ref=e1913]: 円
+              - generic [ref=e1915]: 送料無料
+            - generic [ref=e1916]:
+              - generic [ref=e1917]:
+                - text: 5ポイント
+                - text: (1倍)
+              - generic [ref=e1919]: 
+          - generic [ref=e1921]: 今すぐダウンロードできます
+          - button "San Kyu Shop" [ref=e1924] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1925]:
+              - img "San Kyu Shop" [ref=e1927]
+          - generic [ref=e1928]:
+            - generic [ref=e1929]: 
+            - link "楽天Kobo電子書籍ストア" [ref=e1930] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/rakutenkobo-ebooks/
+          - link "同じ商品を安い順で見る" [ref=e1932] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784592212782&s=11
+        - generic [ref=e1933]:
+          - generic [ref=e1934]:
+            - link "春夏秋冬代行者 春の舞 三（完全生産限定版） [ 暁佳奈 ]" [ref=e1935] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580738/?variantId=18580738
+              - img "春夏秋冬代行者 春の舞 三（完全生産限定版） [ 暁佳奈 ]" [ref=e1936]
+            - generic [ref=e1937]:
+              - button "button" [ref=e1940] [cursor=pointer]:
+                - button "button" [ref=e1942]:
+                  - generic [ref=e1944]: 
+              - button "button" [ref=e1950] [cursor=pointer]:
+                - button "button" [ref=e1952]:
+                  - generic [ref=e1954]: 
+          - heading "春夏秋冬代行者 春の舞 三（完全生産限定版） [ 暁佳奈 ]" [level=2] [ref=e1956]:
+            - link "春夏秋冬代行者 春の舞 三（完全生産限定版） [ 暁佳奈 ]" [ref=e1957] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18580738/?variantId=18580738
+          - generic [ref=e1958]:
+            - generic [ref=e1959]:
+              - generic [ref=e1960]:
+                - text: 6,864
+                - generic [ref=e1961]: 円
+              - generic [ref=e1963]: 送料無料
+            - generic [ref=e1964]:
+              - generic [ref=e1965]:
+                - text: 62ポイント
+                - text: (1倍)
+              - generic [ref=e1967]: 
+          - generic [ref=e1969]: 予約受付中
+          - button "San Kyu Shop" [ref=e1972] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e1973]:
+              - img "San Kyu Shop" [ref=e1975]
+          - generic [ref=e1976]:
+            - generic [ref=e1977]: 
+            - link "楽天ブックス" [ref=e1978] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e1980] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=10010004534530163929&s=11
+        - generic [ref=e1981]:
+          - generic [ref=e1982]:
+            - link "春夏秋冬代行者[本/雑誌] 4 秋の舞 (下) (電撃文庫) / 暁佳奈/著" [ref=e1983] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/neowing-r/neobk-2917921/?variantId=neobk-2917921
+              - img "春夏秋冬代行者[本/雑誌] 4 秋の舞 (下) (電撃文庫) / 暁佳奈/著" [ref=e1984]
+            - generic [ref=e1985]:
+              - button "button" [ref=e1988] [cursor=pointer]:
+                - button "button" [ref=e1990]:
+                  - generic [ref=e1992]: 
+              - button "button" [ref=e1998] [cursor=pointer]:
+                - button "button" [ref=e2000]:
+                  - generic [ref=e2002]: 
+          - heading "春夏秋冬代行者[本/雑誌] 4 秋の舞 (下) (電撃文庫) / 暁佳奈/著" [level=2] [ref=e2004]:
+            - link "春夏秋冬代行者[本/雑誌] 4 秋の舞 (下) (電撃文庫) / 暁佳奈/著" [ref=e2005] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/neowing-r/neobk-2917921/?variantId=neobk-2917921
+          - generic [ref=e2006]:
+            - generic [ref=e2007]: 1,260円(価格+送料)
+            - generic [ref=e2008]:
+              - generic [ref=e2009]:
+                - text: "880"
+                - generic [ref=e2010]: 円
+              - generic [ref=e2011]: +送料380円
+            - generic [ref=e2012]:
+              - generic [ref=e2013]:
+                - text: 8ポイント
+                - text: (1倍)
+              - generic [ref=e2015]: 
+          - generic [ref=e2017]: 在庫なし お取り寄せ:1-3週間
+          - button "San Kyu Shop" [ref=e2020] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2021]:
+              - img "San Kyu Shop" [ref=e2023]
+          - generic [ref=e2024]:
+            - generic [ref=e2025]: 
+            - link "ネオウィング 楽天市場店" [ref=e2026] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/neowing-r/
+          - link "同じ商品を安い順で見る" [ref=e2028] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150780&s=11
+        - generic [ref=e2029]:
+          - generic [ref=e2030]:
+            - link "【楽天ブックス限定グッズ+楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 五（完全生産限定版）(シリアルナンバー入り A5 キャラファイングラフ+イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [ref=e2031] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18584934/?variantId=18584934
+              - img "【楽天ブックス限定グッズ+楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 五（完全生産限定版）(シリアルナンバー入り A5 キャラファイングラフ+イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [ref=e2032]
+            - generic [ref=e2033]:
+              - button "button" [ref=e2036] [cursor=pointer]:
+                - button "button" [ref=e2038]:
+                  - generic [ref=e2040]: 
+              - button "button" [ref=e2046] [cursor=pointer]:
+                - button "button" [ref=e2048]:
+                  - generic [ref=e2050]: 
+          - heading "【楽天ブックス限定グッズ+楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 五（完全生産限定版）(シリアルナンバー入り A5 キャラファイングラフ+イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [level=2] [ref=e2052]:
+            - link "【楽天ブックス限定グッズ+楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 五（完全生産限定版）(シリアルナンバー入り A5 キャラファイングラフ+イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [ref=e2053] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18584934/?variantId=18584934
+          - generic [ref=e2054]:
+            - generic [ref=e2055]:
+              - generic [ref=e2056]:
+                - text: 9,020
+                - generic [ref=e2057]: 円
+              - generic [ref=e2059]: 送料無料
+            - generic [ref=e2060]:
+              - generic [ref=e2061]:
+                - text: 82ポイント
+                - text: (1倍)
+              - generic [ref=e2063]: 
+          - generic [ref=e2065]: 予約受付中
+          - button "San Kyu Shop" [ref=e2068] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2069]:
+              - img "San Kyu Shop" [ref=e2071]
+          - generic [ref=e2072]:
+            - generic [ref=e2073]: 
+            - link "楽天ブックス" [ref=e2074] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e2076] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=10010004534530163950&s=11
+        - generic [ref=e2077]:
+          - generic [ref=e2078]:
+            - link "春夏秋冬代行者 秋の舞 下 電撃文庫 小説 暁佳奈 飯田ぽち。 ライトノベル 講談社 発売日 予約 人気 おすすめ" [ref=e2079] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/namions/nm-0j5g5724mo4f31yn/?variantId=nm-4049150786
+              - img "春夏秋冬代行者 秋の舞 下 電撃文庫 小説 暁佳奈 飯田ぽち。 ライトノベル 講談社 発売日 予約 人気 おすすめ" [ref=e2080]
+            - generic [ref=e2081]:
+              - button "button" [ref=e2084] [cursor=pointer]:
+                - button "button" [ref=e2086]:
+                  - generic [ref=e2088]: 
+              - button "button" [ref=e2094] [cursor=pointer]:
+                - button "button" [ref=e2096]:
+                  - generic [ref=e2098]: 
+          - heading "春夏秋冬代行者 秋の舞 下 電撃文庫 小説 暁佳奈 飯田ぽち。 ライトノベル 講談社 発売日 予約 人気 おすすめ" [level=2] [ref=e2100]:
+            - link "春夏秋冬代行者 秋の舞 下 電撃文庫 小説 暁佳奈 飯田ぽち。 ライトノベル 講談社 発売日 予約 人気 おすすめ" [ref=e2101] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/namions/nm-0j5g5724mo4f31yn/?variantId=nm-4049150786
+          - generic [ref=e2102]:
+            - generic [ref=e2103]:
+              - generic [ref=e2104]:
+                - text: 1,440
+                - generic [ref=e2105]: 円
+              - generic [ref=e2107]: 送料無料
+            - generic [ref=e2108]:
+              - generic [ref=e2109]:
+                - text: 13ポイント
+                - text: (1倍)
+              - generic [ref=e2111]: 
+          - generic [ref=e2113]: 5/22 15:00までの注文で最短5/24お届け
+          - button "San Kyu Shop" [ref=e2116] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2117]:
+              - img "San Kyu Shop" [ref=e2119]
+          - generic [ref=e2120]:
+            - generic [ref=e2121]: 
+            - link "ナミオオンラインストア" [ref=e2122] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/namions/
+          - link "同じ商品を安い順で見る" [ref=e2124] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150780&s=11
+        - generic [ref=e2125]:
+          - generic [ref=e2126]:
+            - link "春夏秋冬代行者 秋の舞 上 電撃文庫 小説 暁佳奈 ライトノベル ラノベ 人気書籍 読み物 本 講談社 季節の物語 ファンタジー" [ref=e2127] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/namions/nm-5az5ic0noymv7zbb/?variantId=nm-404915076x
+              - img "春夏秋冬代行者 秋の舞 上 電撃文庫 小説 暁佳奈 ライトノベル ラノベ 人気書籍 読み物 本 講談社 季節の物語 ファンタジー" [ref=e2128]
+            - generic [ref=e2129]:
+              - button "button" [ref=e2132] [cursor=pointer]:
+                - button "button" [ref=e2134]:
+                  - generic [ref=e2136]: 
+              - button "button" [ref=e2142] [cursor=pointer]:
+                - button "button" [ref=e2144]:
+                  - generic [ref=e2146]: 
+          - heading "春夏秋冬代行者 秋の舞 上 電撃文庫 小説 暁佳奈 ライトノベル ラノベ 人気書籍 読み物 本 講談社 季節の物語 ファンタジー" [level=2] [ref=e2148]:
+            - link "春夏秋冬代行者 秋の舞 上 電撃文庫 小説 暁佳奈 ライトノベル ラノベ 人気書籍 読み物 本 講談社 季節の物語 ファンタジー" [ref=e2149] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/namions/nm-5az5ic0noymv7zbb/?variantId=nm-404915076x
+          - generic [ref=e2150]:
+            - generic [ref=e2151]:
+              - generic [ref=e2152]:
+                - text: 1,440
+                - generic [ref=e2153]: 円
+              - generic [ref=e2155]: 送料無料
+            - generic [ref=e2156]:
+              - generic [ref=e2157]:
+                - text: 13ポイント
+                - text: (1倍)
+              - generic [ref=e2159]: 
+          - generic [ref=e2161]: 5/22 15:00までの注文で最短5/24お届け
+          - button "San Kyu Shop" [ref=e2164] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2165]:
+              - img "San Kyu Shop" [ref=e2167]
+          - generic [ref=e2168]:
+            - generic [ref=e2169]: 
+            - link "ナミオオンラインストア" [ref=e2170] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/namions/
+          - link "同じ商品を安い順で見る" [ref=e2172] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049150766&s=11
+        - generic [ref=e2173]:
+          - generic [ref=e2174]:
+            - link "【中古】春夏秋冬代行者 夏の舞 上 (電撃文庫)" [ref=e2175] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/booksupply/g62-2605-009125/?variantId=g62-2605-009125
+              - img "【中古】春夏秋冬代行者 夏の舞 上 (電撃文庫)" [ref=e2176]
+            - generic [ref=e2177]:
+              - button "button" [ref=e2180] [cursor=pointer]:
+                - button "button" [ref=e2182]:
+                  - generic [ref=e2184]: 
+              - button "button" [ref=e2190] [cursor=pointer]:
+                - button "button" [ref=e2192]:
+                  - generic [ref=e2194]: 
+          - heading "中古 【中古】春夏秋冬代行者 夏の舞 上 (電撃文庫)" [level=2] [ref=e2196]:
+            - generic [ref=e2199]: 中古
+            - link "【中古】春夏秋冬代行者 夏の舞 上 (電撃文庫)" [ref=e2200] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/booksupply/g62-2605-009125/?variantId=g62-2605-009125
+          - generic [ref=e2201]:
+            - generic [ref=e2202]: 中古品-良い
+            - generic [ref=e2203]:
+              - generic [ref=e2204]:
+                - text: "747"
+                - generic [ref=e2205]: 円
+              - generic [ref=e2207]: 送料無料
+            - generic [ref=e2208]:
+              - generic [ref=e2209]:
+                - text: 6ポイント
+                - text: (1倍)
+              - generic [ref=e2211]: 
+          - generic [ref=e2213]: 最短24時間以内に出荷(日曜除く)
+          - button "San Kyu Shop" [ref=e2216] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2217]:
+              - img "San Kyu Shop" [ref=e2219]
+          - generic [ref=e2220]:
+            - generic [ref=e2221]: 
+            - link "ブックサプライ" [ref=e2222] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/booksupply/
+          - link "同じ商品を安い順で見る" [ref=e2224] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049139440&s=11
+        - generic [ref=e2225]:
+          - generic [ref=e2226]:
+            - link "【中古】 春夏秋冬代行者 春の舞 2 / 小松田 なっぱ, スオウ, 暁 佳奈 / 白泉社 [コミック]【メール便送料無料】【最短翌日配達対応】" [ref=e2227] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/comicset/4592212770/?variantId=4592212770_3
+              - img "【中古】 春夏秋冬代行者 春の舞 2 / 小松田 なっぱ, スオウ, 暁 佳奈 / 白泉社 [コミック]【メール便送料無料】【最短翌日配達対応】" [ref=e2228]
+            - generic [ref=e2229]:
+              - button "button" [ref=e2232] [cursor=pointer]:
+                - button "button" [ref=e2234]:
+                  - generic [ref=e2236]: 
+              - button "button" [ref=e2242] [cursor=pointer]:
+                - button "button" [ref=e2244]:
+                  - generic [ref=e2246]: 
+          - heading "中古 【中古】 春夏秋冬代行者 春の舞 2 / 小松田 なっぱ, スオウ, 暁 佳奈 / 白泉社 [コミック]【メール便送料無料】【最短翌日配達対応】" [level=2] [ref=e2248]:
+            - generic [ref=e2251]: 中古
+            - link "【中古】 春夏秋冬代行者 春の舞 2 / 小松田 なっぱ, スオウ, 暁 佳奈 / 白泉社 [コミック]【メール便送料無料】【最短翌日配達対応】" [ref=e2252] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/comicset/4592212770/?variantId=4592212770_3
+          - generic [ref=e2253]:
+            - generic [ref=e2254]: 中古品-良い
+            - generic [ref=e2255]:
+              - generic [ref=e2256]:
+                - text: "579"
+                - generic [ref=e2257]: 円
+              - generic [ref=e2259]: 送料無料
+            - generic [ref=e2260]:
+              - generic [ref=e2261]:
+                - text: 50ポイント
+                - text: (1倍+9倍UP)
+              - generic [ref=e2263]: 
+          - generic [ref=e2265]: 通常24時間以内出荷
+          - button "San Kyu Shop" [ref=e2268] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2269]:
+              - img "San Kyu Shop" [ref=e2271]
+          - generic [ref=e2272]:
+            - generic [ref=e2273]: 
+            - link "もったいない本舗 楽天市場店" [ref=e2274] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/comicset/
+          - link "同じ商品を安い順で見る" [ref=e2276] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784592212775&s=11
+        - generic [ref=e2277]:
+          - generic [ref=e2278]:
+            - link "【楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 三（完全生産限定版）(イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [ref=e2279] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18584878/?variantId=18584878
+              - img "【楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 三（完全生産限定版）(イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [ref=e2280]
+            - generic [ref=e2281]:
+              - button "button" [ref=e2284] [cursor=pointer]:
+                - button "button" [ref=e2286]:
+                  - generic [ref=e2288]: 
+              - button "button" [ref=e2294] [cursor=pointer]:
+                - button "button" [ref=e2296]:
+                  - generic [ref=e2298]: 
+          - heading "【楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 三（完全生産限定版）(イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [level=2] [ref=e2300]:
+            - link "【楽天ブックス限定全巻購入特典】春夏秋冬代行者 春の舞 三（完全生産限定版）(イラスト入りクリアポーチ+ミニキャラペアアクリルキーホルダー4 種セット) [ 暁佳奈 ]" [ref=e2301] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/book/18584878/?variantId=18584878
+          - generic [ref=e2302]:
+            - generic [ref=e2303]:
+              - generic [ref=e2304]:
+                - text: 8,800
+                - generic [ref=e2305]: 円
+              - generic [ref=e2307]: 送料無料
+            - generic [ref=e2308]:
+              - generic [ref=e2309]:
+                - text: 80ポイント
+                - text: (1倍)
+              - generic [ref=e2311]: 
+          - generic [ref=e2313]: 予約受付中
+          - button "San Kyu Shop" [ref=e2316] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2317]:
+              - img "San Kyu Shop" [ref=e2319]
+          - generic [ref=e2320]:
+            - generic [ref=e2321]: 
+            - link "楽天ブックス" [ref=e2322] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/book/
+          - link "同じ商品を安い順で見る" [ref=e2324] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=10010004534530163929&s=11
+        - generic [ref=e2325]:
+          - generic [ref=e2326]:
+            - link "春夏秋冬代行者 春の舞 1 【電子書籍】[ 小松田なっぱ ]" [ref=e2327] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/6058378ebbc13cc4a1bb0010f3e9f774/?variantId=6058378ebbc13cc4a1bb0010f3e9f774
+              - img "春夏秋冬代行者 春の舞 1 【電子書籍】[ 小松田なっぱ ]" [ref=e2328]
+            - generic [ref=e2329]:
+              - button "button" [ref=e2332] [cursor=pointer]:
+                - button "button" [ref=e2334]:
+                  - generic [ref=e2336]: 
+              - button "button" [ref=e2342] [cursor=pointer]:
+                - button "button" [ref=e2344]:
+                  - generic [ref=e2346]: 
+          - heading "春夏秋冬代行者 春の舞 1 【電子書籍】[ 小松田なっぱ ]" [level=2] [ref=e2348]:
+            - link "春夏秋冬代行者 春の舞 1 【電子書籍】[ 小松田なっぱ ]" [ref=e2349] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/6058378ebbc13cc4a1bb0010f3e9f774/?variantId=6058378ebbc13cc4a1bb0010f3e9f774
+          - generic [ref=e2350]:
+            - generic [ref=e2351]:
+              - generic [ref=e2352]:
+                - text: "638"
+                - generic [ref=e2353]: 円
+              - generic [ref=e2355]: 送料無料
+            - generic [ref=e2356]:
+              - generic [ref=e2357]:
+                - text: 5ポイント
+                - text: (1倍)
+              - generic [ref=e2359]: 
+          - generic [ref=e2361]: 今すぐダウンロードできます
+          - button "San Kyu Shop" [ref=e2364] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2365]:
+              - img "San Kyu Shop" [ref=e2367]
+          - generic [ref=e2368]:
+            - generic [ref=e2369]: 
+            - link "楽天Kobo電子書籍ストア" [ref=e2370] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/rakutenkobo-ebooks/
+          - link "同じ商品を安い順で見る" [ref=e2372] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784592212768&s=11
+        - generic [ref=e2373]:
+          - generic [ref=e2374]:
+            - link "春夏秋冬代行者 春の舞 2 【電子書籍】[ 小松田なっぱ ]" [ref=e2375] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/a3f7abbe0940399f93510a65a1b04c82/?variantId=a3f7abbe0940399f93510a65a1b04c82
+              - img "春夏秋冬代行者 春の舞 2 【電子書籍】[ 小松田なっぱ ]" [ref=e2376]
+            - generic [ref=e2377]:
+              - button "button" [ref=e2380] [cursor=pointer]:
+                - button "button" [ref=e2382]:
+                  - generic [ref=e2384]: 
+              - button "button" [ref=e2390] [cursor=pointer]:
+                - button "button" [ref=e2392]:
+                  - generic [ref=e2394]: 
+          - heading "春夏秋冬代行者 春の舞 2 【電子書籍】[ 小松田なっぱ ]" [level=2] [ref=e2396]:
+            - link "春夏秋冬代行者 春の舞 2 【電子書籍】[ 小松田なっぱ ]" [ref=e2397] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/a3f7abbe0940399f93510a65a1b04c82/?variantId=a3f7abbe0940399f93510a65a1b04c82
+          - generic [ref=e2398]:
+            - generic [ref=e2399]:
+              - generic [ref=e2400]:
+                - text: "638"
+                - generic [ref=e2401]: 円
+              - generic [ref=e2403]: 送料無料
+            - generic [ref=e2404]:
+              - generic [ref=e2405]:
+                - text: 5ポイント
+                - text: (1倍)
+              - generic [ref=e2407]: 
+          - generic [ref=e2409]: 今すぐダウンロードできます
+          - button "San Kyu Shop" [ref=e2412] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2413]:
+              - img "San Kyu Shop" [ref=e2415]
+          - generic [ref=e2416]:
+            - generic [ref=e2417]: 
+            - link "楽天Kobo電子書籍ストア" [ref=e2418] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/rakutenkobo-ebooks/
+          - link "同じ商品を安い順で見る" [ref=e2420] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784592212775&s=11
+        - generic [ref=e2421]:
+          - generic [ref=e2422]:
+            - link "春夏秋冬代行者 夏の舞 下 【電子書籍】[ 暁 佳奈 ]" [ref=e2423] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/ebece20bba4932d1a39799a5b4b349e5/?variantId=ebece20bba4932d1a39799a5b4b349e5
+              - img "春夏秋冬代行者 夏の舞 下 【電子書籍】[ 暁 佳奈 ]" [ref=e2424]
+            - generic [ref=e2425]:
+              - button "button" [ref=e2428] [cursor=pointer]:
+                - button "button" [ref=e2430]:
+                  - generic [ref=e2432]: 
+              - button "button" [ref=e2438] [cursor=pointer]:
+                - button "button" [ref=e2440]:
+                  - generic [ref=e2442]: 
+          - heading "春夏秋冬代行者 夏の舞 下 【電子書籍】[ 暁 佳奈 ]" [level=2] [ref=e2444]:
+            - link "春夏秋冬代行者 夏の舞 下 【電子書籍】[ 暁 佳奈 ]" [ref=e2445] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/ebece20bba4932d1a39799a5b4b349e5/?variantId=ebece20bba4932d1a39799a5b4b349e5
+          - generic [ref=e2446]:
+            - generic [ref=e2447]:
+              - generic [ref=e2448]:
+                - text: "825"
+                - generic [ref=e2449]: 円
+              - generic [ref=e2451]: 送料無料
+            - generic [ref=e2452]:
+              - generic [ref=e2453]:
+                - text: 7ポイント
+                - text: (1倍)
+              - generic [ref=e2455]: 
+          - generic [ref=e2457]: 今すぐダウンロードできます
+          - button "San Kyu Shop" [ref=e2460] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2461]:
+              - img "San Kyu Shop" [ref=e2463]
+          - generic [ref=e2464]:
+            - generic [ref=e2465]: 
+            - link "楽天Kobo電子書籍ストア" [ref=e2466] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/rakutenkobo-ebooks/
+          - link "同じ商品を安い順で見る" [ref=e2468] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049139433&s=11
+        - generic [ref=e2469]:
+          - generic [ref=e2470]:
+            - link "春夏秋冬代行者 春の舞 5【電子書籍】[ 小松田なっぱ ]" [ref=e2471] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/e56601635611398c8f4b45f8b5e83b3f/?variantId=e56601635611398c8f4b45f8b5e83b3f
+              - img "春夏秋冬代行者 春の舞 5【電子書籍】[ 小松田なっぱ ]" [ref=e2472]
+            - generic [ref=e2473]:
+              - button "button" [ref=e2476] [cursor=pointer]:
+                - button "button" [ref=e2478]:
+                  - generic [ref=e2480]: 
+              - button "button" [ref=e2486] [cursor=pointer]:
+                - button "button" [ref=e2488]:
+                  - generic [ref=e2490]: 
+          - heading "春夏秋冬代行者 春の舞 5【電子書籍】[ 小松田なっぱ ]" [level=2] [ref=e2492]:
+            - link "春夏秋冬代行者 春の舞 5【電子書籍】[ 小松田なっぱ ]" [ref=e2493] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/e56601635611398c8f4b45f8b5e83b3f/?variantId=e56601635611398c8f4b45f8b5e83b3f
+          - generic [ref=e2494]:
+            - generic [ref=e2495]:
+              - generic [ref=e2496]:
+                - text: "638"
+                - generic [ref=e2497]: 円
+              - generic [ref=e2499]: 送料無料
+            - generic [ref=e2500]:
+              - generic [ref=e2501]:
+                - text: 5ポイント
+                - text: (1倍)
+              - generic [ref=e2503]: 
+          - generic [ref=e2505]: 今すぐダウンロードできます
+          - button "San Kyu Shop" [ref=e2508] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2509]:
+              - img "San Kyu Shop" [ref=e2511]
+          - generic [ref=e2512]:
+            - generic [ref=e2513]: 
+            - link "楽天Kobo電子書籍ストア" [ref=e2514] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/rakutenkobo-ebooks/
+          - link "同じ商品を安い順で見る" [ref=e2516] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784592212805&s=11
+        - generic [ref=e2517]:
+          - generic [ref=e2518]:
+            - link "春夏秋冬代行者 春の舞 下 【電子書籍】[ 暁 佳奈 ]" [ref=e2519] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/23f22e0733ed3f7c874f15d6794acc3e/?variantId=23f22e0733ed3f7c874f15d6794acc3e
+              - img "春夏秋冬代行者 春の舞 下 【電子書籍】[ 暁 佳奈 ]" [ref=e2520]
+            - generic [ref=e2521]:
+              - button "button" [ref=e2524] [cursor=pointer]:
+                - button "button" [ref=e2526]:
+                  - generic [ref=e2528]: 
+              - button "button" [ref=e2534] [cursor=pointer]:
+                - button "button" [ref=e2536]:
+                  - generic [ref=e2538]: 
+          - heading "春夏秋冬代行者 春の舞 下 【電子書籍】[ 暁 佳奈 ]" [level=2] [ref=e2540]:
+            - link "春夏秋冬代行者 春の舞 下 【電子書籍】[ 暁 佳奈 ]" [ref=e2541] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/rakutenkobo-ebooks/23f22e0733ed3f7c874f15d6794acc3e/?variantId=23f22e0733ed3f7c874f15d6794acc3e
+          - generic [ref=e2542]:
+            - generic [ref=e2543]:
+              - generic [ref=e2544]:
+                - text: "803"
+                - generic [ref=e2545]: 円
+              - generic [ref=e2547]: 送料無料
+            - generic [ref=e2548]:
+              - generic [ref=e2549]:
+                - text: 7ポイント
+                - text: (1倍)
+              - generic [ref=e2551]: 
+          - generic [ref=e2553]: 今すぐダウンロードできます
+          - button "San Kyu Shop" [ref=e2556] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2557]:
+              - img "San Kyu Shop" [ref=e2559]
+          - generic [ref=e2560]:
+            - generic [ref=e2561]: 
+            - link "楽天Kobo電子書籍ストア" [ref=e2562] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/rakutenkobo-ebooks/
+          - link "同じ商品を安い順で見る" [ref=e2564] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049137538&s=11
+        - generic [ref=e2565]:
+          - generic [ref=e2566]:
+            - link "【中古】春夏秋冬代行者 秋の舞 上 (電撃文庫)" [ref=e2567] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/scarlet2021/404915076x/?variantId=404915076x
+              - img "【中古】春夏秋冬代行者 秋の舞 上 (電撃文庫)" [ref=e2568]
+            - generic [ref=e2569]:
+              - button "button" [ref=e2572] [cursor=pointer]:
+                - button "button" [ref=e2574]:
+                  - generic [ref=e2576]: 
+              - button "button" [ref=e2582] [cursor=pointer]:
+                - button "button" [ref=e2584]:
+                  - generic [ref=e2586]: 
+          - heading "中古 【中古】春夏秋冬代行者 秋の舞 上 (電撃文庫)" [level=2] [ref=e2588]:
+            - generic [ref=e2591]: 中古
+            - link "【中古】春夏秋冬代行者 秋の舞 上 (電撃文庫)" [ref=e2592] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/scarlet2021/404915076x/?variantId=404915076x
+          - generic [ref=e2593]:
+            - generic [ref=e2594]: 中古品-良い
+            - generic [ref=e2595]:
+              - generic [ref=e2596]:
+                - text: 4,480
+                - generic [ref=e2597]: 円
+              - generic [ref=e2599]: 送料無料
+            - generic [ref=e2600]:
+              - generic [ref=e2601]:
+                - text: 40ポイント
+                - text: (1倍)
+              - generic [ref=e2603]: 
+          - generic [ref=e2605]: 5/22 14:00までの注文で最短5/29お届け
+          - button "San Kyu Shop" [ref=e2608] [cursor=pointer]:
+            - generic "39(サンキュー)ショップ" [ref=e2609]:
+              - img "San Kyu Shop" [ref=e2611]
+          - generic [ref=e2612]:
+            - generic [ref=e2613]: 
+            - link "スカーレット2021" [ref=e2614] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/scarlet2021/
+        - generic [ref=e2615]:
+          - generic [ref=e2616]:
+            - link "【中古】 春夏秋冬代行者 春の舞 下（2） / 暁 佳奈, スオウ / KADOKAWA [文庫]【ネコポス発送】" [ref=e2617] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/mottainaihonpo/4049137534/?variantId=35592216
+              - img "【中古】 春夏秋冬代行者 春の舞 下（2） / 暁 佳奈, スオウ / KADOKAWA [文庫]【ネコポス発送】" [ref=e2618]
+            - generic [ref=e2619]:
+              - button "button" [ref=e2622] [cursor=pointer]:
+                - button "button" [ref=e2624]:
+                  - generic [ref=e2626]: 
+              - button "button" [ref=e2632] [cursor=pointer]:
+                - button "button" [ref=e2634]:
+                  - generic [ref=e2636]: 
+          - heading "中古 【中古】 春夏秋冬代行者 春の舞 下（2） / 暁 佳奈, スオウ / KADOKAWA [文庫]【ネコポス発送】" [level=2] [ref=e2638]:
+            - generic [ref=e2641]: 中古
+            - link "【中古】 春夏秋冬代行者 春の舞 下（2） / 暁 佳奈, スオウ / KADOKAWA [文庫]【ネコポス発送】" [ref=e2642] [cursor=pointer]:
+              - /url: https://item.rakuten.co.jp/mottainaihonpo/4049137534/?variantId=35592216
+          - generic [ref=e2643]:
+            - generic [ref=e2644]: 中古品-非常に良い
+            - generic [ref=e2645]: 1,110円(価格+送料)
+            - generic [ref=e2646]:
+              - generic [ref=e2647]:
+                - text: "812"
+                - generic [ref=e2648]: 円
+              - generic [ref=e2649]: +送料298円
+            - generic [ref=e2650]:
+              - generic [ref=e2651]:
+                - text: 70ポイント
+                - text: (1倍+9倍UP)
+              - generic [ref=e2653]: 
+          - generic [ref=e2655]: 通常24時間以内出荷
+          - generic [ref=e2656]:
+            - img "Saikyo yokujitsu" [ref=e2658]
+            - button "San Kyu Shop" [ref=e2660] [cursor=pointer]:
+              - generic "39(サンキュー)ショップ" [ref=e2661]:
+                - img "San Kyu Shop" [ref=e2663]
+          - generic [ref=e2664]:
+            - generic [ref=e2665]: 
+            - link "もったいない本舗 お急ぎ便店" [ref=e2666] [cursor=pointer]:
+              - /url: https://www.rakuten.co.jp/mottainaihonpo/
+          - link "同じ商品を安い順で見る" [ref=e2668] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?ran=20010009784049137538&s=11
+      - generic [ref=e2672]:
+        - generic [ref=e2673]: "1"
+        - link "2" [ref=e2674] [cursor=pointer]:
+          - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?p=2
+        - link "3" [ref=e2675] [cursor=pointer]:
+          - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?p=3
+        - link "次のページ" [ref=e2676] [cursor=pointer]:
+          - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/?p=2
+      - generic [ref=e2679]:
+        - generic [ref=e2680]: ※検索結果が実際の商品内容（価格、送料、ポイント、在庫等）と異なる場合がございます。正しい情報は商品ページをご確認ください。
+        - generic [ref=e2681]: ※検索結果上部の広告表示エリアに表示される広告商品には、商品名冒頭に[PR]と表記されております。
+      - generic [ref=e2684]:
+        - heading "春夏秋冬代行者 秋の舞に関連する検索キーワード" [level=3] [ref=e2685]
+        - link "春夏秋冬代行者 グッズ" [ref=e2688] [cursor=pointer]:
+          - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E3%82%B0%E3%83%83%E3%82%BA/
+      - generic [ref=e2691]:
+        - generic [ref=e2693]:
+          - heading "お探しの商品が見つかりませんか? 〜 よくあるご質問 〜" [level=3] [ref=e2694]
+          - generic [ref=e2695]:
+            - generic [ref=e2696]:
+              - text: ・
+              - link "欲しい商品があるのですが名称がわかりません。どのように探せばよいですか？" [ref=e2697] [cursor=pointer]:
+                - /url: https://ichiba.faq.rakuten.net/detail/000006462
+            - generic [ref=e2698]:
+              - text: ・
+              - link "どのような商品検索方法があるのですか？" [ref=e2699] [cursor=pointer]:
+                - /url: https://ichiba.faq.rakuten.net/detail/000006436
+            - generic [ref=e2700]:
+              - text: ・
+              - link "検索しても、商品が一つも表示されません" [ref=e2701] [cursor=pointer]:
+                - /url: https://ichiba.faq.rakuten.net/detail/000006426
+          - paragraph [ref=e2702]:
+            - link "もっと見る" [ref=e2703] [cursor=pointer]:
+              - /url: https://ichiba.faq.rakuten.net/category/search-order/search
+        - generic [ref=e2704]:
+          - heading "商品の検索でお困りの場合や、探し方について" [level=3] [ref=e2705]
+          - paragraph [ref=e2706]:
+            - link "楽天のスタッフに質問する" [ref=e2707] [cursor=pointer]:
+              - /url: https://chat.ichiba.faq.rakuten.co.jp/Search
+          - paragraph [ref=e2708]: 対話方式のチャットが開きます。
+      - generic [ref=e2714]:
+        - generic [ref=e2715]: このページの使いやすさはいかがでしたか？
+        - generic [ref=e2716]:
+          - generic [ref=e2717] [cursor=pointer]: "1"
+          - generic [ref=e2718] [cursor=pointer]: "2"
+          - generic [ref=e2719] [cursor=pointer]: "3"
+          - generic [ref=e2720] [cursor=pointer]: "4"
+          - generic [ref=e2721] [cursor=pointer]: "5"
+        - generic [ref=e2722]:
+          - generic [ref=e2723]: とても使いにくい
+          - generic [ref=e2724]: とても使いやすい
+      - generic [ref=e2727]:
+        - heading "関連するジャンル" [level=6] [ref=e2728]
+        - generic [ref=e2729]:
+          - link "本・雑誌・コミック" [ref=e2730] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/200162/
+          - generic [ref=e2732]: 
+          - link "ライトノベル" [ref=e2733] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/209260/
+          - generic [ref=e2735]: 
+          - link "少年" [ref=e2736] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/209288/
+        - generic [ref=e2737]:
+          - link "CD・DVD" [ref=e2738] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/101240/
+          - generic [ref=e2740]: 
+          - link "CD" [ref=e2741] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/101311/
+          - generic [ref=e2743]: 
+          - link "アニメ" [ref=e2744] [cursor=pointer]:
+            - /url: https://search.rakuten.co.jp/search/mall/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC%E4%BB%A3%E8%A1%8C%E8%80%85+%E7%A7%8B%E3%81%AE%E8%88%9E/508090/
+  - generic [ref=e2746]:
+    - list [ref=e2749]:
+      - listitem [ref=e2750]:
+        - link "情報セキュリティの取り組み 情報セキュリティの取り組み SSLに対応している楽天市場では、クレジットカード番号は暗号化して送信されます。" [ref=e2751] [cursor=pointer]:
+          - /url: https://rd.rakuten.co.jp/s/?R2=https%3A%2F%2Fcorp.rakuten.co.jp%2Fsecurity%2F&D2=3.53104.256802.911787.32380440&C3=d49264cca7a74ba12a08604231f08da42e7d779a
+          - img "情報セキュリティの取り組み" [ref=e2753]
+          - generic [ref=e2754]: 情報セキュリティの取り組み
+          - generic [ref=e2755]: SSLに対応している楽天市場では、クレジットカード番号は暗号化して送信されます。
+      - listitem [ref=e2756]:
+        - link "安心してお買い物いただくために 安心してお買い物いただくために 楽天独自のガイドラインを設け、違反がないかを日々パトロールしています。" [ref=e2757] [cursor=pointer]:
+          - /url: https://event.rakuten.co.jp/anshin/?l-id=pc_footer_safety
+          - img "安心してお買い物いただくために" [ref=e2759]
+          - generic [ref=e2760]: 安心してお買い物いただくために
+          - generic [ref=e2761]: 楽天独自のガイドラインを設け、違反がないかを日々パトロールしています。
+      - listitem [ref=e2762]:
+        - link "楽天のサステナビリティ 楽天のサステナビリティ 楽天は、すべての人々にとって持続的な未来を目指します。" [ref=e2763] [cursor=pointer]:
+          - /url: https://rd.rakuten.co.jp/s/?R2=https%3A%2F%2Fcorp.rakuten.co.jp%2Fsustainability%2F&D2=3.53104.256802.911787.32380441&C3=ff22868f6cb07cfd87ffb801483e4fb2c0ae6774
+          - img "楽天のサステナビリティ" [ref=e2765]
+          - generic [ref=e2766]: 楽天のサステナビリティ
+          - generic [ref=e2767]: 楽天は、すべての人々にとって持続的な未来を目指します。
+    - generic [ref=e2768]:
+      - list [ref=e2771]:
+        - listitem [ref=e2772]:
+          - link "会員情報" [ref=e2774] [cursor=pointer]:
+            - /url: https://my.rakuten.co.jp/?l-id=pc_footer_account
+            - generic [ref=e2775]: 会員情報
+          - link "買い物かご" [ref=e2777] [cursor=pointer]:
+            - /url: https://basket.step.rakuten.co.jp/rms/mall/bs/cartall/?l-id=pc_footer_cart
+            - generic [ref=e2778]: 買い物かご
+          - link "閲覧履歴" [ref=e2780] [cursor=pointer]:
+            - /url: https://ashiato.rakuten.co.jp/rms/ashiato/page?l-id=pc_footer_bh
+            - generic [ref=e2781]: 閲覧履歴
+          - link "購入履歴" [ref=e2783] [cursor=pointer]:
+            - /url: https://order.my.rakuten.co.jp/?l-id=pc_footer_ph
+            - generic [ref=e2784]: 購入履歴
+        - listitem [ref=e2785]:
+          - link "お気に入り" [ref=e2787] [cursor=pointer]:
+            - /url: https://my.bookmark.rakuten.co.jp/item?l-id=pc_footer_bookmark
+            - generic [ref=e2788]: お気に入り
+          - link "myクーポン" [ref=e2790] [cursor=pointer]:
+            - /url: https://coupon.rakuten.co.jp/myCoupon/%E6%A5%BD%E5%A4%A9%E5%B8%82%E5%A0%B4?l-id=pc_footer_coupon
+            - generic [ref=e2791]: myクーポン
+          - link "ランキング" [ref=e2793] [cursor=pointer]:
+            - /url: https://ranking.rakuten.co.jp/?l-id=pc_footer_ranking
+            - generic [ref=e2794]: ランキング
+          - link "スーパーDEAL" [ref=e2796] [cursor=pointer]:
+            - /url: https://event.rakuten.co.jp/superdeal/?l-id=pc_footer_deal
+            - generic [ref=e2797]: スーパーDEAL
+        - listitem [ref=e2798]:
+          - link "楽天市場トップ" [ref=e2800] [cursor=pointer]:
+            - /url: https://www.rakuten.co.jp/?l-id=pc_footer_top
+            - generic [ref=e2801]: 楽天市場トップ
+          - link "ジャンル一覧" [ref=e2803] [cursor=pointer]:
+            - /url: https://www.rakuten.co.jp/category/?l-id=pc_footer_genre
+            - generic [ref=e2804]: ジャンル一覧
+          - link "特集一覧" [ref=e2806] [cursor=pointer]:
+            - /url: https://event.rakuten.co.jp/?l-id=pc_footer_event
+            - generic [ref=e2807]: 特集一覧
+          - link "楽天市場アプリ" [ref=e2809] [cursor=pointer]:
+            - /url: https://event.rakuten.co.jp/app/?l-id=pc_footer_app
+            - generic [ref=e2810]: 楽天市場アプリ
+        - listitem [ref=e2811]:
+          - link "楽天のサービス一覧" [ref=e2813] [cursor=pointer]:
+            - /url: https://rd.rakuten.co.jp/s/?R2=https%3A%2F%2Fwww.rakuten.co.jp%2Fsitemap%2F&D2=3.53104.256802.911787.32380449&C3=9b6f8946dea45cfacba25a8134cc09b2ec7d3edb
+            - generic [ref=e2814]: 楽天のサービス一覧
+          - link "出店のご案内" [ref=e2816] [cursor=pointer]:
+            - /url: https://rd.rakuten.co.jp/s/?R2=https%3A%2F%2Fwww.rakuten.co.jp%2Fec%2F%3Fcamp%3D70110000000UMcX%26scid%3Dwi_ich_genre_footer&D2=3.53104.256802.911787.32380450&C3=b73c93e18abf5dacd7782f08932041ef8d899aee
+            - generic [ref=e2817]: 出店のご案内
+          - link "ご利用ガイド" [ref=e2819] [cursor=pointer]:
+            - /url: https://event.rakuten.co.jp/beginner/?l-id=pc_footer_guide
+            - generic [ref=e2820]: ご利用ガイド
+          - link "ヘルプ・問い合わせ" [ref=e2822] [cursor=pointer]:
+            - /url: https://ichiba.faq.rakuten.net/?l-id=pc_footer_help
+            - generic [ref=e2823]: ヘルプ・問い合わせ
+      - group "Button group" [ref=e2825]:
+        - link "企業情報" [ref=e2827] [cursor=pointer]:
+          - /url: https://rd.rakuten.co.jp/s/?R2=https%3A%2F%2Fcorp.rakuten.co.jp%2F&D2=3.53104.256802.911787.32380442&C3=47c9977ff34039f2c4a7a1b72996b06c64b6709f
+          - generic [ref=e2828]: 企業情報
+        - link "個人情報保護方針" [ref=e2830] [cursor=pointer]:
+          - /url: https://rd.rakuten.co.jp/s/?R2=https%3A%2F%2Fprivacy.rakuten.co.jp%2F&D2=3.53104.256802.911787.32380443&C3=d49e9901c283aae386a64992eddae3a588223628
+          - generic [ref=e2831]: 個人情報保護方針
+        - link "投資家情報" [ref=e2833] [cursor=pointer]:
+          - /url: https://rd.rakuten.co.jp/s/?R2=https%3A%2F%2Fcorp.rakuten.co.jp%2Finvestors%2F&D2=3.53104.256802.911787.32380444&C3=bab9ac10e54897c3a6fbe4cc316c54f3fa831924
+          - generic [ref=e2834]: 投資家情報
+        - link "サステナビリティ" [ref=e2836] [cursor=pointer]:
+          - /url: https://rd.rakuten.co.jp/s/?R2=https%3A%2F%2Fcorp.rakuten.co.jp%2Fsustainability%2F&D2=3.53104.256802.911787.32380445&C3=ff22868f6cb07cfd87ffb801483e4fb2c0ae6774
+          - generic [ref=e2837]: サステナビリティ
+        - link "プレスリリース" [ref=e2839] [cursor=pointer]:
+          - /url: https://rd.rakuten.co.jp/s/?R2=https%3A%2F%2Fcorp.rakuten.co.jp%2Fnews%2Fpress%2F&D2=3.53104.256802.911787.32380446&C3=a9c35156cb4483a4ac1cef15e0bda13180347e66
+          - generic [ref=e2840]: プレスリリース
+        - link "採用情報" [ref=e2842] [cursor=pointer]:
+          - /url: https://rd.rakuten.co.jp/s/?R2=https%3A%2F%2Fcorp.rakuten.co.jp%2Fcareers%2F&D2=3.53104.256802.911787.32380447&C3=3338a29d13b3820b9bd8d7d7633c0dbd7ac4ffe9
+          - generic [ref=e2843]: 採用情報
+      - link [ref=e2845] [cursor=pointer]:
+        - /url: https://www.rakuten.co.jp/
+      - button "Language" [ref=e2848] [cursor=pointer]:
+        - button "Language" [ref=e2849]:
+          - generic [ref=e2851]: 
+          - generic [ref=e2852]: Language
+      - generic [ref=e2853]: © Rakuten Group, Inc.
+  - generic:     
